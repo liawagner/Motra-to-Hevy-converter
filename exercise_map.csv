@@ -1,0 +1,128 @@
+motra_name,strong_name,confidence,note
+Arm Ergometer Cycle,,keep,no Strong equivalent
+Back Extension (Hyperextension),Back Extension,high,
+Balance Trainer Step-Up,,keep,no Strong equivalent
+Barbell Hip Thrust,Hip Thrust (Barbell),high,
+Barbell Overhead Press / Military Press,Overhead Press (Barbell),outside-list,alternative: Strict Military Press (Barbell)
+Bird Dog,,keep,no Strong equivalent
+Bodyweight Lunge,Lunge (Bodyweight),outside-list,
+Cable Bar Overhead Tricep Extension Low,Triceps Extension (Cable),outside-list,
+Cable Bar Seated Row,Seated Row (Cable),high,
+Cable Bar Tricep Pushdown / Extension,Triceps Pushdown (Cable - Straight Bar),high,
+Cable Crunch,Cable Crunch,outside-list,
+Cable External Shoulder Rotation,,keep,no Strong equivalent
+Cable Face Pull,Face Pull (Cable),high,
+Cable Hammer-Grip Wide Seated Row,Seated Row (Cable),medium,grip variant merged into Seated Row (Cable)
+Cable Internal Shoulder Rotation,,keep,no Strong equivalent
+Cable Lat Pull Down Wide-Grip,Lat Pulldown (Cable),high,
+Cable Pallof Press,,keep,no Strong equivalent
+Cable Rope Tricep Pushdown / Extension,,keep,rope attachment; would distort the straight-bar pushdown history
+Cable Standing Calf Raise,,keep,no Strong equivalent
+Cable Standing Russian Twist,,keep,Weighted Russian Twist is a seated plate exercise
+Cable V-Bar Tricep Pushdown / Extension,,keep,V-bar attachment; would distort the straight-bar pushdown history
+Cable V-Handle Seated Row,Seated Row (Cable),high,
+Captain's Chair Leg Raise,,keep,no confirmed Strong name
+Cross Cable Lateral Raise,Lateral Raise (Cable),outside-list,
+Crunch,Crunch,high,
+Dumbbell Alternate Lateral Raise,Lateral Raise (Dumbbell),medium,alternating variant
+Dumbbell Bench Press,Bench Press (Dumbbell),high,
+Dumbbell Bicep Curl,Bicep Curl (Dumbbell),high,
+Dumbbell Chest-Supported Row,Incline Row (Dumbbell),medium,chest-supported row on an incline bench
+Dumbbell Concentration Curl,Concentration Curl (Dumbbell),outside-list,
+Dumbbell Curl,Bicep Curl (Dumbbell),high,same exercise as Dumbbell Bicep Curl
+Dumbbell Deadlift,Deadlift (Dumbbell),outside-list,
+Dumbbell Farmer's Walk,,keep,no confirmed Strong name
+Dumbbell Floor Fly,Chest Fly (Dumbbell),medium,floor variant
+Dumbbell Front Raise,Front Raise (Dumbbell),high,
+Dumbbell Glute Bridge,,keep,no confirmed Strong name
+Dumbbell Goblet Squat,Goblet Squat (Kettlebell),outside-list,equipment differs (Strong lists the kettlebell version)
+Dumbbell Incline Bench Press,Incline Bench Press (Dumbbell),high,
+Dumbbell Incline Bicep Curl,Incline Curl (Dumbbell),outside-list,
+Dumbbell Incline Fly,Incline Chest Fly (Dumbbell),high,
+Dumbbell Incline Skull Crusher,,keep,incline variant; would distort Skullcrusher (Dumbbell)
+Dumbbell Lateral Raise,Lateral Raise (Dumbbell),high,
+Dumbbell Shoulder Press,Overhead Press (Dumbbell),high,
+Dumbbell Shrug,Shrug (Dumbbell),outside-list,
+Dumbbell Side Raise to Front Raise,,keep,combination exercise
+Dumbbell Single-Arm Preacher Curl,Preacher Curl (Dumbbell),outside-list,
+Dumbbell Single-Arm Row,Bent Over One Arm Row (Dumbbell),high,
+Dumbbell Skull Crusher,Skullcrusher (Dumbbell),high,
+Dumbbell Squat,Squat (Dumbbell),outside-list,
+Dumbbell Standing Calf Raise,Standing Calf Raise (Dumbbell),high,
+Dumbbell Step-Up,Dumbbell Step Up,hevy,Hevy library (verified in diagnostic T8)
+Dumbbell Suitcase Carry,,keep,no Strong equivalent
+EZ-Bar Bicep Curl,Bicep Curl (Barbell),medium,EZ-bar logged as barbell
+EZ-Bar Preacher Curl,Preacher Curl (Barbell),medium,EZ-bar logged as barbell
+Elliptical,Elliptical Machine,outside-list,
+Glute Kickback,,keep,equipment unknown; Machine Glute Kickback is mapped separately
+Hack Squat (Facing Out),Hack Squat,outside-list,
+Hand Trainer,,keep,no Strong equivalent
+Kettlebell Farmer's Walk,,keep,no confirmed Strong name
+Kettlebell Lateral Raise,,keep,no Strong equivalent
+Kettlebell Suitcase Carry,,keep,no Strong equivalent
+Lateral Lunge,,keep,no confirmed Strong name
+Leg / Hamstring Curl Seated,Seated Leg Curl (Machine),high,
+Machine Ab Crunch,Crunch (Machine),high,
+Machine Alternate Arm Curl,Bicep Curl (Machine),medium,alternating variant
+Machine Assisted Dip,Triceps Dip (Assisted),hevy,Hevy library (bodyweight_assisted); assist weight written positive (diagnostic T7)
+Machine Decline Bench Press,,keep,no confirmed Strong name
+Machine Fly (Pec Dec),Chest Fly,medium,Strong's Chest Fly without equipment
+Machine Glute Kickback,Glute Kickback (Machine),outside-list,
+Machine Hammer-Grip Row,Seated Row (Machine),medium,grip variant
+Machine Hammer-Grip Seated Chest Press,Chest Press (Machine),medium,grip variant
+Machine Hammer-Grip Shoulder Press,Shoulder Press (Machine),medium,grip variant
+Machine Hip Abduction,Hip Abductor (Machine),high,
+Machine Hip Adduction,Hip Adductor (Machine),high,
+Machine Hip Thrust (Glute Bridge),,keep,no confirmed Strong name
+Machine Incline Bench Press,,keep,no confirmed Strong name
+Machine Lat Pull Down Wide-Grip,Lat Pulldown (Machine),high,
+Machine Lateral Raise,Lateral Raise (Machine),outside-list,
+Machine Leg / Hamstring Curl Prone,Lying Leg Curl (Machine),outside-list,
+Machine Leg Extension,Leg Extension (Machine),high,
+Machine Leg Press,Leg Press,high,
+Machine Preacher Curl,Preacher Curl (Machine),outside-list,
+Machine Rear Delt (Reverse) Fly,Reverse Fly (Machine),high,
+Machine Row,Seated Row (Machine),high,
+Machine Seated Back Extension,Back Extension (Machine),high,
+Machine Seated Calf Raise,Seated Calf Raise (Machine),outside-list,
+Machine Seated Chest Press,Chest Press (Machine),high,
+Machine Shoulder Press,Shoulder Press (Machine),high,
+Machine Single-Leg Leg / Hamstring Curl,,keep,single-leg variant; would distort Seated Leg Curl (Machine)
+Machine Single-Leg Leg Extension,,keep,single-leg variant; would distort Leg Extension (Machine)
+Machine T-Bar Row (45 Deg),T Bar Row,medium,machine variant
+Machine Torso Rotation,Torso Rotation (Machine),outside-list,
+Machine Tricep Press,,keep,no confirmed Strong name
+Massage Bench,,keep,not an exercise
+Push Up on Knees,,keep,no confirmed Strong name
+Resistance Band Hip Adduction,,keep,no Strong equivalent
+Resistance Band Side Bend,,keep,no Strong equivalent
+Roman Chair Side Bend,,keep,no Strong equivalent
+Rowing Machine,Rowing (Machine),outside-list,
+Seated Hip External Rotator Stretch,,keep,stretch
+Single Dumbbell Overhead Tricep Extension,Triceps Extension (Dumbbell),high,
+Sit-Up,Sit Up,high,
+Smith Machine Shoulder Press,Overhead Press (Smith Machine),outside-list,
+Spinning / Stationary Biking,Cycling (Indoor),high,
+Stair Climber,,keep,no confirmed Strong name
+Suspension Trainer Back Row,Low Row (Suspension),hevy,Hevy library name; TRX back row = standard row (not High Row)
+Suspension Trainer Bicep Curl,Bicep Curl (Suspension),hevy,Hevy library name
+Suspension Trainer Chest Fly,Chest Fly (Suspension),hevy,Hevy library name
+Suspension Trainer Chest Press,,keep,TRX: keep Motra name
+Suspension Trainer Hamstring Curl,,keep,TRX: keep Motra name
+Suspension Trainer Hamstring Runner,,keep,TRX: keep Motra name
+Suspension Trainer High Row,,keep,TRX: keep Motra name
+Suspension Trainer Hip Thrust,,keep,TRX: keep Motra name
+Suspension Trainer Knee Tuck,Jack Knife (Suspension),hevy,Hevy library name; knee tuck from plank
+Suspension Trainer Mountain Climber,,keep,TRX: keep Motra name
+Suspension Trainer Push-Up,,keep,TRX: keep Motra name
+Suspension Trainer Reverse Plank,,keep,TRX: keep Motra name
+Suspension Trainer Sprinter Start,,keep,TRX: keep Motra name
+Suspension Trainer Squat,Squat (Suspension),hevy,Hevy library name
+Suspension Trainer T-Deltoid Fly,,keep,TRX: keep Motra name
+Suspension Trainer Tricep Extension,Triceps Extension (Suspension),hevy,Hevy library name
+Suspension Trainer Y-Deltoid Fly,,keep,TRX: keep Motra name
+TRX Half Kneeling Roll Out,,keep,TRX: keep Motra name
+TRX Kneeling Push Up,,keep,TRX: keep Motra name
+TRX Roll Up,,keep,TRX: keep Motra name
+Treadmill Run,Running (Treadmill),high,
+Treadmill Walk,Walking,outside-list,
