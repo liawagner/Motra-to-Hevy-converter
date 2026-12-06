@@ -170,5 +170,6 @@ hevy-export/
 strong-exercises/
 hevy-exercises/
 motra-exercises/
+exercise-images/
 *.xlsx
 .DS_Store

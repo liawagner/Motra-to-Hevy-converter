@@ -1,54 +1,54 @@
 hevy_name,hevy_muscle,strong_match,strong_name,strong_near,hevy_id,type,equipment,import_tested
-21s Bicep Curl,Biceps,none-found,,,3BC06AD3,weight_reps,barbell,
+21s Bicep Curl,Biceps,none-found,,,3BC06AD3,weight_reps,barbell,library (maptest)
 Ab Scissors,Abdominals,none-found,,,,,,
 Ab Wheel,Abdominals,exact,Ab Wheel,,99D5F10E,reps_only,other,
 Aerobics,Cardio,exact,Aerobics,,,,,
 Air Bike,Cardio,none-found,,,,,,
-Arnold Press (Dumbbell),Shoulders,exact,Arnold Press (Dumbbell),,A69FF221,weight_reps,dumbbell,
+Arnold Press (Dumbbell),Shoulders,exact,Arnold Press (Dumbbell),,A69FF221,weight_reps,dumbbell,library (maptest)
 Around The World,Chest,case-differs,Around the World,,D4A2FE7E,weight_reps,dumbbell,
 Assisted Pistol Squats,Quadriceps,none-found,,,,,,
 Back Extension (Hyperextension),Lower Back,none-found,,,4F5866F8,reps_only,machine,
-Back Extension (Machine),Lower Back,exact,Back Extension (Machine),,A05C064D,weight_reps,machine,
+Back Extension (Machine),Lower Back,exact,Back Extension (Machine),,A05C064D,weight_reps,machine,library (maptest)
 Back Extension (Weighted Hyperextension),Lower Back,none-found,,,091737FA,bodyweight_weighted,machine,
 Ball Slams,Full Body,exact,Ball Slams,,F51D9080,weight_reps,other,
 Band Pullaparts,Shoulders,none-found,,,,,,
-Battle Ropes,Cardio,exact,Battle Ropes,,084A67CA,duration,machine,
+Battle Ropes,Cardio,exact,Battle Ropes,,084A67CA,duration,machine,library (maptest)
 Bear Crawl,Full Body,none-found,,,,,,
 Behind the Back Curl (Cable),Biceps,none-found,,,2DBCA395,weight_reps,machine,
 Behind the Back Wrist Curl (Barbell),Forearms,none-found,,,,,,
 Belt Squat (Machine),Quadriceps,none-found,,,,,,
-Bench Dip,Triceps,exact,Bench Dip,,CD6DC8E5,reps_only,other,
-Bench Press (Barbell),Chest,exact,Bench Press (Barbell),,79D0BB3A,weight_reps,barbell,
+Bench Dip,Triceps,exact,Bench Dip,,CD6DC8E5,reps_only,other,library (maptest)
+Bench Press (Barbell),Chest,exact,Bench Press (Barbell),,79D0BB3A,weight_reps,barbell,library (maptest)
 Bench Press (Cable),Chest,exact,Bench Press (Cable),,99C1F2AD,weight_reps,machine,
-Bench Press (Dumbbell),Chest,exact,Bench Press (Dumbbell),,3601968B,weight_reps,dumbbell,
-Bench Press (Smith Machine),Chest,exact,Bench Press (Smith Machine),,0FBF7195,weight_reps,machine,
-Bench Press - Close Grip (Barbell),Triceps,exact,Bench Press - Close Grip (Barbell),,35B51B87,weight_reps,barbell,
+Bench Press (Dumbbell),Chest,exact,Bench Press (Dumbbell),,3601968B,weight_reps,dumbbell,library (maptest)
+Bench Press (Smith Machine),Chest,exact,Bench Press (Smith Machine),,0FBF7195,weight_reps,machine,library (maptest)
+Bench Press - Close Grip (Barbell),Triceps,exact,Bench Press - Close Grip (Barbell),,35B51B87,weight_reps,barbell,library (maptest)
 Bench Press - Wide Grip (Barbell),Chest,exact,Bench Press - Wide Grip (Barbell),,E644F828,weight_reps,barbell,
-Bent Over Row (Band),Upper Back,exact,Bent Over Row (Band),,EA820646,weight_reps,resistance_band,
-Bent Over Row (Barbell),Upper Back,exact,Bent Over Row (Barbell),,55E6546F,weight_reps,barbell,
-Bent Over Row (Dumbbell),Upper Back,exact,Bent Over Row (Dumbbell),,23E92538,weight_reps,dumbbell,
-Bent Over Row (Smith Machine),Upper Back,none-found,,,EB813C91,weight_reps,machine,
-Bicep Curl (Barbell),Biceps,exact,Bicep Curl (Barbell),,A5AC6449,weight_reps,barbell,
+Bent Over Row (Band),Upper Back,exact,Bent Over Row (Band),,EA820646,weight_reps,resistance_band,library (maptest)
+Bent Over Row (Barbell),Upper Back,exact,Bent Over Row (Barbell),,55E6546F,weight_reps,barbell,library (maptest)
+Bent Over Row (Dumbbell),Upper Back,exact,Bent Over Row (Dumbbell),,23E92538,weight_reps,dumbbell,library (maptest)
+Bent Over Row (Smith Machine),Upper Back,none-found,,,EB813C91,weight_reps,machine,library (maptest)
+Bicep Curl (Barbell),Biceps,exact,Bicep Curl (Barbell),,A5AC6449,weight_reps,barbell,library (maptest)
 Bicep Curl (Cable),Biceps,exact,Bicep Curl (Cable),,ADA8623C,weight_reps,machine,
-Bicep Curl (Dumbbell),Biceps,exact,Bicep Curl (Dumbbell),,37FCC2BB,weight_reps,dumbbell,
-Bicep Curl (Machine),Biceps,exact,Bicep Curl (Machine),,AF328E3D,weight_reps,machine,
-Bicep Curl (Suspension),Biceps,none-found,,,,,,
-Bicycle Crunch,Abdominals,exact,Bicycle Crunch,,A41C7261,reps_only,none,
+Bicep Curl (Dumbbell),Biceps,exact,Bicep Curl (Dumbbell),,37FCC2BB,weight_reps,dumbbell,library (maptest)
+Bicep Curl (Machine),Biceps,exact,Bicep Curl (Machine),,AF328E3D,weight_reps,machine,library (maptest)
+Bicep Curl (Suspension),Biceps,none-found,,,,,,library (maptest)
+Bicycle Crunch,Abdominals,exact,Bicycle Crunch,,A41C7261,reps_only,none,library (maptest)
 Bicycle Crunch Raised Legs,Abdominals,none-found,,,594450D2,reps_only,none,
-Bird Dog,Glutes,none-found,,,,,,
-Box Jump,Quadriceps,exact,Box Jump,,56092DD1,reps_only,other,
+Bird Dog,Glutes,none-found,,,,,,library (maptest)
+Box Jump,Quadriceps,exact,Box Jump,,56092DD1,reps_only,other,library (maptest)
 Box Squat (Barbell),Quadriceps,exact,Box Squat (Barbell),,38FC1AB9,weight_reps,barbell,
 Boxing,Cardio,none-found,,,,,,
-Bulgarian Split Squat (Barbell),Quadriceps,none-found,,,0F24286A,weight_reps,barbell,
-Bulgarian Split Squat (Dumbbell),Quadriceps,none-found,,,B5D3A742,weight_reps,dumbbell,
-Burpee,Full Body,exact,Burpee,,BB792A36,reps_only,none,
-Burpee Broad Jumps,Full Body,none-found,,,115CC72C,distance_duration,none,
+Bulgarian Split Squat (Barbell),Quadriceps,none-found,,,0F24286A,weight_reps,barbell,library (maptest)
+Bulgarian Split Squat (Dumbbell),Quadriceps,none-found,,,B5D3A742,weight_reps,dumbbell,library (maptest)
+Burpee,Full Body,exact,Burpee,,BB792A36,reps_only,none,library (maptest)
+Burpee Broad Jumps,Full Body,none-found,,,115CC72C,distance_duration,none,library (maptest)
 Burpee Over the Bar,Full Body,none-found,,,86B00DDE,reps_only,none,
 Butterfly (Pec Deck),Chest,none-found,,,,,,
 Cable Core Pallof Press,Abdominals,none-found,,,CC55119B,weight_reps,machine,
-Cable Crunch,Abdominals,exact,Cable Crunch,,23A48484,weight_reps,machine,
+Cable Crunch,Abdominals,exact,Cable Crunch,,23A48484,weight_reps,machine,library (maptest)
 Cable Fly Crossovers,Chest,none-found,,,651F844C,weight_reps,machine,
-Cable Pull Through,Glutes,exact,Cable Pull Through,,8C331CD8,weight_reps,machine,
+Cable Pull Through,Glutes,exact,Cable Pull Through,,8C331CD8,weight_reps,machine,library (maptest)
 Cable Twist (Down to up),Abdominals,none-found,,,92D858EA,weight_reps,machine,
 Cable Twist (Up to down),Abdominals,none-found,,,A2D838BD,weight_reps,machine,
 Calf Extension (Machine),Calves,none-found,,Back Extension (Machine),47B9DF13,weight_reps,machine,
@@ -56,145 +56,145 @@ Calf Press (Machine),Calves,none-found,,,91237BDD,weight_reps,machine,
 Chest Dip,Chest,exact,Chest Dip,,6FCD7755,reps_only,machine,
 Chest Dip (Assisted),Chest,exact,Chest Dip (Assisted),,E9E4089F,bodyweight_assisted,machine,
 Chest Dip (Weighted),Chest,none-found,,,29472BE1,bodyweight_weighted,machine,
-Chest Fly (Band),Chest,exact,Chest Fly (Band),,DDB7C19F,weight_reps,resistance_band,
-Chest Fly (Dumbbell),Chest,exact,Chest Fly (Dumbbell),,12017185,weight_reps,dumbbell,
+Chest Fly (Band),Chest,exact,Chest Fly (Band),,DDB7C19F,weight_reps,resistance_band,library (maptest)
+Chest Fly (Dumbbell),Chest,exact,Chest Fly (Dumbbell),,12017185,weight_reps,dumbbell,library (maptest)
 Chest Fly (Machine),Chest,renamed-on-import,Chest Fly,,78683336,weight_reps,machine,
-Chest Fly (Suspension),Chest,none-found,,,720B0D70,reps_only,suspension,
-Chest Press (Band),Chest,exact,Chest Press (Band),,EAC7D9C5,weight_reps,resistance_band,
-Chest Press (Machine),Chest,exact,Chest Press (Machine),,7EB3F7C3,weight_reps,machine,
+Chest Fly (Suspension),Chest,none-found,,,720B0D70,reps_only,suspension,library (maptest)
+Chest Press (Band),Chest,exact,Chest Press (Band),,EAC7D9C5,weight_reps,resistance_band,library (maptest)
+Chest Press (Machine),Chest,exact,Chest Press (Machine),,7EB3F7C3,weight_reps,machine,library (maptest)
 Chest Supported Incline Row (Dumbbell),Upper Back,renamed-on-import,Incline Row (Dumbbell),,,,,
 Chest Supported Reverse Fly (Dumbbell),Shoulders,none-found,,,,,,
 Chest Supported T Bar Row,Upper Back,none-found,,,,,,
 Chest Supported Y Raise (Dumbbell),Shoulders,none-found,,,,,,
-Chin Up,Lats,exact,Chin Up,,29083183,reps_only,machine,
+Chin Up,Lats,exact,Chin Up,,29083183,reps_only,machine,library (maptest)
 Chin Up (Assisted),Lats,exact,Chin Up (Assisted),,D23C609B,bodyweight_assisted,machine,
 Chin Up (Weighted),Lats,none-found,,,023943F1,bodyweight_weighted,machine,
-Clamshell,Glutes,none-found,,,CC016611,reps_only,resistance_band,
-Clap Push Ups,Chest,none-found,,,,,,
-Clean,Full Body,none-found,,,,,,
-Clean and Jerk,Full Body,none-found,,,,,,
-Clean and Press,Full Body,none-found,,,D3095577,weight_reps,barbell,
-Clean Pull,Full Body,none-found,,,,,,
+Clamshell,Glutes,none-found,,,CC016611,reps_only,resistance_band,library (maptest)
+Clap Push Ups,Chest,none-found,,,,,,library (maptest)
+Clean,Full Body,none-found,,,,,,library (maptest)
+Clean and Jerk,Full Body,none-found,,,,,,library (maptest)
+Clean and Press,Full Body,none-found,,,D3095577,weight_reps,barbell,library (maptest)
+Clean Pull,Full Body,none-found,,,,,,library (maptest)
 Climbing,Cardio,exact,Climbing,,,,,
-Concentration Curl,Biceps,renamed-on-import,Concentration Curl (Dumbbell),,,,,
-Cross Body Hammer Curl,Biceps,none-found,,,,,,
-Crunch,Abdominals,exact,Crunch,,,,,
-Crunch (Machine),Abdominals,exact,Crunch (Machine),,EB43ADD4,weight_reps,machine,
+Concentration Curl,Biceps,renamed-on-import,Concentration Curl (Dumbbell),,,,,library (maptest)
+Cross Body Hammer Curl,Biceps,none-found,,,,,,library (maptest)
+Crunch,Abdominals,exact,Crunch,,,,,library (maptest)
+Crunch (Machine),Abdominals,exact,Crunch (Machine),,EB43ADD4,weight_reps,machine,library (maptest)
 Crunch (Weighted),Abdominals,none-found,,,,,,
-Curtsy Lunge (Dumbbell),Quadriceps,none-found,,,,,,
+Curtsy Lunge (Dumbbell),Quadriceps,none-found,,,,,,library (maptest)
 Cycling,Cardio,exact,Cycling,,,,,
-Dead Bug,Abdominals,none-found,,,,,,
-Dead Hang,Upper Back,none-found,,,,,,
-Deadlift (Band),Glutes,exact,Deadlift (Band),,,,,
-Deadlift (Barbell),Glutes,exact,Deadlift (Barbell),,,,,
-Deadlift (Dumbbell),Glutes,exact,Deadlift (Dumbbell),,,,,
-Deadlift (Smith Machine),Glutes,exact,Deadlift (Smith Machine),,,,,
+Dead Bug,Abdominals,none-found,,,,,,library (maptest)
+Dead Hang,Upper Back,none-found,,,,,,library (maptest)
+Deadlift (Band),Glutes,exact,Deadlift (Band),,,,,library (maptest)
+Deadlift (Barbell),Glutes,exact,Deadlift (Barbell),,,,,library (maptest)
+Deadlift (Dumbbell),Glutes,exact,Deadlift (Dumbbell),,,,,library (maptest)
+Deadlift (Smith Machine),Glutes,exact,Deadlift (Smith Machine),,,,,library (maptest)
 Deadlift (Trap bar),Glutes,none-found,,,,,,
 Deadlift High Pull,Full Body,none-found,,,,,,
-Decline Bench Press (Barbell),Chest,exact,Decline Bench Press (Barbell),,DA0F0470,weight_reps,barbell,
-Decline Bench Press (Dumbbell),Chest,exact,Decline Bench Press (Dumbbell),,,,,
-Decline Bench Press (Machine),Chest,none-found,,Decline Bench Press (Smith Machine),,,,
-Decline Bench Press (Smith Machine),Chest,exact,Decline Bench Press (Smith Machine),,,,,
+Decline Bench Press (Barbell),Chest,exact,Decline Bench Press (Barbell),,DA0F0470,weight_reps,barbell,library (maptest)
+Decline Bench Press (Dumbbell),Chest,exact,Decline Bench Press (Dumbbell),,,,,library (maptest)
+Decline Bench Press (Machine),Chest,none-found,,Decline Bench Press (Smith Machine),,,,library (maptest)
+Decline Bench Press (Smith Machine),Chest,exact,Decline Bench Press (Smith Machine),,,,,library (maptest)
 Decline Chest Fly (Dumbbell),Chest,none-found,,Incline Chest Fly (Dumbbell),A351AED7,weight_reps,dumbbell,
 Decline Crunch,Abdominals,exact,Decline Crunch,,,,,
 Decline Crunch (Weighted),Abdominals,none-found,,,,,,
-Decline Push Up,Chest,none-found,,,,,,
-Diamond Push Up,Triceps,none-found,,,,,,
+Decline Push Up,Chest,none-found,,,,,,library (maptest)
+Diamond Push Up,Triceps,none-found,,,,,,library (maptest)
 Downward Dog,Full Body,none-found,,,,,,
-Drag Curl,Biceps,none-found,,,,,,
+Drag Curl,Biceps,none-found,,,,,,library (maptest)
 Dragon Flag,Abdominals,none-found,,,,,,
 Dragonfly,Abdominals,none-found,,,,,,
-Dumbbell Row,Lats,renamed-on-import,Bent Over One Arm Row (Dumbbell),,,,,
-Dumbbell Snatch,Full Body,none-found,,,,,,
+Dumbbell Row,Lats,renamed-on-import,Bent Over One Arm Row (Dumbbell),,,,,library (maptest)
+Dumbbell Snatch,Full Body,none-found,,,,,,library (maptest)
 Dumbbell Squeeze Press,Chest,none-found,,,,,,
-Dumbbell Step Up,Quadriceps,none-found,,,,,,
+Dumbbell Step Up,Quadriceps,none-found,,,,,,library (maptest)
 Elbow to Knee,Abdominals,none-found,,,,,,
 Elliptical Trainer,Cardio,renamed-on-import,Elliptical Machine,,,,,
 EZ Bar Biceps Curl,Biceps,none-found,,,,,,
 Face Pull,Shoulders,renamed-on-import,Face Pull (Cable),,,,,
-Farmers Walk,Full Body,none-found,,,,,,
+Farmers Walk,Full Body,none-found,,,,,,library (maptest)
 Feet Up Bench Press (Barbell),Chest,none-found,,,,,,
-Fire Hydrants,Glutes,none-found,,,,,,
-Floor Press (Barbell),Chest,exact,Floor Press (Barbell),,D53F2886,weight_reps,barbell,
-Floor Press (Dumbbell),Chest,none-found,,,,,,
+Fire Hydrants,Glutes,none-found,,,,,,library (maptest)
+Floor Press (Barbell),Chest,exact,Floor Press (Barbell),,D53F2886,weight_reps,barbell,library (maptest)
+Floor Press (Dumbbell),Chest,none-found,,,,,,library (maptest)
 Floor Triceps Dip,Triceps,none-found,,,,,,
-Flutter Kicks,Abdominals,none-found,,,,,,
+Flutter Kicks,Abdominals,none-found,,,,,,library (maptest)
 Frog Jumps,Quadriceps,none-found,,,,,,
-Frog Pumps (Dumbbell),Glutes,none-found,,,,,,
+Frog Pumps (Dumbbell),Glutes,none-found,,,,,,library (maptest)
 Front Lever Hold,Full Body,none-found,,,,,,
 Front Lever Raise,Full Body,none-found,,,,,,
-Front Raise (Band),Shoulders,exact,Front Raise (Band),,,,,
-Front Raise (Barbell),Shoulders,exact,Front Raise (Barbell),,,,,
+Front Raise (Band),Shoulders,exact,Front Raise (Band),,,,,library (maptest)
+Front Raise (Barbell),Shoulders,exact,Front Raise (Barbell),,,,,library (maptest)
 Front Raise (Cable),Shoulders,exact,Front Raise (Cable),,,,,
-Front Raise (Dumbbell),Shoulders,exact,Front Raise (Dumbbell),,,,,
+Front Raise (Dumbbell),Shoulders,exact,Front Raise (Dumbbell),,,,,library (maptest)
 Front Raise (Suspension),Shoulders,none-found,,,,,,
-Front Squat,Quadriceps,none-found,,,,,,
+Front Squat,Quadriceps,none-found,,,,,,library (maptest)
 Full Squat,Quadriceps,none-found,,,,,,
-Glute Bridge,Glutes,none-found,,,,,,
-Glute Bridge (Barbell),Glutes,none-found,,,,,,
+Glute Bridge,Glutes,none-found,,,,,,library (maptest)
+Glute Bridge (Barbell),Glutes,none-found,,,,,,library (maptest)
 Glute Ham Raise,Hamstrings,exact,Glute Ham Raise,,,,,
-Glute Kickback (Machine),Glutes,exact,Glute Kickback (Machine),,,,,
+Glute Kickback (Machine),Glutes,exact,Glute Kickback (Machine),,,,,library (maptest)
 Glute Kickback on Floor,Glutes,none-found,,,,,,
 Goblet Squat,Quadriceps,none-found,,,,,,
-Good Morning (Barbell),Hamstrings,exact,Good Morning (Barbell),,,,,
+Good Morning (Barbell),Hamstrings,exact,Good Morning (Barbell),,,,,library (maptest)
 Gorilla Row (Kettlebell),Upper Back,none-found,,,,,,
 Hack Squat,Quadriceps,exact,Hack Squat,,,,,
 Hack Squat (Machine),Quadriceps,renamed-on-import,Hack Squat,,,,,
-Hammer Curl (Band),Biceps,exact,Hammer Curl (Band),,,,,
+Hammer Curl (Band),Biceps,exact,Hammer Curl (Band),,,,,library (maptest)
 Hammer Curl (Cable),Biceps,exact,Hammer Curl (Cable),,,,,
-Hammer Curl (Dumbbell),Biceps,exact,Hammer Curl (Dumbbell),,,,,
+Hammer Curl (Dumbbell),Biceps,exact,Hammer Curl (Dumbbell),,,,,library (maptest)
 Handstand Hold,Full Body,none-found,,,,,,
-Handstand Push Up,Shoulders,exact,Handstand Push Up,,,,,
+Handstand Push Up,Shoulders,exact,Handstand Push Up,,,,,library (maptest)
 Hang Clean,Full Body,none-found,,,,,,
-Hang Snatch,Full Body,none-found,,,,,,
-Hanging Knee Raise,Abdominals,exact,Hanging Knee Raise,,,,,
-Hanging Leg Raise,Abdominals,exact,Hanging Leg Raise,,,,,
-Heel Taps,Abdominals,none-found,,,567FB505,reps_only,none,
+Hang Snatch,Full Body,none-found,,,,,,library (maptest)
+Hanging Knee Raise,Abdominals,exact,Hanging Knee Raise,,,,,library (maptest)
+Hanging Leg Raise,Abdominals,exact,Hanging Leg Raise,,,,,library (maptest)
+Heel Taps,Abdominals,none-found,,,567FB505,reps_only,none,library (maptest)
 Hex Press (Dumbbell),Chest,none-found,,,,,,
 High Knee Skips,Full Body,exact,High Knee Skips,,,,,
-High Knees,Full Body,none-found,,,,,,
+High Knees,Full Body,none-found,,,,,,library (maptest)
 HIIT,Cardio,none-found,,,,,,
 Hiking,Cardio,exact,Hiking,,,,,
-Hip Abduction (Cable),Abductors,none-found,,,,,,
+Hip Abduction (Cable),Abductors,none-found,,,,,,library (maptest)
 Hip Abduction (Machine),Abductors,renamed-on-import,Hip Abductor (Machine),,,,,
-Hip Adduction (Cable),Adductors,none-found,,,,,,
+Hip Adduction (Cable),Adductors,none-found,,,,,,library (maptest)
 Hip Adduction (Machine),Adductors,renamed-on-import,Hip Adductor (Machine),,,,,
-Hip Thrust,Glutes,none-found,,,,,,
-Hip Thrust (Barbell),Glutes,exact,Hip Thrust (Barbell),,,,,
-Hip Thrust (Dumbbell),Glutes,none-found,,,,,,
+Hip Thrust,Glutes,none-found,,,,,,library (maptest)
+Hip Thrust (Barbell),Glutes,exact,Hip Thrust (Barbell),,,,,library (maptest)
+Hip Thrust (Dumbbell),Glutes,none-found,,,,,,library (maptest)
 Hip Thrust (Machine),Glutes,none-found,,,,,,
-Hip Thrust (Smith Machine),Glutes,none-found,,,,,,
-Hollow Rock,Abdominals,none-found,,,,,,
-Incline Bench Press (Barbell),Chest,exact,Incline Bench Press (Barbell),,,,,
-Incline Bench Press (Dumbbell),Chest,exact,Incline Bench Press (Dumbbell),,,,,
-Incline Bench Press (Smith Machine),Chest,exact,Incline Bench Press (Smith Machine),,,,,
-Incline Chest Fly (Dumbbell),Chest,exact,Incline Chest Fly (Dumbbell),,,,,
+Hip Thrust (Smith Machine),Glutes,none-found,,,,,,library (maptest)
+Hollow Rock,Abdominals,none-found,,,,,,library (maptest)
+Incline Bench Press (Barbell),Chest,exact,Incline Bench Press (Barbell),,,,,library (maptest)
+Incline Bench Press (Dumbbell),Chest,exact,Incline Bench Press (Dumbbell),,,,,library (maptest)
+Incline Bench Press (Smith Machine),Chest,exact,Incline Bench Press (Smith Machine),,,,,library (maptest)
+Incline Chest Fly (Dumbbell),Chest,exact,Incline Chest Fly (Dumbbell),,,,,library (maptest)
 Incline Chest Press (Machine),Chest,exact,Incline Chest Press (Machine),,FBF92739,weight_reps,machine,
-Incline Push Ups,Chest,none-found,,,,,,
-Inverted Row,Upper Back,none-found,,,425805F4,reps_only,machine,
+Incline Push Ups,Chest,none-found,,,,,,library (maptest)
+Inverted Row,Upper Back,none-found,,,425805F4,reps_only,machine,library (maptest)
 Iso-Lateral Chest Press (Machine),Chest,exact,Iso-Lateral Chest Press (Machine),,24706DCD,weight_reps,machine,
 Iso-Lateral High Row (Machine),Lats,none-found,,Iso-Lateral Row (Machine),,,,
 Iso-Lateral Low Row,Upper Back,none-found,,,,,,
 Iso-Lateral Row (Machine),Upper Back,exact,Iso-Lateral Row (Machine),,,,,
-Jack Knife (Suspension),Abdominals,none-found,,,D410F649,reps_only,suspension,
-Jackknife Sit Up,Abdominals,exact,Jackknife Sit Up,,,,,
-JM Press (Barbell),Triceps,none-found,,,,,,
-Jump Rope,Cardio,exact,Jump Rope,,,,,
+Jack Knife (Suspension),Abdominals,none-found,,,D410F649,reps_only,suspension,library (maptest)
+Jackknife Sit Up,Abdominals,exact,Jackknife Sit Up,,,,,library (maptest)
+JM Press (Barbell),Triceps,none-found,,,,,,library (maptest)
+Jump Rope,Cardio,exact,Jump Rope,,,,,library (maptest)
 Jump Shrug,Full Body,none-found,,,,,,
-Jump Squat,Quadriceps,exact,Jump Squat,,,,,
-Jumping Jack,Full Body,exact,Jumping Jack,,,,,
+Jump Squat,Quadriceps,exact,Jump Squat,,,,,library (maptest)
+Jumping Jack,Full Body,exact,Jumping Jack,,,,,library (maptest)
 Jumping Lunge,Quadriceps,none-found,,,,,,
-Kettlebell Around the World,Shoulders,none-found,,,55BA475A,weight_reps,kettlebell,
-Kettlebell Clean,Full Body,none-found,,,,,,
-Kettlebell Curl,Biceps,none-found,,,,,,
+Kettlebell Around the World,Shoulders,none-found,,,55BA475A,weight_reps,kettlebell,library (maptest)
+Kettlebell Clean,Full Body,none-found,,,,,,library (maptest)
+Kettlebell Curl,Biceps,none-found,,,,,,library (maptest)
 Kettlebell Goblet Squat,Quadriceps,renamed-on-import,Goblet Squat (Kettlebell),,,,,
-Kettlebell Halo,Shoulders,none-found,,,,,,
-Kettlebell High Pull,Full Body,none-found,,,,,,
-Kettlebell Shoulder Press,Shoulders,none-found,,,6433CD93,weight_reps,kettlebell,
-Kettlebell Snatch,Full Body,none-found,,,,,,
-Kettlebell Swing,Full Body,exact,Kettlebell Swing,,,,,
-Kettlebell Turkish Get Up,Full Body,exact,Kettlebell Turkish Get Up,,,,,
-Kipping Pull Up,Lats,exact,Kipping Pull Up,,,,,
+Kettlebell Halo,Shoulders,none-found,,,,,,library (maptest)
+Kettlebell High Pull,Full Body,none-found,,,,,,library (maptest)
+Kettlebell Shoulder Press,Shoulders,none-found,,,6433CD93,weight_reps,kettlebell,library (maptest)
+Kettlebell Snatch,Full Body,none-found,,,,,,library (maptest)
+Kettlebell Swing,Full Body,exact,Kettlebell Swing,,,,,library (maptest)
+Kettlebell Turkish Get Up,Full Body,exact,Kettlebell Turkish Get Up,,,,,library (maptest)
+Kipping Pull Up,Lats,exact,Kipping Pull Up,,,,,library (maptest)
 Knee Raise Parallel Bars,Abdominals,none-found,,,,,,
 Kneeling Pulldown (band),Lats,case-differs,Kneeling Pulldown (Band),,D82EA543,weight_reps,machine,
 Kneeling Push Up,Chest,none-found,,,,,,
@@ -202,78 +202,78 @@ L-Sit Hold,Abdominals,none-found,,,,,,
 Landmine 180,Abdominals,none-found,,,,,,
 Landmine Row,Upper Back,none-found,,,,,,
 Landmine Squat and Press,Full Body,none-found,,,,,,
-Lat Pulldown (Band),Lats,none-found,,,,,,
-Lat Pulldown (Cable),Lats,exact,Lat Pulldown (Cable),,,,,
-Lat Pulldown (Machine),Lats,exact,Lat Pulldown (Machine),,,,,
+Lat Pulldown (Band),Lats,none-found,,,,,,library (maptest)
+Lat Pulldown (Cable),Lats,exact,Lat Pulldown (Cable),,,,,library (maptest)
+Lat Pulldown (Machine),Lats,exact,Lat Pulldown (Machine),,,,,library (maptest)
 Lat Pulldown - Close Grip (Cable),Lats,none-found,,Lat Pulldown - Wide Grip (Cable),,,,
 Lateral Band Walks,Glutes,none-found,,,,,,
 Lateral Box Jump,Quadriceps,exact,Lateral Box Jump,,07EBC4DC,reps_only,other,
 Lateral Leg Raises,Glutes,none-found,,,,,,
-Lateral Lunge,Quadriceps,none-found,,,,,,
-Lateral Raise (Band),Shoulders,exact,Lateral Raise (Band),,,,,
-Lateral Raise (Cable),Shoulders,exact,Lateral Raise (Cable),,,,,
-Lateral Raise (Dumbbell),Shoulders,exact,Lateral Raise (Dumbbell),,,,,
-Lateral Raise (Machine),Shoulders,exact,Lateral Raise (Machine),,,,,
+Lateral Lunge,Quadriceps,none-found,,,,,,library (maptest)
+Lateral Raise (Band),Shoulders,exact,Lateral Raise (Band),,,,,library (maptest)
+Lateral Raise (Cable),Shoulders,exact,Lateral Raise (Cable),,,,,library (maptest)
+Lateral Raise (Dumbbell),Shoulders,exact,Lateral Raise (Dumbbell),,,,,library (maptest)
+Lateral Raise (Machine),Shoulders,exact,Lateral Raise (Machine),,,,,library (maptest)
 Lateral Squat,Quadriceps,none-found,,,,,,
-Leg Extension (Machine),Quadriceps,exact,Leg Extension (Machine),,,,,
+Leg Extension (Machine),Quadriceps,exact,Leg Extension (Machine),,,,,library (maptest)
 Leg Press (Machine),Quadriceps,renamed-on-import,Leg Press,,,,,
 Leg Press Horizontal (Machine),Quadriceps,none-found,,,,,,
 Leg Raise Parallel Bars,Abdominals,none-found,,,,,,
 Low Cable Fly Crossovers,Chest,none-found,,,293483AD,weight_reps,machine,
-Low Row (Suspension),Upper Back,none-found,,,,,,
-Lunge,Quadriceps,renamed-on-import,Lunge (Bodyweight),,,,,
-Lunge (Barbell),Quadriceps,exact,Lunge (Barbell),,,,,
-Lunge (Dumbbell),Quadriceps,exact,Lunge (Dumbbell),,,,,
+Low Row (Suspension),Upper Back,none-found,,,,,,library (maptest)
+Lunge,Quadriceps,renamed-on-import,Lunge (Bodyweight),,,,,library (maptest)
+Lunge (Barbell),Quadriceps,exact,Lunge (Barbell),,,,,library (maptest)
+Lunge (Dumbbell),Quadriceps,exact,Lunge (Dumbbell),,,,,library (maptest)
 Lying Knee Raise,Abdominals,none-found,,,,,,
-Lying Leg Curl (Machine),Hamstrings,exact,Lying Leg Curl (Machine),,,,,
-Lying Leg Raise,Abdominals,none-found,,,,,,
+Lying Leg Curl (Machine),Hamstrings,exact,Lying Leg Curl (Machine),,,,,library (maptest)
+Lying Leg Raise,Abdominals,none-found,,,,,,library (maptest)
 Lying Neck Curls,Neck,none-found,,,,,,
 Lying Neck Curls (Weighted),Neck,none-found,,,,,,
 Lying Neck Extension,Neck,none-found,,,,,,
 Lying Neck Extension (Weighted),Neck,none-found,,,,,,
 Meadows Rows (Barbell),Upper Back,none-found,,,,,,
-Mountain Climber,Full Body,exact,Mountain Climber,,,,,
-Muscle Up,Full Body,exact,Muscle Up,,,,,
+Mountain Climber,Full Body,exact,Mountain Climber,,,,,library (maptest)
+Muscle Up,Full Body,exact,Muscle Up,,,,,library (maptest)
 Negative Pull Up,Lats,none-found,,,,,,
-Nordic Hamstrings Curls,Hamstrings,none-found,,,,,,
+Nordic Hamstrings Curls,Hamstrings,none-found,,,,,,library (maptest)
 Oblique Crunch,Abdominals,exact,Oblique Crunch,,,,,
 One Arm Push Up,Chest,none-found,,,,,,
 Overhead Curl (Cable),Biceps,none-found,,,,,,
 Overhead Dumbbell Lunge,Quadriceps,none-found,,,,,,
 Overhead Plate Raise,Shoulders,none-found,,,,,,
-Overhead Press (Barbell),Shoulders,exact,Overhead Press (Barbell),,,,,
-Overhead Press (Dumbbell),Shoulders,exact,Overhead Press (Dumbbell),,,,,
-Overhead Press (Smith Machine),Shoulders,exact,Overhead Press (Smith Machine),,,,,
-Overhead Squat,Full Body,none-found,,,,,,
+Overhead Press (Barbell),Shoulders,exact,Overhead Press (Barbell),,,,,library (maptest)
+Overhead Press (Dumbbell),Shoulders,exact,Overhead Press (Dumbbell),,,,,library (maptest)
+Overhead Press (Smith Machine),Shoulders,exact,Overhead Press (Smith Machine),,,,,library (maptest)
+Overhead Squat,Full Body,none-found,,,,,,library (maptest)
 Overhead Triceps Extension (Cable),Triceps,none-found,,,,,,
 Partial Glute Bridge (Barbell),Glutes,none-found,,,,,,
 Pause Squat (Barbell),Quadriceps,none-found,,,,,,
 Pendlay Row (Barbell),Upper Back,exact,Pendlay Row (Barbell),,018ADC12,weight_reps,barbell,
-Pendulum Squat (Machine),Quadriceps,none-found,,,,,,
-Pike Pushup,Shoulders,none-found,,,,,,
+Pendulum Squat (Machine),Quadriceps,none-found,,,,,,library (maptest)
+Pike Pushup,Shoulders,none-found,,,,,,library (maptest)
 Pilates,Full Body,none-found,,,,,,
 Pinwheel Curl (Dumbbell),Biceps,none-found,,,942BAD12,weight_reps,dumbbell,
-Pistol Squat,Quadriceps,exact,Pistol Squat,,,,,
-Plank,Abdominals,exact,Plank,,,,,
+Pistol Squat,Quadriceps,exact,Pistol Squat,,,,,library (maptest)
+Plank,Abdominals,exact,Plank,,,,,library (maptest)
 Plank Pushup,Chest,none-found,,,,,,
 Plate Curl,Biceps,none-found,,,,,,
 Plate Front Raise,Shoulders,none-found,,,,,,
 Plate Press,Chest,none-found,,,982734D4,weight_reps,plate,
 Plate Squeeze (Svend Press),Chest,none-found,,,,,,
-Power Clean,Full Body,exact,Power Clean,,,,,
-Power Snatch,Full Body,none-found,,,,,,
-Preacher Curl (Barbell),Biceps,exact,Preacher Curl (Barbell),,,,,
-Preacher Curl (Dumbbell),Biceps,exact,Preacher Curl (Dumbbell),,,,,
-Preacher Curl (Machine),Biceps,exact,Preacher Curl (Machine),,,,,
+Power Clean,Full Body,exact,Power Clean,,,,,library (maptest)
+Power Snatch,Full Body,none-found,,,,,,library (maptest)
+Preacher Curl (Barbell),Biceps,exact,Preacher Curl (Barbell),,,,,library (maptest)
+Preacher Curl (Dumbbell),Biceps,exact,Preacher Curl (Dumbbell),,,,,library (maptest)
+Preacher Curl (Machine),Biceps,exact,Preacher Curl (Machine),,,,,library (maptest)
 Press Under,Full Body,none-found,,,,,,
-Pull Up,Lats,exact,Pull Up,,,,,
+Pull Up,Lats,exact,Pull Up,,,,,library (maptest)
 Pull Up (Assisted),Lats,exact,Pull Up (Assisted),,,,,
-Pull Up (Band),Lats,exact,Pull Up (Band),,,,,
+Pull Up (Band),Lats,exact,Pull Up (Band),,,,,library (maptest)
 Pull Up (Weighted),Lats,none-found,,,,,,
-Pullover (Dumbbell),Lats,exact,Pullover (Dumbbell),,,,,
+Pullover (Dumbbell),Lats,exact,Pullover (Dumbbell),,,,,library (maptest)
 Pullover (Machine),Lats,exact,Pullover (Machine),,B123DD01,weight_reps,machine,
-Push Press,Shoulders,exact,Push Press,,,,,
-Push Up,Chest,exact,Push Up,,,,,
+Push Press,Shoulders,exact,Push Press,,,,,library (maptest)
+Push Up,Chest,exact,Push Up,,,,,library (maptest)
 Push Up (Weighted),Chest,none-found,,,,,,
 Push Up - Close Grip,Chest,none-found,,,,,,
 Rack Pull,Upper Back,none-found,,,,,,
@@ -282,8 +282,8 @@ Rear Delt Reverse Fly (Dumbbell),Shoulders,none-found,,,,,,
 Rear Delt Reverse Fly (Machine),Shoulders,none-found,,,,,,
 Rear Kick (Machine),Glutes,none-found,,,,,,
 Recumbent Bike,Cardio,none-found,,,,,,
-Renegade Row (Dumbbell),Upper Back,none-found,,,,,,
-Reverse Crunch,Abdominals,exact,Reverse Crunch,,,,,
+Renegade Row (Dumbbell),Upper Back,none-found,,,,,,library (maptest)
+Reverse Crunch,Abdominals,exact,Reverse Crunch,,,,,library (maptest)
 Reverse Curl (Barbell),Biceps,exact,Reverse Curl (Barbell),,,,,
 Reverse Curl (Cable),Biceps,none-found,,Reverse Fly (Cable),,,,
 Reverse Curl (Dumbbell),Biceps,exact,Reverse Curl (Dumbbell),,,,,
@@ -291,41 +291,41 @@ Reverse Fly Single Arm (Cable),Shoulders,none-found,,,,,,
 Reverse Grip Concentration Curl,Biceps,none-found,,,1FF4097B,weight_reps,dumbbell,
 Reverse Grip Lat Pulldown (Cable),Lats,none-found,,,,,,
 Reverse Grip Triceps Pushdown,Triceps,none-found,,,,,,
-Reverse Hyperextension,Glutes,none-found,,,,,,
-Reverse Lunge,Quadriceps,none-found,,,,,,
-Reverse Lunge (Barbell),Quadriceps,none-found,,,,,,
-Reverse Lunge (Dumbbell),Quadriceps,none-found,,,,,,
-Reverse Plank,Abdominals,exact,Reverse Plank,,,,,
+Reverse Hyperextension,Glutes,none-found,,,,,,library (maptest)
+Reverse Lunge,Quadriceps,none-found,,,,,,library (maptest)
+Reverse Lunge (Barbell),Quadriceps,none-found,,,,,,library (maptest)
+Reverse Lunge (Dumbbell),Quadriceps,none-found,,,,,,library (maptest)
+Reverse Plank,Abdominals,exact,Reverse Plank,,,,,library (maptest)
 Reverse Wrist Curl (Dumbbell),Forearms,none-found,,Reverse Curl (Dumbbell),,,,
-Ring Dips,Chest,none-found,,,,,,
-Ring Pull Up,Lats,none-found,,,,,,
+Ring Dips,Chest,none-found,,,,,,library (maptest)
+Ring Pull Up,Lats,none-found,,,,,,library (maptest)
 Ring Push Up,Chest,none-found,,,,,,
-Romanian Deadlift (Barbell),Hamstrings,exact,Romanian Deadlift (Barbell),,,,,
-Romanian Deadlift (Dumbbell),Hamstrings,exact,Romanian Deadlift (Dumbbell),,,,,
-Romanian Deadlift (Smith Machine),Hamstrings,none-found,,,,,,
+Romanian Deadlift (Barbell),Hamstrings,exact,Romanian Deadlift (Barbell),,,,,library (maptest)
+Romanian Deadlift (Dumbbell),Hamstrings,exact,Romanian Deadlift (Dumbbell),,,,,library (maptest)
+Romanian Deadlift (Smith Machine),Hamstrings,none-found,,,,,,library (maptest)
 Rope Cable Curl,Biceps,none-found,,,234897AB,weight_reps,machine,
-Rope Straight Arm Pulldown,Lats,none-found,,,,,,
+Rope Straight Arm Pulldown,Lats,none-found,,,,,,library (maptest)
 Rowing Machine,Cardio,renamed-on-import,Rowing (Machine),,,,,
 Running,Cardio,exact,Running,,,,,
 Russian Twist (Bodyweight),Abdominals,none-found,,,,,,
-Russian Twist (Weighted),Abdominals,none-found,,,,,,
+Russian Twist (Weighted),Abdominals,none-found,,,,,,library (maptest)
 Scapular Pull Ups,Upper Back,none-found,,,,,,
 Seal Row (Barbell),Upper Back,none-found,,,,,,
-Seal Row (Dumbbell),Upper Back,none-found,,,,,,
+Seal Row (Dumbbell),Upper Back,none-found,,,,,,library (maptest)
 Seated Cable Row - Bar Grip,Upper Back,none-found,,,,,,
 Seated Cable Row - Bar Wide Grip,Upper Back,none-found,,,,,,
 Seated Cable Row - V Grip (Cable),Upper Back,renamed-on-import,Seated Row (Cable),,,,,
-Seated Calf Raise,Calves,renamed-on-import,Seated Calf Raise (Machine),,,,,
+Seated Calf Raise,Calves,renamed-on-import,Seated Calf Raise (Machine),,,,,library (maptest)
 Seated Chest Flys (Cable),Chest,none-found,,,,,,
 Seated Dip Machine,Triceps,none-found,,,,,,
 Seated Incline Curl (Dumbbell),Biceps,renamed-on-import,Incline Curl (Dumbbell),,,,,
 Seated Incline Hammer Curl (Dumbbell),Biceps,none-found,,,,,,
 Seated Lateral Raise (Dumbbell),Shoulders,none-found,,Lateral Raise (Dumbbell),,,,
-Seated Leg Curl (Machine),Hamstrings,exact,Seated Leg Curl (Machine),,,,,
-Seated Overhead Press (Barbell),Shoulders,exact,Seated Overhead Press (Barbell),,,,,
+Seated Leg Curl (Machine),Hamstrings,exact,Seated Leg Curl (Machine),,,,,library (maptest)
+Seated Overhead Press (Barbell),Shoulders,exact,Seated Overhead Press (Barbell),,,,,library (maptest)
 Seated Overhead Press (Dumbbell),Shoulders,exact,Seated Overhead Press (Dumbbell),,,,,
 Seated Palms Up Wrist Curl,Forearms,none-found,,,1006DF48,weight_reps,dumbbell,
-Seated Row (Machine),Upper Back,exact,Seated Row (Machine),,,,,
+Seated Row (Machine),Upper Back,exact,Seated Row (Machine),,,,,library (maptest)
 Seated Shoulder Press (Machine),Shoulders,renamed-on-import,Shoulder Press (Machine),,,,,
 Seated Triceps Press,Triceps,none-found,,,,,,
 Seated Wrist Curl (Barbell),Forearms,none-found,,,,,,
@@ -333,67 +333,67 @@ Seated Wrist Extension (Barbell),Forearms,none-found,,,,,,
 Shoulder Press (Dumbbell),Shoulders,none-found,,,,,,
 Shoulder Press (Machine Plates),Shoulders,none-found,,Shoulder Press (Machine),,,,
 Shoulder Taps,Shoulders,none-found,,,,,,
-Shrug (Barbell),Traps,exact,Shrug (Barbell),,,,,
+Shrug (Barbell),Traps,exact,Shrug (Barbell),,,,,library (maptest)
 Shrug (Cable),Traps,none-found,,,,,,
-Shrug (Dumbbell),Traps,exact,Shrug (Dumbbell),,,,,
-Shrug (Machine),Traps,exact,Shrug (Machine),,,,,
-Shrug (Smith Machine),Traps,exact,Shrug (Smith Machine),,,,,
-Side Bend,Abdominals,none-found,,,,,,
-Side Bend (Dumbbell),Abdominals,exact,Side Bend (Dumbbell),,,,,
-Side Plank,Abdominals,exact,Side Plank,,,,,
+Shrug (Dumbbell),Traps,exact,Shrug (Dumbbell),,,,,library (maptest)
+Shrug (Machine),Traps,exact,Shrug (Machine),,,,,library (maptest)
+Shrug (Smith Machine),Traps,exact,Shrug (Smith Machine),,,,,library (maptest)
+Side Bend,Abdominals,none-found,,,,,,library (maptest)
+Side Bend (Dumbbell),Abdominals,exact,Side Bend (Dumbbell),,,,,library (maptest)
+Side Plank,Abdominals,exact,Side Plank,,,,,library (maptest)
 Single Arm Cable Crossover,Chest,none-found,,,8372BBCC,weight_reps,machine,
 Single Arm Cable Row,Upper Back,none-found,,,,,,
-Single Arm Curl (Cable),Biceps,none-found,,,,,,
-Single Arm Landmine Press (Barbell),Shoulders,none-found,,,,,,
+Single Arm Curl (Cable),Biceps,none-found,,,,,,library (maptest)
+Single Arm Landmine Press (Barbell),Shoulders,none-found,,,,,,library (maptest)
 Single Arm Lat Pulldown,Lats,none-found,,,,,,
-Single Arm Lateral Raise (Cable),Shoulders,none-found,,,,,,
+Single Arm Lateral Raise (Cable),Shoulders,none-found,,,,,,library (maptest)
 Single Arm Tricep Extension (Dumbbell),Triceps,none-found,,,,,,
 Single Arm Triceps Pushdown (Cable),Triceps,none-found,,,,,,
 Single Leg Extensions,Quadriceps,none-found,,,,,,
-Single Leg Glute Bridge,Glutes,none-found,,,,,,
-Single Leg Hip Thrust,Glutes,none-found,,,,,,
-Single Leg Hip Thrust (Dumbbell),Glutes,none-found,,,,,,
+Single Leg Glute Bridge,Glutes,none-found,,,,,,library (maptest)
+Single Leg Hip Thrust,Glutes,none-found,,,,,,library (maptest)
+Single Leg Hip Thrust (Dumbbell),Glutes,none-found,,,,,,library (maptest)
 Single Leg Press (Machine),Quadriceps,none-found,,,,,,
-Single Leg Romanian Deadlift (Barbell),Hamstrings,none-found,,,,,,
+Single Leg Romanian Deadlift (Barbell),Hamstrings,none-found,,,,,,library (maptest)
 Single Leg Romanian Deadlift (Dumbbell),Hamstrings,none-found,,,,,,
 Single Leg Standing Calf Raise,Calves,none-found,,,,,,
-Single Leg Standing Calf Raise (Barbell),Calves,none-found,,,,,,
+Single Leg Standing Calf Raise (Barbell),Calves,none-found,,,,,,library (maptest)
 Single Leg Standing Calf Raise (Dumbbell),Calves,none-found,,,,,,
 Single Leg Standing Calf Raise (Machine),Calves,none-found,,,,,,
 Sissy Squat (Weighted),Quadriceps,none-found,,,,,,
-Sit Up,Abdominals,exact,Sit Up,,,,,
+Sit Up,Abdominals,exact,Sit Up,,,,,library (maptest)
 Sit Up (Weighted),Abdominals,none-found,,,,,,
 Skating,Cardio,exact,Skating,,,,,
 Ski Erg,Cardio,none-found,,,,,,
 Skiing,Cardio,exact,Skiing,,,,,
-Skullcrusher (Barbell),Triceps,exact,Skullcrusher (Barbell),,,,,
-Skullcrusher (Dumbbell),Triceps,exact,Skullcrusher (Dumbbell),,,,,
+Skullcrusher (Barbell),Triceps,exact,Skullcrusher (Barbell),,,,,library (maptest)
+Skullcrusher (Dumbbell),Triceps,exact,Skullcrusher (Dumbbell),,,,,library (maptest)
 Sled Pull,Full Body,none-found,,,,,,
-Sled Push,Full Body,none-found,,,,,,
+Sled Push,Full Body,none-found,,,,,,library (maptest)
 Snatch,Full Body,none-found,,,,,,
 Snowboarding,Cardio,exact,Snowboarding,,,,,
-Spider Curl (Barbell),Biceps,none-found,,,,,,
-Spider Curl (Dumbbell),Biceps,none-found,,,,,,
+Spider Curl (Barbell),Biceps,none-found,,,,,,library (maptest)
+Spider Curl (Dumbbell),Biceps,none-found,,,,,,library (maptest)
 Spiderman,Abdominals,none-found,,,,,,
 Spinning,Cardio,renamed-on-import,Cycling (Indoor),,,,,
 Split Jerk,Full Body,none-found,,,,,,
-Split Squat (Dumbbell),Quadriceps,none-found,,,,,,
+Split Squat (Dumbbell),Quadriceps,none-found,,,,,,library (maptest)
 Sprints,Cardio,none-found,,,,,,
-Squat (Band),Quadriceps,exact,Squat (Band),,,,,
-Squat (Barbell),Quadriceps,exact,Squat (Barbell),,,,,
-Squat (Bodyweight),Quadriceps,exact,Squat (Bodyweight),,9694DA61,reps_only,none,
-Squat (Dumbbell),Quadriceps,exact,Squat (Dumbbell),,,,,
+Squat (Band),Quadriceps,exact,Squat (Band),,,,,library (maptest)
+Squat (Barbell),Quadriceps,exact,Squat (Barbell),,,,,library (maptest)
+Squat (Bodyweight),Quadriceps,exact,Squat (Bodyweight),,9694DA61,reps_only,none,library (maptest)
+Squat (Dumbbell),Quadriceps,exact,Squat (Dumbbell),,,,,library (maptest)
 Squat (Machine),Quadriceps,exact,Squat (Machine),,,,,
-Squat (Smith Machine),Quadriceps,exact,Squat (Smith Machine),,,,,
-Squat (Suspension),Quadriceps,none-found,,,,,,
+Squat (Smith Machine),Quadriceps,exact,Squat (Smith Machine),,,,,library (maptest)
+Squat (Suspension),Quadriceps,none-found,,,,,,library (maptest)
 Squat Row,Full Body,none-found,,,,,,
 Stair Machine (Floors),Cardio,none-found,,,,,,
 Stair Machine (Steps),Cardio,none-found,,,,,,
 Standing Cable Glute Kickbacks,Glutes,none-found,,,ACB2751D,weight_reps,machine,
-Standing Calf Raise,Calves,none-found,,,,,,
-Standing Calf Raise (Barbell),Calves,exact,Standing Calf Raise (Barbell),,,,,
-Standing Calf Raise (Dumbbell),Calves,exact,Standing Calf Raise (Dumbbell),,,,,
-Standing Calf Raise (Machine),Calves,exact,Standing Calf Raise (Machine),,,,,
+Standing Calf Raise,Calves,none-found,,,,,,library (maptest)
+Standing Calf Raise (Barbell),Calves,exact,Standing Calf Raise (Barbell),,,,,library (maptest)
+Standing Calf Raise (Dumbbell),Calves,exact,Standing Calf Raise (Dumbbell),,,,,library (maptest)
+Standing Calf Raise (Machine),Calves,exact,Standing Calf Raise (Machine),,,,,library (maptest)
 Standing Calf Raise (Smith),Calves,none-found,,Standing Calf Raise (Smith Machine),,,,
 Standing Leg Curls,Hamstrings,none-found,,,,,,
 Standing Military Press (Barbell),Shoulders,none-found,,Strict Military Press (Barbell),,,,
@@ -403,50 +403,50 @@ Sternum Pull up (Gironda),Lats,none-found,,,,,,
 Straight Arm Lat Pulldown (Cable),Lats,none-found,,,D2387AB1,weight_reps,machine,
 Straight Leg Deadlift,Hamstrings,none-found,,,,,,
 Stretching,Other,exact,Stretching,,,,,
-Suitcase Carry (Dumbbell),Full Body,none-found,,,,,,
-Sumo Deadlift,Glutes,none-found,,,,,,
-Sumo Squat,Quadriceps,none-found,,,,,,
-Sumo Squat (Barbell),Quadriceps,none-found,,Box Squat (Barbell),,,,
-Sumo Squat (Dumbbell),Quadriceps,none-found,,Squat (Dumbbell),,,,
-Sumo Squat (Kettlebell),Quadriceps,none-found,,,,,,
+Suitcase Carry (Dumbbell),Full Body,none-found,,,,,,library (maptest)
+Sumo Deadlift,Glutes,none-found,,,,,,library (maptest)
+Sumo Squat,Quadriceps,none-found,,,,,,library (maptest)
+Sumo Squat (Barbell),Quadriceps,none-found,,Box Squat (Barbell),,,,library (maptest)
+Sumo Squat (Dumbbell),Quadriceps,none-found,,Squat (Dumbbell),,,,library (maptest)
+Sumo Squat (Kettlebell),Quadriceps,none-found,,,,,,library (maptest)
 Superman,Lower Back,exact,Superman,,218DA87C,reps_only,none,
 Swimming,Cardio,exact,Swimming,,,,,
-T Bar Row,Upper Back,exact,T Bar Row,,,,,
+T Bar Row,Upper Back,exact,T Bar Row,,,,,library (maptest)
 Thruster (Barbell),Full Body,exact,Thruster (Barbell),,,,,
-Thruster (Kettlebell),Full Body,exact,Thruster (Kettlebell),,,,,
+Thruster (Kettlebell),Full Body,exact,Thruster (Kettlebell),,,,,library (maptest)
 Toe Touch,Abdominals,none-found,,,,,,
 Toes to Bar,Abdominals,case-differs,Toes To Bar,,,,,
 Torso Rotation,Abdominals,renamed-on-import,Torso Rotation (Machine),,,,,
 Treadmill,Cardio,renamed-on-import,Running (Treadmill),,,,,
 Triceps Dip,Triceps,exact,Triceps Dip,,,,,
-Triceps Dip (Assisted),Triceps,exact,Triceps Dip (Assisted),,,,,
+Triceps Dip (Assisted),Triceps,exact,Triceps Dip (Assisted),,,,,library (maptest)
 Triceps Dip (Weighted),Triceps,none-found,,,,,,
 Triceps Extension (Barbell),Triceps,exact,Triceps Extension (Barbell),,,,,
-Triceps Extension (Cable),Triceps,exact,Triceps Extension (Cable),,,,,
-Triceps Extension (Dumbbell),Triceps,exact,Triceps Extension (Dumbbell),,,,,
-Triceps Extension (Machine),Triceps,exact,Triceps Extension (Machine),,,,,
-Triceps Extension (Suspension),Triceps,none-found,,,,,,
+Triceps Extension (Cable),Triceps,exact,Triceps Extension (Cable),,,,,library (maptest)
+Triceps Extension (Dumbbell),Triceps,exact,Triceps Extension (Dumbbell),,,,,library (maptest)
+Triceps Extension (Machine),Triceps,exact,Triceps Extension (Machine),,,,,library (maptest)
+Triceps Extension (Suspension),Triceps,none-found,,,,,,library (maptest)
 Triceps Kickback (Cable),Triceps,none-found,,,EC3B69A3,weight_reps,machine,
-Triceps Kickback (Dumbbell),Triceps,none-found,,,,,,
+Triceps Kickback (Dumbbell),Triceps,none-found,,,,,,library (maptest)
 Triceps Pressdown,Triceps,none-found,,,,,,
 Triceps Pushdown,Triceps,renamed-on-import,Triceps Pushdown (Cable - Straight Bar),,,,,
 Triceps Rope Pushdown,Triceps,none-found,,,,,,
-Upright Row (Barbell),Shoulders,exact,Upright Row (Barbell),,,,,
-Upright Row (Cable),Shoulders,exact,Upright Row (Cable),,,,,
-Upright Row (Dumbbell),Shoulders,exact,Upright Row (Dumbbell),,,,,
-V Up,Abdominals,exact,V Up,,,,,
+Upright Row (Barbell),Shoulders,exact,Upright Row (Barbell),,,,,library (maptest)
+Upright Row (Cable),Shoulders,exact,Upright Row (Cable),,,,,library (maptest)
+Upright Row (Dumbbell),Shoulders,exact,Upright Row (Dumbbell),,,,,library (maptest)
+V Up,Abdominals,exact,V Up,,,,,library (maptest)
 Vertical Traction (Machine),Lats,none-found,,,,,,
-Waiter Curl (Dumbbell),Biceps,none-found,,Hammer Curl (Dumbbell),,,,
-Walking,Cardio,exact,Walking,,,,,
-Walking Lunge,Quadriceps,none-found,,,,,,
-Walking Lunge (Dumbbell),Quadriceps,none-found,,,,,,
+Waiter Curl (Dumbbell),Biceps,none-found,,Hammer Curl (Dumbbell),,,,library (maptest)
+Walking,Cardio,exact,Walking,,,,,library (maptest)
+Walking Lunge,Quadriceps,none-found,,,,,,library (maptest)
+Walking Lunge (Dumbbell),Quadriceps,none-found,,,,,,library (maptest)
 Walking Lunge (Sandbag),Quadriceps,none-found,,,,,,
 Wall Ball,Full Body,none-found,,,,,,
-Wall Sit,Quadriceps,none-found,,,,,,
+Wall Sit,Quadriceps,none-found,,,,,,library (maptest)
 Warm Up,Full Body,none-found,,,,,,
 Wide Pull Up,Lats,exact,Wide Pull Up,,,,,
 Wide-Elbow Triceps Press (Dumbbell),Triceps,none-found,,,B31EB524,weight_reps,dumbbell,
 Wrist Roller,Forearms,exact,Wrist Roller,,,,,
 Yoga,Full Body,exact,Yoga,,,,,
-Zercher Squat,Quadriceps,none-found,,,,,,
-Zottman Curl (Dumbbell),Biceps,none-found,,,,,,
+Zercher Squat,Quadriceps,none-found,,,,,,library (maptest)
+Zottman Curl (Dumbbell),Biceps,none-found,,,,,,library (maptest)

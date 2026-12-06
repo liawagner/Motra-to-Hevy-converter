@@ -1,128 +1,1762 @@
-motra_name,strong_name,confidence,note
-Arm Ergometer Cycle,,keep,no Strong equivalent
-Back Extension (Hyperextension),Back Extension,high,
-Balance Trainer Step-Up,,keep,no Strong equivalent
-Barbell Hip Thrust,Hip Thrust (Barbell),high,
-Barbell Overhead Press / Military Press,Overhead Press (Barbell),outside-list,alternative: Strict Military Press (Barbell)
-Bird Dog,,keep,no Strong equivalent
-Bodyweight Lunge,Lunge (Bodyweight),outside-list,
-Cable Bar Overhead Tricep Extension Low,Triceps Extension (Cable),outside-list,
-Cable Bar Seated Row,Seated Row (Cable),high,
-Cable Bar Tricep Pushdown / Extension,Triceps Pushdown (Cable - Straight Bar),high,
-Cable Crunch,Cable Crunch,outside-list,
-Cable External Shoulder Rotation,,keep,no Strong equivalent
-Cable Face Pull,Face Pull (Cable),high,
-Cable Hammer-Grip Wide Seated Row,Seated Row (Cable),medium,grip variant merged into Seated Row (Cable)
-Cable Internal Shoulder Rotation,,keep,no Strong equivalent
-Cable Lat Pull Down Wide-Grip,Lat Pulldown (Cable),high,
-Cable Pallof Press,,keep,no Strong equivalent
-Cable Rope Tricep Pushdown / Extension,,keep,rope attachment; would distort the straight-bar pushdown history
-Cable Standing Calf Raise,,keep,no Strong equivalent
-Cable Standing Russian Twist,,keep,Weighted Russian Twist is a seated plate exercise
-Cable V-Bar Tricep Pushdown / Extension,,keep,V-bar attachment; would distort the straight-bar pushdown history
-Cable V-Handle Seated Row,Seated Row (Cable),high,
-Captain's Chair Leg Raise,,keep,no confirmed Strong name
-Cross Cable Lateral Raise,Lateral Raise (Cable),outside-list,
-Crunch,Crunch,high,
-Dumbbell Alternate Lateral Raise,Lateral Raise (Dumbbell),medium,alternating variant
-Dumbbell Bench Press,Bench Press (Dumbbell),high,
-Dumbbell Bicep Curl,Bicep Curl (Dumbbell),high,
-Dumbbell Chest-Supported Row,Incline Row (Dumbbell),medium,chest-supported row on an incline bench
-Dumbbell Concentration Curl,Concentration Curl (Dumbbell),outside-list,
-Dumbbell Curl,Bicep Curl (Dumbbell),high,same exercise as Dumbbell Bicep Curl
-Dumbbell Deadlift,Deadlift (Dumbbell),outside-list,
-Dumbbell Farmer's Walk,,keep,no confirmed Strong name
-Dumbbell Floor Fly,Chest Fly (Dumbbell),medium,floor variant
-Dumbbell Front Raise,Front Raise (Dumbbell),high,
-Dumbbell Glute Bridge,,keep,no confirmed Strong name
-Dumbbell Goblet Squat,Goblet Squat (Kettlebell),outside-list,equipment differs (Strong lists the kettlebell version)
-Dumbbell Incline Bench Press,Incline Bench Press (Dumbbell),high,
-Dumbbell Incline Bicep Curl,Incline Curl (Dumbbell),outside-list,
-Dumbbell Incline Fly,Incline Chest Fly (Dumbbell),high,
-Dumbbell Incline Skull Crusher,,keep,incline variant; would distort Skullcrusher (Dumbbell)
-Dumbbell Lateral Raise,Lateral Raise (Dumbbell),high,
-Dumbbell Shoulder Press,Overhead Press (Dumbbell),high,
-Dumbbell Shrug,Shrug (Dumbbell),outside-list,
-Dumbbell Side Raise to Front Raise,,keep,combination exercise
-Dumbbell Single-Arm Preacher Curl,Preacher Curl (Dumbbell),outside-list,
-Dumbbell Single-Arm Row,Bent Over One Arm Row (Dumbbell),high,
-Dumbbell Skull Crusher,Skullcrusher (Dumbbell),high,
-Dumbbell Squat,Squat (Dumbbell),outside-list,
-Dumbbell Standing Calf Raise,Standing Calf Raise (Dumbbell),high,
-Dumbbell Step-Up,Dumbbell Step Up,hevy,Hevy library (verified in diagnostic T8)
-Dumbbell Suitcase Carry,,keep,no Strong equivalent
-EZ-Bar Bicep Curl,Bicep Curl (Barbell),medium,EZ-bar logged as barbell
-EZ-Bar Preacher Curl,Preacher Curl (Barbell),medium,EZ-bar logged as barbell
-Elliptical,Elliptical Machine,outside-list,
-Glute Kickback,,keep,equipment unknown; Machine Glute Kickback is mapped separately
-Hack Squat (Facing Out),Hack Squat,outside-list,
-Hand Trainer,,keep,no Strong equivalent
-Kettlebell Farmer's Walk,,keep,no confirmed Strong name
-Kettlebell Lateral Raise,,keep,no Strong equivalent
-Kettlebell Suitcase Carry,,keep,no Strong equivalent
-Lateral Lunge,,keep,no confirmed Strong name
-Leg / Hamstring Curl Seated,Seated Leg Curl (Machine),high,
-Machine Ab Crunch,Crunch (Machine),high,
-Machine Alternate Arm Curl,Bicep Curl (Machine),medium,alternating variant
-Machine Assisted Dip,Triceps Dip (Assisted),hevy,Hevy library (bodyweight_assisted); assist weight written positive (diagnostic T7)
-Machine Decline Bench Press,,keep,no confirmed Strong name
-Machine Fly (Pec Dec),Chest Fly,medium,Strong's Chest Fly without equipment
-Machine Glute Kickback,Glute Kickback (Machine),outside-list,
-Machine Hammer-Grip Row,Seated Row (Machine),medium,grip variant
-Machine Hammer-Grip Seated Chest Press,Chest Press (Machine),medium,grip variant
-Machine Hammer-Grip Shoulder Press,Shoulder Press (Machine),medium,grip variant
-Machine Hip Abduction,Hip Abductor (Machine),high,
-Machine Hip Adduction,Hip Adductor (Machine),high,
-Machine Hip Thrust (Glute Bridge),,keep,no confirmed Strong name
-Machine Incline Bench Press,,keep,no confirmed Strong name
-Machine Lat Pull Down Wide-Grip,Lat Pulldown (Machine),high,
-Machine Lateral Raise,Lateral Raise (Machine),outside-list,
-Machine Leg / Hamstring Curl Prone,Lying Leg Curl (Machine),outside-list,
-Machine Leg Extension,Leg Extension (Machine),high,
-Machine Leg Press,Leg Press,high,
-Machine Preacher Curl,Preacher Curl (Machine),outside-list,
-Machine Rear Delt (Reverse) Fly,Reverse Fly (Machine),high,
-Machine Row,Seated Row (Machine),high,
-Machine Seated Back Extension,Back Extension (Machine),high,
-Machine Seated Calf Raise,Seated Calf Raise (Machine),outside-list,
-Machine Seated Chest Press,Chest Press (Machine),high,
-Machine Shoulder Press,Shoulder Press (Machine),high,
-Machine Single-Leg Leg / Hamstring Curl,,keep,single-leg variant; would distort Seated Leg Curl (Machine)
-Machine Single-Leg Leg Extension,,keep,single-leg variant; would distort Leg Extension (Machine)
-Machine T-Bar Row (45 Deg),T Bar Row,medium,machine variant
-Machine Torso Rotation,Torso Rotation (Machine),outside-list,
-Machine Tricep Press,,keep,no confirmed Strong name
-Massage Bench,,keep,not an exercise
-Push Up on Knees,,keep,no confirmed Strong name
-Resistance Band Hip Adduction,,keep,no Strong equivalent
-Resistance Band Side Bend,,keep,no Strong equivalent
-Roman Chair Side Bend,,keep,no Strong equivalent
-Rowing Machine,Rowing (Machine),outside-list,
-Seated Hip External Rotator Stretch,,keep,stretch
-Single Dumbbell Overhead Tricep Extension,Triceps Extension (Dumbbell),high,
-Sit-Up,Sit Up,high,
-Smith Machine Shoulder Press,Overhead Press (Smith Machine),outside-list,
-Spinning / Stationary Biking,Cycling (Indoor),high,
-Stair Climber,,keep,no confirmed Strong name
-Suspension Trainer Back Row,Low Row (Suspension),hevy,Hevy library name; TRX back row = standard row (not High Row)
-Suspension Trainer Bicep Curl,Bicep Curl (Suspension),hevy,Hevy library name
-Suspension Trainer Chest Fly,Chest Fly (Suspension),hevy,Hevy library name
-Suspension Trainer Chest Press,,keep,TRX: keep Motra name
-Suspension Trainer Hamstring Curl,,keep,TRX: keep Motra name
-Suspension Trainer Hamstring Runner,,keep,TRX: keep Motra name
-Suspension Trainer High Row,,keep,TRX: keep Motra name
-Suspension Trainer Hip Thrust,,keep,TRX: keep Motra name
-Suspension Trainer Knee Tuck,Jack Knife (Suspension),hevy,Hevy library name; knee tuck from plank
-Suspension Trainer Mountain Climber,,keep,TRX: keep Motra name
-Suspension Trainer Push-Up,,keep,TRX: keep Motra name
-Suspension Trainer Reverse Plank,,keep,TRX: keep Motra name
-Suspension Trainer Sprinter Start,,keep,TRX: keep Motra name
-Suspension Trainer Squat,Squat (Suspension),hevy,Hevy library name
-Suspension Trainer T-Deltoid Fly,,keep,TRX: keep Motra name
-Suspension Trainer Tricep Extension,Triceps Extension (Suspension),hevy,Hevy library name
-Suspension Trainer Y-Deltoid Fly,,keep,TRX: keep Motra name
-TRX Half Kneeling Roll Out,,keep,TRX: keep Motra name
-TRX Kneeling Push Up,,keep,TRX: keep Motra name
-TRX Roll Up,,keep,TRX: keep Motra name
-Treadmill Run,Running (Treadmill),high,
-Treadmill Walk,Walking,outside-list,
+motra_name,target_name,confidence,note,test_result
+90-90 Hip Flow,,custom,auto: no Strong or Hevy match,custom
+90-90 Hip Stretch,,custom,auto: no Strong or Hevy match,custom
+90-90 Supine Hip Stretch,,custom,auto: no Strong or Hevy match,custom
+A-Skips,,custom,auto: no Strong or Hevy match,custom
+Ab Coaster,,custom,auto: no Strong or Hevy match,custom
+Ab Rollout,,custom,auto: no Strong or Hevy match,custom
+All Fours Quadricep Stretch,,custom,auto: no Strong or Hevy match,custom
+Ankle Circles,,custom,auto: no Strong or Hevy match,custom
+Archer Push-Up,,custom,auto: no Strong or Hevy match,custom
+Arm Circles,,custom,auto: no Strong or Hevy match,custom
+Arm Ergometer Cycle,,custom,no Strong equivalent,custom
+Assault Bike,,custom,auto: no Strong or Hevy match,custom
+Back Extension (Hyperextension),Back Extension,high,,renamed:Back Extension (Hyperextension)
+Balance Trainer Alternating Lunge,,custom,auto: no Strong or Hevy match,custom
+Balance Trainer Alternating Lunge Jumps,,custom,auto: no Strong or Hevy match,custom
+Balance Trainer Back Extension,,custom,auto: no Strong or Hevy match,custom
+Balance Trainer Bicycle Crunch,,custom,auto: no Strong or Hevy match,custom
+Balance Trainer Bird Dog,,custom,auto: no Strong or Hevy match,custom
+Balance Trainer Bird Dog Crunch,,custom,auto: no Strong or Hevy match,custom
+Balance Trainer Braced Bicycle Kicks,,custom,auto: no Strong or Hevy match,custom
+Balance Trainer Braced Frog Kicks,,custom,auto: no Strong or Hevy match,custom
+Balance Trainer Burpee,,custom,auto: no Strong or Hevy match,custom
+Balance Trainer Burpee with Push-up,,custom,auto: no Strong or Hevy match,custom
+Balance Trainer Crunch,,custom,auto: no Strong or Hevy match,custom
+Balance Trainer Curtsy Lunge,,custom,auto: no Strong or Hevy match,custom
+Balance Trainer Dead Bug,,custom,auto: no Strong or Hevy match,custom
+Balance Trainer Dome Push-Up,,custom,auto: no Strong or Hevy match,custom
+Balance Trainer Dumbbell Chest Press,,custom,auto: no Strong or Hevy match,custom
+Balance Trainer Dumbbell Overhead Press,,custom,auto: no Strong or Hevy match,custom
+Balance Trainer Glute Bridge,,custom,auto: no Strong or Hevy match,custom
+Balance Trainer Goblet Squat,,custom,auto: no Strong or Hevy match,custom
+Balance Trainer Half Burpee,,custom,auto: no Strong or Hevy match,custom
+Balance Trainer Hesitation Lunges,,custom,auto: no Strong or Hevy match,custom
+Balance Trainer High Knees,,custom,auto: no Strong or Hevy match,custom
+Balance Trainer Hip Thrust,,custom,auto: no Strong or Hevy match,custom
+Balance Trainer Jump Squats,,custom,auto: no Strong or Hevy match,custom
+Balance Trainer Knee Tuck,,custom,auto: no Strong or Hevy match,custom
+Balance Trainer Knee Up Squats,,custom,auto: no Strong or Hevy match,custom
+Balance Trainer Lateral Dome Squats,,custom,auto: no Strong or Hevy match,custom
+Balance Trainer Lateral Floor Toe Taps,,custom,auto: no Strong or Hevy match,custom
+Balance Trainer Lateral Step Over,,custom,auto: no Strong or Hevy match,custom
+Balance Trainer Leg Crossover Planks,,custom,auto: no Strong or Hevy match,custom
+Balance Trainer Mountain Climber,,custom,auto: no Strong or Hevy match,custom
+Balance Trainer Plank,,custom,auto: no Strong or Hevy match,custom
+Balance Trainer Plank Jacks,,custom,auto: no Strong or Hevy match,custom
+Balance Trainer Push-Up,,custom,auto: no Strong or Hevy match,custom
+Balance Trainer Reverse Crunch,,custom,auto: no Strong or Hevy match,custom
+Balance Trainer Reverse Lunge,,custom,auto: no Strong or Hevy match,custom
+Balance Trainer Russian Twist,,custom,auto: no Strong or Hevy match,custom
+Balance Trainer Shoulder Tap Planks,,custom,auto: no Strong or Hevy match,custom
+Balance Trainer Side Bend,,custom,auto: no Strong or Hevy match,custom
+Balance Trainer Side Crunch,,custom,auto: no Strong or Hevy match,custom
+Balance Trainer Side Lunge,,custom,auto: no Strong or Hevy match,custom
+Balance Trainer Side Plank,,custom,auto: no Strong or Hevy match,custom
+Balance Trainer Side Star Plank,,custom,auto: no Strong or Hevy match,custom
+Balance Trainer Single-Leg Crunches,,custom,auto: no Strong or Hevy match,custom
+Balance Trainer Single-Leg Hip Thrust,,custom,auto: no Strong or Hevy match,custom
+Balance Trainer Single-Leg Lifts,,custom,auto: no Strong or Hevy match,custom
+Balance Trainer Spiderman Push-Up,,custom,auto: no Strong or Hevy match,custom
+Balance Trainer Split Squat,,custom,auto: no Strong or Hevy match,custom
+Balance Trainer Squat,,custom,auto: no Strong or Hevy match,custom
+Balance Trainer Stability Ball Knee Tucks,,custom,auto: no Strong or Hevy match,custom
+Balance Trainer Stability Ball Overhead Squats,,custom,auto: no Strong or Hevy match,custom
+Balance Trainer Step-Up,,custom,no Strong equivalent,custom
+Balance Trainer Sumo Squat Jumps,,custom,auto: no Strong or Hevy match,custom
+Balance Trainer Toe Taps,,custom,auto: no Strong or Hevy match,custom
+Balance Trainer Toe Touch,,custom,auto: no Strong or Hevy match,custom
+Band Glute Bridge Alternating Leg Raise,,custom,auto: no Strong or Hevy match,custom
+Band Reverse Fly Jacks,,custom,auto: no Strong or Hevy match,custom
+Band Tibialis Pull,,custom,auto: no Strong or Hevy match,custom
+Barbell 21s Bicep Curl,21s Bicep Curl,hevy,"auto: Hevy, equipment (barbell) not in target name",library
+Barbell Ab Rollout,,custom,auto: no Strong or Hevy match,custom
+Barbell American Deadlift,,custom,auto: no Strong or Hevy match,custom
+Barbell Anderson Squat,,custom,auto: no Strong or Hevy match,custom
+Barbell B-Stance Hip Thrust,,custom,auto: no Strong or Hevy match,custom
+Barbell B-Stance Squat,,custom,auto: no Strong or Hevy match,custom
+Barbell Back Box Squat,,custom,auto: no Strong or Hevy match,custom
+Barbell Back Squat,Squat (Barbell),medium,"auto: Strong, synonym",library
+Barbell Behind Back Forearm Curl,,custom,auto: no Strong or Hevy match,custom
+Barbell Behind Back Shrug,,custom,auto: no Strong or Hevy match,custom
+Barbell Bench Press,Bench Press (Barbell),high,"auto: Strong, same name",library
+Barbell Bench Rear Delt Raise,,custom,auto: no Strong or Hevy match,custom
+Barbell Bent Over Row,Bent Over Row (Barbell),high,"auto: Strong, same name",library
+Barbell Bicep Curl,Bicep Curl (Barbell),high,"auto: Strong, same name",library
+Barbell Bradford Press,,custom,auto: no Strong or Hevy match,custom
+Barbell Bulgarian Split Squat,Bulgarian Split Squat (Barbell),hevy,"auto: Hevy, same name",library
+Barbell Clean,Clean (Barbell),high,"auto: Strong, same name",renamed:Clean
+Barbell Clean and Jerk,Clean and Jerk (Barbell),high,"auto: Strong, same name",renamed:Clean and Jerk
+Barbell Clean and Press,Clean and Press,hevy,"auto: Hevy, equipment (barbell) not in target name",library
+Barbell Clean Deadlift,,custom,auto: no Strong or Hevy match,custom
+Barbell Clean Pull,Clean Pull,hevy,"auto: Hevy, equipment (barbell) not in target name",library
+Barbell Clean Pull to Hang Clean,,custom,auto: no Strong or Hevy match,custom
+Barbell Climb,,custom,auto: no Strong or Hevy match,custom
+Barbell Close-Grip Bench Press,Bench Press - Close Grip (Barbell),medium,"auto: Strong, synonym",library
+Barbell Close-Grip Pin Press,,custom,auto: no Strong or Hevy match,custom
+Barbell Close-Grip Reverse-Grip Bench Press,,custom,auto: no Strong or Hevy match,custom
+Barbell Curtsy Lunge,,custom,auto: no Strong or Hevy match,custom
+Barbell Deadlift,Deadlift (Barbell),high,"auto: Strong, same name",library
+Barbell Deadlift to High Pull,,custom,auto: no Strong or Hevy match,custom
+Barbell Deadstop Rack Row,,custom,auto: no Strong or Hevy match,custom
+Barbell Decline Bench Press,Decline Bench Press (Barbell),high,"auto: Strong, same name",library
+Barbell Decline Bent-Arm Pullover,,custom,auto: no Strong or Hevy match,custom
+Barbell Decline Close-Grip Bench Press,,custom,auto: no Strong or Hevy match,custom
+Barbell Double-Arm Landmine Press,,custom,auto: no Strong or Hevy match,custom
+Barbell Double-Arm Landmine Row,,custom,auto: no Strong or Hevy match,custom
+Barbell Drag Curl,Drag Curl,hevy,"auto: Hevy, equipment (barbell) not in target name",library
+Barbell Drop Snatch,,custom,auto: no Strong or Hevy match,custom
+Barbell Floor Press,Floor Press (Barbell),high,"auto: Strong, same name",library
+Barbell Floor Wiper,,custom,auto: no Strong or Hevy match,custom
+Barbell Forearm Curl,,custom,auto: no Strong or Hevy match,custom
+Barbell Frankenstein Squat,,custom,auto: no Strong or Hevy match,custom
+Barbell Front Rack Lunge,,custom,auto: no Strong or Hevy match,custom
+Barbell Front Raise,Front Raise (Barbell),high,"auto: Strong, same name",library
+Barbell Front Raise Pullover,,custom,auto: no Strong or Hevy match,custom
+Barbell Front Squat,Front Squat (Barbell),high,"auto: Strong, same name",renamed:Front Squat
+Barbell Front Squat to Jerk,,custom,auto: no Strong or Hevy match,custom
+Barbell Good Morning,Good Morning (Barbell),high,"auto: Strong, same name",library
+Barbell Good Morning Off Pins,,custom,auto: no Strong or Hevy match,custom
+Barbell Hack Squat,Hack Squat (Barbell),high,"auto: Strong, same name",renamed:Hack Squat
+Barbell Hang Clean,Hang Clean (Barbell),high,"auto: Strong, same name",renamed:Hang Clean
+Barbell Hang High Pull,,custom,auto: no Strong or Hevy match,custom
+Barbell Hang Jump Shrug,,custom,auto: no Strong or Hevy match,custom
+Barbell Hang Power Snatch,,custom,auto: no Strong or Hevy match,custom
+Barbell Hang Snatch,Hang Snatch (Barbell),high,"auto: Strong, same name",renamed:Hang Snatch
+Barbell Heaving Snatch Balance,,custom,auto: no Strong or Hevy match,custom
+Barbell Helms Row,,custom,auto: no Strong or Hevy match,custom
+Barbell High Pull,,custom,auto: no Strong or Hevy match,custom
+Barbell Hip Thrust,Hip Thrust (Barbell),high,,library
+Barbell Hip Thrust Pulse,,custom,auto: no Strong or Hevy match,custom
+Barbell Hyperextension,,custom,auto: no Strong or Hevy match,custom
+Barbell Incline Bench Press,Incline Bench Press (Barbell),high,"auto: Strong, same name",library
+Barbell Incline Bench Reverse-Grip Row,,custom,auto: no Strong or Hevy match,custom
+Barbell Incline Bench Row,,custom,auto: no Strong or Hevy match,custom
+Barbell Incline Close-Grip Bench Press,,custom,auto: no Strong or Hevy match,custom
+Barbell Incline Front Raise,,custom,auto: no Strong or Hevy match,custom
+Barbell Incline Skull Crusher,,custom,auto: no Strong or Hevy match,custom
+Barbell Jefferson Curl,,custom,auto: no Strong or Hevy match,custom
+Barbell Jefferson Deadlift,,custom,auto: no Strong or Hevy match,custom
+Barbell Jefferson Squat,,custom,auto: no Strong or Hevy match,custom
+Barbell Jerk,,custom,auto: no Strong or Hevy match,custom
+Barbell Jerk Balance,,custom,auto: no Strong or Hevy match,custom
+Barbell Jerk Dip Squat,,custom,auto: no Strong or Hevy match,custom
+Barbell JM Press,JM Press (Barbell),hevy,"auto: Hevy, same name",library
+Barbell Jump Shrug,Jump Shrug (Barbell),high,"auto: Strong, same name",renamed:Jump Shrug
+Barbell Jump Squat,,custom,"maptest 2026-12-06: Hevy dropped the weight on the bodyweight exercise ""Jump Squat"" (no weighted variant in Hevy); custom keeps the weight (was medium 'Jump Squat')",custom
+Barbell Kang Squat,,custom,auto: no Strong or Hevy match,custom
+Barbell KAS Glute Bridge,,custom,auto: no Strong or Hevy match,custom
+Barbell Landmine Deadlift,,custom,auto: no Strong or Hevy match,custom
+Barbell Landmine Double Arm Squat Press,,custom,auto: no Strong or Hevy match,custom
+Barbell Landmine Rotational Press,,custom,auto: no Strong or Hevy match,custom
+Barbell Landmine Side Bend,,custom,auto: no Strong or Hevy match,custom
+Barbell Landmine Split Squat,,custom,auto: no Strong or Hevy match,custom
+Barbell Landmine Squat (Facing In),,custom,auto: no Strong or Hevy match,custom
+Barbell Landmine Squat (Facing Out),,custom,auto: no Strong or Hevy match,custom
+Barbell Landmine Sumo Squat,,custom,auto: no Strong or Hevy match,custom
+Barbell Lateral Lunge,,custom,"maptest 2026-12-06: Hevy dropped the weight on the bodyweight exercise ""Lateral Lunge"" (no weighted variant in Hevy); custom keeps the weight (was hevy 'Lateral Lunge')",custom
+Barbell Lateral Step-Up,,custom,auto: no Strong or Hevy match,custom
+Barbell Lunge,Lunge (Barbell),high,"auto: Strong, same name",library
+Barbell Muscle Clean,,custom,auto: no Strong or Hevy match,custom
+Barbell Muscle Snatch,,custom,auto: no Strong or Hevy match,custom
+Barbell Narrow-Grip Curl,,custom,auto: no Strong or Hevy match,custom
+Barbell Overhead Carry,,custom,auto: no Strong or Hevy match,custom
+Barbell Overhead Lunge,,custom,auto: no Strong or Hevy match,custom
+Barbell Overhead Press,Overhead Press (Barbell),high,"auto: Strong, same name",library
+Barbell Overhead Press / Military Press,Overhead Press (Barbell),medium,alternative: Strict Military Press (Barbell),library
+Barbell Overhead Press / Military Press (Behind Head),,custom,auto: no Strong or Hevy match,custom
+Barbell Overhead Shrug,,custom,auto: no Strong or Hevy match,custom
+Barbell Overhead Squat,Overhead Squat (Barbell),high,"auto: Strong, same name",renamed:Overhead Squat
+Barbell Pin Press,,custom,auto: no Strong or Hevy match,custom
+Barbell Power Clean,Power Clean,medium,"auto: Strong, equipment (barbell) not in target name",library
+Barbell Power Clean and Press,,custom,auto: no Strong or Hevy match,custom
+Barbell Power Clean Thruster,,custom,auto: no Strong or Hevy match,custom
+Barbell Power Clean to Front Squat,,custom,auto: no Strong or Hevy match,custom
+Barbell Power Clean to Jerk,,custom,auto: no Strong or Hevy match,custom
+Barbell Power Jerk,,custom,auto: no Strong or Hevy match,custom
+Barbell Power Snatch,Power Snatch (Barbell),high,"auto: Strong, same name",renamed:Power Snatch
+Barbell Power Snatch to Overhead Squat,,custom,auto: no Strong or Hevy match,custom
+Barbell Preacher Curl,Preacher Curl (Barbell),high,"auto: Strong, same name",library
+Barbell Pull Over,,custom,auto: no Strong or Hevy match,custom
+Barbell Pullover and Press,,custom,auto: no Strong or Hevy match,custom
+Barbell Pulse Back Squat,,custom,auto: no Strong or Hevy match,custom
+Barbell Push Crunch,,custom,auto: no Strong or Hevy match,custom
+Barbell Push Jerk,,custom,auto: no Strong or Hevy match,custom
+Barbell Push Press,Push Press,medium,"auto: Strong, equipment (barbell) not in target name",library
+Barbell Rack Delivery,,custom,auto: no Strong or Hevy match,custom
+Barbell Rack Pull,Rack Pull (Barbell),high,"auto: Strong, same name",renamed:Rack Pull
+Barbell Rear Delt Row to Neck,,custom,auto: no Strong or Hevy match,custom
+Barbell Reeves Deadlift,,custom,auto: no Strong or Hevy match,custom
+Barbell Reverse Forearm Curl,,custom,auto: no Strong or Hevy match,custom
+Barbell Reverse Grip Skull Crusher,,custom,auto: no Strong or Hevy match,custom
+Barbell Reverse Lunge,Reverse Lunge (Barbell),hevy,"auto: Hevy, same name",library
+Barbell Reverse-Grip Bench Press,,custom,auto: no Strong or Hevy match,custom
+Barbell Reverse-Grip Bent Over Row,,custom,auto: no Strong or Hevy match,custom
+Barbell Reverse-Grip Curl,,custom,auto: no Strong or Hevy match,custom
+Barbell Reverse-Grip Decline Bench Press,,custom,auto: no Strong or Hevy match,custom
+Barbell Reverse-Grip Forearm Curl,,custom,auto: no Strong or Hevy match,custom
+Barbell Reverse-Grip Incline Bench Press,,custom,auto: no Strong or Hevy match,custom
+Barbell Reverse-Grip Preacher Curl,,custom,auto: no Strong or Hevy match,custom
+Barbell Reverse-Grip Shoulder Press,,custom,auto: no Strong or Hevy match,custom
+Barbell Romanian Deadlift,Romanian Deadlift (Barbell),high,"auto: Strong, same name",library
+Barbell Romanian Deadlift to High Pull,,custom,auto: no Strong or Hevy match,custom
+Barbell Romanian Deadlift to Row,,custom,auto: no Strong or Hevy match,custom
+Barbell Romanian Deadlift to Shrug,,custom,auto: no Strong or Hevy match,custom
+Barbell Seated Good Morning,,custom,auto: no Strong or Hevy match,custom
+Barbell Seated Overhead Triceps Extension,,custom,auto: no Strong or Hevy match,custom
+Barbell Seated Shoulder Press,Seated Overhead Press (Barbell),medium,"auto: Strong, synonym",library
+Barbell Shoulder Pin Press,,custom,auto: no Strong or Hevy match,custom
+Barbell Shrug,Shrug (Barbell),high,"auto: Strong, same name",library
+Barbell Silverback Shrug,,custom,auto: no Strong or Hevy match,custom
+Barbell Single-Arm Landmine Press,Single Arm Landmine Press (Barbell),hevy,"auto: Hevy, same name",library
+Barbell Single-Arm Landmine Row,,custom,auto: no Strong or Hevy match,custom
+Barbell Single-Leg Deadlift,,custom,auto: no Strong or Hevy match,custom
+Barbell Single-Leg Hip Thrust,Single Leg Hip Thrust (Dumbbell),hevy,"maptest 2026-12-06: Hevy dropped the weight on the bodyweight exercise ""Single Leg Hip Thrust""; weighted variant (barbell logged as dumbbell) (was hevy 'Single Leg Hip Thrust')",library
+Barbell Single-Leg Romanian Deadlift,Single Leg Romanian Deadlift (Barbell),hevy,"auto: Hevy, same name",library
+Barbell Single-Leg Standing Calf Raise,Single Leg Standing Calf Raise (Barbell),hevy,"auto: Hevy, same name",library
+Barbell Skull Crusher,Skullcrusher (Barbell),high,"auto: Strong, same name",library
+Barbell Snatch,Snatch (Barbell),high,"auto: Strong, same name",renamed:Snatch
+Barbell Snatch Balance,,custom,auto: no Strong or Hevy match,custom
+Barbell Snatch Pull to Low Hang Snatch,,custom,auto: no Strong or Hevy match,custom
+Barbell Snatch-Grip Deadlift,,custom,auto: no Strong or Hevy match,custom
+Barbell Snatch-Grip High Pull,,custom,auto: no Strong or Hevy match,custom
+Barbell Snatch-Grip Press,,custom,auto: no Strong or Hevy match,custom
+Barbell Snatch-Grip Romanian Deadlift,,custom,auto: no Strong or Hevy match,custom
+Barbell Snatch-Grip Shrug,,custom,auto: no Strong or Hevy match,custom
+Barbell Speed Squat,,custom,auto: no Strong or Hevy match,custom
+Barbell Split Clean,,custom,auto: no Strong or Hevy match,custom
+Barbell Split Jerk,Split Jerk (Barbell),high,"auto: Strong, same name",renamed:Split Jerk
+Barbell Split Snatch,,custom,auto: no Strong or Hevy match,custom
+Barbell Split Squat,,custom,auto: no Strong or Hevy match,custom
+Barbell Split Squat Jump,,custom,auto: no Strong or Hevy match,custom
+Barbell Squat Jerk,,custom,auto: no Strong or Hevy match,custom
+Barbell Squat Press,,custom,auto: no Strong or Hevy match,custom
+Barbell Standing Calf Raise,Standing Calf Raise (Barbell),high,"auto: Strong, same name",library
+Barbell Step-Up,Dumbbell Step Up,hevy,"maptest 2026-12-06: Hevy turned Strong ""Step-up"" into bodyweight ""Step Up"" and dropped the weight (barbell logged as dumbbell) (was medium 'Step-up')",library
+Barbell Stiff-Leg Deadlift,Stiff Leg Deadlift (Barbell),high,"auto: Strong, same name",renamed:Straight Leg Deadlift
+Barbell Suitcase Carry,,custom,auto: no Strong or Hevy match,custom
+Barbell Suitcase Deadlift,,custom,auto: no Strong or Hevy match,custom
+Barbell Sumo Deadlift,Sumo Deadlift (Barbell),high,"auto: Strong, same name",renamed:Sumo Deadlift
+Barbell Sumo Deadlift to High Pull,,custom,auto: no Strong or Hevy match,custom
+Barbell Sumo Romanian Deadlift,,custom,auto: no Strong or Hevy match,custom
+Barbell Sumo Squat,Sumo Squat (Barbell),hevy,"auto: Hevy, same name",library
+Barbell Supinated Pendlay Row,,custom,auto: no Strong or Hevy match,custom
+Barbell T-Bar Row,T Bar Row,medium,"auto: Strong, equipment (barbell) not in target name",library
+Barbell Upright Row,Upright Row (Barbell),high,"auto: Strong, same name",library
+Barbell Walking Lunge,Walking Lunge (Dumbbell),hevy,"maptest 2026-12-06: Hevy dropped the weight on the bodyweight exercise ""Walking Lunge""; weighted variant (barbell logged as dumbbell) (was hevy 'Walking Lunge')",library
+Barbell Wide-Grip Bench Press,,custom,auto: no Strong or Hevy match,custom
+Barbell Wide-Grip Bent-Over Row,,custom,auto: no Strong or Hevy match,custom
+Barbell Wide-Grip Curl,,custom,auto: no Strong or Hevy match,custom
+Barbell Wide-Grip Decline Bench Press,,custom,auto: no Strong or Hevy match,custom
+Barbell Wide-Grip Decline Pullover,,custom,auto: no Strong or Hevy match,custom
+Barbell Wide-Grip Incline Bench Press,,custom,auto: no Strong or Hevy match,custom
+Barbell Wide-Grip Reverse-Grip Bench Press,,custom,auto: no Strong or Hevy match,custom
+Barbell Wide-Grip Upright Row,,custom,auto: no Strong or Hevy match,custom
+Barbell Z Press,,custom,auto: no Strong or Hevy match,custom
+Barbell Zercher Carry,,custom,auto: no Strong or Hevy match,custom
+Barbell Zercher Deadlift,,custom,auto: no Strong or Hevy match,custom
+Barbell Zercher Good Morning,,custom,auto: no Strong or Hevy match,custom
+Barbell Zercher Hold,,custom,auto: no Strong or Hevy match,custom
+Barbell Zercher Squat,Zercher Squat (Barbell),high,"auto: Strong, same name",renamed:Zercher Squat
+Battle Rope Jumping Jacks,,custom,auto: no Strong or Hevy match,custom
+Battle Ropes,Battle Ropes,high,"auto: Strong, same name",library
+Bayesian Cable Curl,,custom,auto: no Strong or Hevy match,custom
+Bayesian Cable Seated Curl,,custom,auto: no Strong or Hevy match,custom
+Bear Plank,,custom,auto: no Strong or Hevy match,custom
+Bench Dips,Bench Dip,high,"auto: Strong, same name",library
+Bench Plyo Hip Thrust,,custom,auto: no Strong or Hevy match,custom
+Bench Sissy Squat,,custom,auto: no Strong or Hevy match,custom
+Bent Over Cross Leg Stretch,,custom,auto: no Strong or Hevy match,custom
+Bent-Over Shoulder Stretch,,custom,auto: no Strong or Hevy match,custom
+Bicycle Crunch,Bicycle Crunch,high,"auto: Strong, same name",library
+Bird Dog,Bird Dog,hevy,"was custom (no Strong equivalent); auto: Hevy, same name",library
+Boat Hold,,custom,auto: no Strong or Hevy match,custom
+Bodyweight Calf Raise,,custom,auto: no Strong or Hevy match,custom
+Bodyweight Decline Sit-Up with Twist,,custom,auto: no Strong or Hevy match,custom
+Bodyweight Deep Squat,,custom,auto: no Strong or Hevy match,custom
+Bodyweight Glute Bridge,Glute Bridge,hevy,"auto: Hevy, same name",library
+Bodyweight Good Morning,,custom,auto: no Strong or Hevy match,custom
+Bodyweight Kang Squat,,custom,auto: no Strong or Hevy match,custom
+Bodyweight Lunge,Lunge (Bodyweight),medium,,renamed:Lunge
+Bodyweight Lunge with Twist,,custom,auto: no Strong or Hevy match,custom
+Bodyweight Russian Twist,Russian Twist,high,"auto: Strong, same name",renamed:Russian Twist (Bodyweight)
+Bodyweight Side Lying Hip Abduction,,custom,auto: no Strong or Hevy match,custom
+Bodyweight Skull Crusher,,custom,auto: no Strong or Hevy match,custom
+Bodyweight Squat,Squat (Bodyweight),high,"auto: Strong, same name",library
+Bodyweight Standing Hamstring Curl,,custom,auto: no Strong or Hevy match,custom
+Bodyweight Standing Hip Abduction,,custom,auto: no Strong or Hevy match,custom
+Bodyweight Standing Hip Adduction,,custom,auto: no Strong or Hevy match,custom
+Bodyweight Walkout to Push-Up,,custom,auto: no Strong or Hevy match,custom
+Box Calf Stretch,,custom,auto: no Strong or Hevy match,custom
+Box Jump,Box Jump,high,"auto: Strong, same name",library
+Box Supported Yoga-Plex,,custom,auto: no Strong or Hevy match,custom
+Boxer Shuffle,,custom,auto: no Strong or Hevy match,custom
+Broad Jump,,custom,auto: no Strong or Hevy match,custom
+Burpee,Burpee,high,"auto: Strong, same name",library
+Burpee Box Jump Over,,custom,auto: no Strong or Hevy match,custom
+Burpee Box Step-Up,,custom,auto: no Strong or Hevy match,custom
+Burpee Broad Jumps,Burpee Broad Jumps,hevy,"auto: Hevy, same name",library
+Burpee Over Kettlebell,,custom,auto: no Strong or Hevy match,custom
+Burpee with Tuck Jump,,custom,auto: no Strong or Hevy match,custom
+Butterfly Stretch,,custom,auto: no Strong or Hevy match,custom
+Cable Bar Bicep Curl,,custom,auto: no Strong or Hevy match,custom
+Cable Bar Overhead Tricep Extension High,,custom,auto: no Strong or Hevy match,custom
+Cable Bar Overhead Tricep Extension Low,Triceps Extension (Cable),medium,,library
+Cable Bar Seated Row,Seated Row (Cable),high,,renamed:Seated Cable Row - V Grip (Cable)
+Cable Bar Straight Arm Pull Down,,custom,auto: no Strong or Hevy match,custom
+Cable Bar Tricep Pushdown / Extension,Triceps Pushdown (Cable - Straight Bar),high,,renamed:Triceps Pushdown
+Cable Bent Over Rear Delt Fly,,custom,auto: no Strong or Hevy match,custom
+Cable Chest Press,,custom,auto: no Strong or Hevy match,custom
+Cable Chop,,custom,auto: no Strong or Hevy match,custom
+Cable Chop (High to Low),,custom,auto: no Strong or Hevy match,custom
+Cable Chop (Low to High),,custom,auto: no Strong or Hevy match,custom
+Cable Clamshells,,custom,"maptest 2026-12-06: Hevy dropped the weight on the bodyweight exercise ""Clamshell"" (no weighted variant in Hevy); custom keeps the weight (was hevy 'Clamshell')",custom
+Cable Cross-Body Tricep Extension,,custom,auto: no Strong or Hevy match,custom
+Cable Crunch,Cable Crunch,medium,,library
+Cable External Shoulder Rotation,,custom,no Strong equivalent,custom
+Cable Face Pull,Face Pull (Cable),high,,renamed:Face Pull
+Cable Fly High,,custom,auto: no Strong or Hevy match,custom
+Cable Fly Low,,custom,auto: no Strong or Hevy match,custom
+Cable Fly Mid,,custom,auto: no Strong or Hevy match,custom
+Cable Forearm Curl,,custom,auto: no Strong or Hevy match,custom
+Cable Front Raise Double Arm,,custom,auto: no Strong or Hevy match,custom
+Cable Glute Kickback,,custom,auto: no Strong or Hevy match,custom
+Cable Hammer-Grip Wide Seated Row,Seated Row (Cable),medium,grip variant merged into Seated Row (Cable),renamed:Seated Cable Row - V Grip (Cable)
+Cable Hip Abduction,Hip Abduction (Cable),hevy,"auto: Hevy, same name",library
+Cable Hip Adduction,Hip Adduction (Cable),hevy,"auto: Hevy, same name",library
+Cable Internal Shoulder Rotation,,custom,no Strong equivalent,custom
+Cable Internal Shoulder Rotation at 90 Degrees,,custom,auto: no Strong or Hevy match,custom
+Cable Kneeling Hip Extension,,custom,auto: no Strong or Hevy match,custom
+Cable Lat Prayer Pull Down,,custom,auto: no Strong or Hevy match,custom
+Cable Lat Pull Down Behind Head,,custom,auto: no Strong or Hevy match,custom
+Cable Lat Pull Down Double-Handle,,custom,auto: no Strong or Hevy match,custom
+Cable Lat Pull Down Single-Arm,,custom,auto: no Strong or Hevy match,custom
+Cable Lat Pull Down V-Grip (Narrow Hammer),,custom,auto: no Strong or Hevy match,custom
+Cable Lat Pull Down Wide Hammer,,custom,auto: no Strong or Hevy match,custom
+Cable Lat Pull Down Wide-Grip,Lat Pulldown (Cable),high,,library
+Cable Laying Hip Flexor Raise,,custom,auto: no Strong or Hevy match,custom
+Cable Overhead Squat,Overhead Squat,hevy,"auto: Hevy, equipment (cable) not in target name",library
+Cable Pallof Hold,,custom,auto: no Strong or Hevy match,custom
+Cable Pallof Press,,custom,no Strong equivalent,custom
+Cable Prone Face Pull,,custom,auto: no Strong or Hevy match,custom
+Cable Pull Through,Cable Pull Through,high,"auto: Strong, same name",library
+Cable Reverse Calf Raise,,custom,auto: no Strong or Hevy match,custom
+Cable Reverse-Grip Bar Tricep Pushdown,,custom,auto: no Strong or Hevy match,custom
+Cable Reverse-Grip Curl Bar,,custom,auto: no Strong or Hevy match,custom
+Cable Reverse-Grip Forearm Curl,,custom,auto: no Strong or Hevy match,custom
+Cable Reverse-Grip Pull Down,,custom,auto: no Strong or Hevy match,custom
+Cable Rope Bicep Curl,,custom,auto: no Strong or Hevy match,custom
+Cable Rope Overhead Tricep Extension High,,custom,auto: no Strong or Hevy match,custom
+Cable Rope Overhead Tricep Extension Low,,custom,auto: no Strong or Hevy match,custom
+Cable Rope Straight Arm Pull Down,Rope Straight Arm Pulldown,hevy,"auto: Hevy, equipment (cable) not in target name",library
+Cable Rope Tricep Pushdown / Extension,,custom,rope attachment; would distort the straight-bar pushdown history,custom
+Cable Rope Upright Row,,custom,auto: no Strong or Hevy match,custom
+Cable Row with Squat,,custom,auto: no Strong or Hevy match,custom
+Cable Seated Bicep Curls,,custom,auto: no Strong or Hevy match,custom
+Cable Seated Russian Twist,,custom,auto: no Strong or Hevy match,custom
+Cable Shotgun Row,,custom,auto: no Strong or Hevy match,custom
+Cable Single-Arm Bent Over Rear Delt Fly,,custom,auto: no Strong or Hevy match,custom
+Cable Single-Arm Bicep Curl,Single Arm Curl (Cable),hevy,"auto: Hevy, synonym",library
+Cable Single-Arm Front Raise,,custom,auto: no Strong or Hevy match,custom
+Cable Single-Arm Lateral Raise,Single Arm Lateral Raise (Cable),hevy,"auto: Hevy, same name",library
+Cable Single-Arm Overhead Tricep Extension High,,custom,auto: no Strong or Hevy match,custom
+Cable Single-Arm Overhead Tricep Extension Low,,custom,auto: no Strong or Hevy match,custom
+Cable Single-Arm Rope Tricep Pushdown / Extension,,custom,auto: no Strong or Hevy match,custom
+Cable Single-Arm Row,,custom,auto: no Strong or Hevy match,custom
+Cable Single-Arm Tricep Kickback,,custom,auto: no Strong or Hevy match,custom
+Cable Single-Arm Upright Rear Delt Fly,,custom,auto: no Strong or Hevy match,custom
+Cable Single-Leg Calf Raise,,custom,auto: no Strong or Hevy match,custom
+Cable Standing Calf Raise,Standing Calf Raise (Machine),hevy,"maptest 2026-12-06: Hevy dropped the weight on the bodyweight exercise ""Standing Calf Raise""; weighted variant (cable logged as machine) (was hevy 'Standing Calf Raise')",library
+Cable Standing Chest Press,,custom,auto: no Strong or Hevy match,custom
+Cable Standing Hip Flexor Raise,,custom,auto: no Strong or Hevy match,custom
+Cable Standing Russian Twist,,custom,Weighted Russian Twist is a seated plate exercise,custom
+Cable Superman Bicep Curl,,custom,auto: no Strong or Hevy match,custom
+Cable Upright Rear Delt Fly,,custom,auto: no Strong or Hevy match,custom
+Cable Upright Row,Upright Row (Cable),high,"auto: Strong, same name",library
+Cable V-Bar Overhead Tricep Extension High,,custom,auto: no Strong or Hevy match,custom
+Cable V-Bar Overhead Tricep Extension Low,,custom,auto: no Strong or Hevy match,custom
+Cable V-Bar Tricep Pushdown / Extension,,custom,V-bar attachment; would distort the straight-bar pushdown history,custom
+Cable V-Handle Seated Row,Seated Row (Cable),high,,renamed:Seated Cable Row - V Grip (Cable)
+Cable Wide-Grip Seated Row,,custom,auto: no Strong or Hevy match,custom
+Captain's Chair Knee Raise,,custom,auto: no Strong or Hevy match,custom
+Captain's Chair Leg Raise,,custom,no confirmed Strong name,custom
+Cat-Cow Pose,,custom,auto: no Strong or Hevy match,custom
+Chair Pose,,custom,auto: no Strong or Hevy match,custom
+Child's Pose,,custom,auto: no Strong or Hevy match,custom
+Child's Pose to Downward Facing Dog Pose Flow,,custom,auto: no Strong or Hevy match,custom
+Child's Pose with Arms On Side,,custom,auto: no Strong or Hevy match,custom
+Chin-Up,Chin Up,high,"auto: Strong, same name",library
+Clap Push-Up,Clap Push Ups,hevy,"auto: Hevy, same name",library
+Clasped Hands Chest Stretch,,custom,auto: no Strong or Hevy match,custom
+Cossack Squat,,custom,auto: no Strong or Hevy match,custom
+Counterbalanced Skater Squat,,custom,auto: no Strong or Hevy match,custom
+Cow Face Pose,,custom,auto: no Strong or Hevy match,custom
+Crescent Moon Pose,,custom,auto: no Strong or Hevy match,custom
+Criss Cross Jacks,,custom,auto: no Strong or Hevy match,custom
+Cross Body Arm Swing,,custom,auto: no Strong or Hevy match,custom
+Cross Body Mountain Climber,,custom,auto: no Strong or Hevy match,custom
+Cross Cable Lateral Raise,Lateral Raise (Cable),medium,,library
+Cross Cable Tricep Extension,,custom,auto: no Strong or Hevy match,custom
+Crunch,Crunch,high,,library
+Crunch Kicks,,custom,auto: no Strong or Hevy match,custom
+Curtsy Lunge,,custom,auto: no Strong or Hevy match,custom
+Dead Bug,Dead Bug,hevy,"auto: Hevy, same name",library
+Dead Hang,Dead Hang,hevy,"auto: Hevy, same name",library
+Deck Squat,,custom,auto: no Strong or Hevy match,custom
+Decline Push-Up,Decline Push Up,hevy,"auto: Hevy, same name",library
+Decline Sit-Up,,custom,auto: no Strong or Hevy match,custom
+Deep Squat Stretch,,custom,auto: no Strong or Hevy match,custom
+Deep Squat with T-Spine Rotation,,custom,auto: no Strong or Hevy match,custom
+Deficit Push-Up,,custom,auto: no Strong or Hevy match,custom
+Diagonal Neck Stretch,,custom,auto: no Strong or Hevy match,custom
+Diamond Push-Up,Diamond Push Up,hevy,"auto: Hevy, same name",library
+Dips,,custom,auto: no Strong or Hevy match,custom
+Donkey Kicks,,custom,auto: no Strong or Hevy match,custom
+Doorway Bicep Stretch,,custom,auto: no Strong or Hevy match,custom
+Doorway Chest Stretch,,custom,auto: no Strong or Hevy match,custom
+Doorway Front Deltoid Stretch,,custom,auto: no Strong or Hevy match,custom
+Double Crunch,,custom,auto: no Strong or Hevy match,custom
+Double Kettlebell Clean,,custom,auto: no Strong or Hevy match,custom
+Double Kettlebell Clean and Push Press,,custom,auto: no Strong or Hevy match,custom
+Double Kettlebell Swing,,custom,auto: no Strong or Hevy match,custom
+Double Push-Up Burpee,,custom,auto: no Strong or Hevy match,custom
+Double Under Jump Rope,,custom,auto: no Strong or Hevy match,custom
+Double-Leg Butt Kick,,custom,auto: no Strong or Hevy match,custom
+Downward Facing Dog,,custom,auto: no Strong or Hevy match,custom
+Duck Walk,,custom,auto: no Strong or Hevy match,custom
+Dumbbell 3-Way Shoulder Raise,,custom,auto: no Strong or Hevy match,custom
+Dumbbell Alternate Lateral Raise,Lateral Raise (Dumbbell),medium,alternating variant,library
+Dumbbell Alternate Shoulder Press,Overhead Press (Dumbbell),medium,"auto: Strong, synonym",library
+Dumbbell Alternating Bench Press,Bench Press (Dumbbell),medium,"auto: Strong, synonym",library
+Dumbbell Alternating Curl,Bicep Curl (Dumbbell),medium,"auto: Strong, synonym",library
+Dumbbell Alternating Floor Press,Floor Press (Dumbbell),hevy,"auto: Hevy, synonym",library
+Dumbbell Alternating Hammer Curl,Hammer Curl (Dumbbell),medium,"auto: Strong, synonym",library
+Dumbbell Arnold Press,Arnold Press (Dumbbell),high,"auto: Strong, same name",library
+Dumbbell Arnold Press on Stability Ball,,custom,auto: no Strong or Hevy match,custom
+Dumbbell B-Stance Romanian Deadlift,,custom,auto: no Strong or Hevy match,custom
+Dumbbell B-Stance Squat,,custom,auto: no Strong or Hevy match,custom
+Dumbbell Balance Trainer Reverse Lunge,,custom,auto: no Strong or Hevy match,custom
+Dumbbell Balance Trainer Split Squat,,custom,auto: no Strong or Hevy match,custom
+Dumbbell Balance Trainer Squat,,custom,auto: no Strong or Hevy match,custom
+Dumbbell Balance Trainer Step-Up,,custom,auto: no Strong or Hevy match,custom
+Dumbbell Barrel Chest Press,,custom,auto: no Strong or Hevy match,custom
+Dumbbell Behind Back Forearm Curl,,custom,auto: no Strong or Hevy match,custom
+Dumbbell Bench Press,Bench Press (Dumbbell),high,,library
+Dumbbell Bench Supported Shoulder External Rotation,,custom,auto: no Strong or Hevy match,custom
+Dumbbell Bent-Arm Lateral Raise,,custom,auto: no Strong or Hevy match,custom
+Dumbbell Bent-Over Row,Bent Over Row (Dumbbell),high,"auto: Strong, same name",library
+Dumbbell Bent-Over Row and Curl,,custom,auto: no Strong or Hevy match,custom
+Dumbbell Bent-Over Single-Arm Row on Stability Ball,,custom,auto: no Strong or Hevy match,
+Dumbbell Bicep Curl,Bicep Curl (Dumbbell),high,,library
+Dumbbell Bicep Curl on Stability Ball,,custom,auto: no Strong or Hevy match,
+Dumbbell Bird Dog,Bird Dog,review,"auto: Hevy, equipment (dumbbell) not in target name; muscle groups differ (Abs vs Glutes)",custom
+Dumbbell Bird Dog Row,,custom,auto: no Strong or Hevy match,
+Dumbbell Bulgarian Split Squat,Bulgarian Split Squat (Dumbbell),hevy,"auto: Hevy, same name",library
+Dumbbell Burpee,,custom,"maptest 2026-12-06: Hevy dropped the weight on the bodyweight exercise ""Burpee"" (no weighted variant in Hevy); custom keeps the weight (was medium 'Burpee')",
+Dumbbell Burpee to Shoulder Press,,custom,auto: no Strong or Hevy match,
+Dumbbell California Press,,custom,auto: no Strong or Hevy match,
+Dumbbell Chest Supported Front Raise,,custom,auto: no Strong or Hevy match,
+Dumbbell Chest Supported Reverse-Grip Row,,custom,auto: no Strong or Hevy match,
+Dumbbell Chest Supported Row on Stability Ball,,custom,auto: no Strong or Hevy match,
+Dumbbell Chest Supported Shrug,,custom,auto: no Strong or Hevy match,
+Dumbbell Chest Supported Single-Arm Front Raise,,custom,auto: no Strong or Hevy match,
+Dumbbell Chest Supported Triceps Kickback on Stability Ball,,custom,auto: no Strong or Hevy match,
+Dumbbell Chest-Supported Row,Incline Row (Dumbbell),medium,chest-supported row on an incline bench,renamed:Chest Supported Incline Row (Dumbbell)
+Dumbbell Clean,Clean,hevy,"auto: Hevy, equipment (dumbbell) not in target name",library
+Dumbbell Clean and Jerk,Clean and Jerk,hevy,"auto: Hevy, equipment (dumbbell) not in target name",library
+Dumbbell Clean and Press,Clean and Press,hevy,"auto: Hevy, equipment (dumbbell) not in target name",library
+Dumbbell Close-Grip Hammer Bench Press (Crush Press),,custom,auto: no Strong or Hevy match,
+Dumbbell Close-Grip Push-Up,,custom,auto: no Strong or Hevy match,
+Dumbbell Concentration Curl,Concentration Curl (Dumbbell),medium,,renamed:Concentration Curl
+Dumbbell Concentration Curl on Stability Ball,,custom,auto: no Strong or Hevy match,
+Dumbbell Contralateral Lunge,,custom,auto: no Strong or Hevy match,
+Dumbbell Contralateral Split Squat,,custom,auto: no Strong or Hevy match,
+Dumbbell Cossack Squat,,custom,auto: no Strong or Hevy match,
+Dumbbell Cross-Body Hammer Curl,Cross Body Hammer Curl,hevy,"auto: Hevy, equipment (dumbbell) not in target name",library
+Dumbbell Cross-Body Overhead Tricep Extension,,custom,auto: no Strong or Hevy match,
+Dumbbell Cross-Body Skull Crusher,,custom,auto: no Strong or Hevy match,
+Dumbbell Crucifix Raise,,custom,auto: no Strong or Hevy match,
+Dumbbell Crunch,Crunch,medium,"auto: Strong, equipment (dumbbell) not in target name",renamed:Crunch (Weighted)
+Dumbbell Cuban Press,,custom,auto: no Strong or Hevy match,
+Dumbbell Cuban Shoulder External Rotation,,custom,auto: no Strong or Hevy match,
+Dumbbell Curl,Bicep Curl (Dumbbell),high,same exercise as Dumbbell Bicep Curl,library
+Dumbbell Curl to Press,,custom,auto: no Strong or Hevy match,
+Dumbbell Curtsy Lunge,Curtsy Lunge (Dumbbell),hevy,"auto: Hevy, same name",library
+Dumbbell Dead Bug,,custom,"maptest 2026-12-06: Hevy dropped the weight on the bodyweight exercise ""Dead Bug"" (no weighted variant in Hevy); custom keeps the weight (was hevy 'Dead Bug')",
+Dumbbell Deadlift,Deadlift (Dumbbell),medium,,library
+Dumbbell Deck Squat,,custom,auto: no Strong or Hevy match,
+Dumbbell Decline Alternating Bench Press,Decline Bench Press (Dumbbell),medium,"auto: Strong, synonym",library
+Dumbbell Decline Bench Press,Decline Bench Press (Dumbbell),high,"auto: Strong, same name",library
+Dumbbell Decline Fly,,custom,auto: no Strong or Hevy match,
+Dumbbell Decline Guillotine Bench Press,,custom,auto: no Strong or Hevy match,
+Dumbbell Decline Leg Curl,,custom,auto: no Strong or Hevy match,
+Dumbbell Decline Neutral-Grip Bench Press,,custom,auto: no Strong or Hevy match,
+Dumbbell Decline Overhead Sit-Up,,custom,auto: no Strong or Hevy match,
+Dumbbell Decline Press on Stability Ball,,custom,auto: no Strong or Hevy match,
+Dumbbell Decline Single-Arm Bench Press,,custom,auto: no Strong or Hevy match,
+Dumbbell Decline Single-Arm Fly,,custom,auto: no Strong or Hevy match,
+Dumbbell Decline Single-Arm Hammer Press,,custom,auto: no Strong or Hevy match,
+Dumbbell Decline Sit-Up with Twist,,custom,auto: no Strong or Hevy match,
+Dumbbell Decline Squeeze Bench Press,,custom,auto: no Strong or Hevy match,
+Dumbbell Devil Press,,custom,auto: no Strong or Hevy match,
+Dumbbell Drag Curl,Drag Curl,hevy,"auto: Hevy, equipment (dumbbell) not in target name",library
+Dumbbell Farmer's March,,custom,auto: no Strong or Hevy match,
+Dumbbell Farmer's Walk,Farmers Walk,hevy,"was custom (no confirmed Strong name); auto: Hevy, equipment (dumbbell) not in target name",library
+Dumbbell Feet Elevated Floor Press,,custom,auto: no Strong or Hevy match,
+Dumbbell Fire Hydrant Circle,,custom,auto: no Strong or Hevy match,
+Dumbbell Floor Fly,Chest Fly (Dumbbell),medium,floor variant,library
+Dumbbell Floor Press,Floor Press (Dumbbell),hevy,"auto: Hevy, same name",library
+Dumbbell Floor Skull Crusher,,custom,auto: no Strong or Hevy match,
+Dumbbell Floor Wipers,,custom,auto: no Strong or Hevy match,
+Dumbbell Fly,,custom,auto: no Strong or Hevy match,
+Dumbbell Fly Low to High Incline Bench,,custom,auto: no Strong or Hevy match,
+Dumbbell Fly Low to High Standing,,custom,auto: no Strong or Hevy match,
+Dumbbell Fly on Stability Ball,,custom,auto: no Strong or Hevy match,
+Dumbbell Forearm Curl,,custom,auto: no Strong or Hevy match,
+Dumbbell Forearm Rotation,,custom,auto: no Strong or Hevy match,
+Dumbbell Forearm Twist,,custom,auto: no Strong or Hevy match,
+Dumbbell Forward Lunge with Curl,,custom,auto: no Strong or Hevy match,
+Dumbbell Frog Pump,Frog Pumps (Dumbbell),hevy,"auto: Hevy, same name",library
+Dumbbell Front Rack Reverse Lunge,,custom,auto: no Strong or Hevy match,
+Dumbbell Front Rack Squat,,custom,auto: no Strong or Hevy match,
+Dumbbell Front Raise,Front Raise (Dumbbell),high,,library
+Dumbbell Front to Side Raise,,custom,auto: no Strong or Hevy match,
+Dumbbell Full Can Lateral Raise,,custom,auto: no Strong or Hevy match,
+Dumbbell Gittleson Shrug,,custom,auto: no Strong or Hevy match,
+Dumbbell Glute Bridge,Glute Bridge (Barbell),hevy,"maptest 2026-12-06: Hevy dropped the weight on the bodyweight exercise ""Glute Bridge""; only weighted variant (dumbbell logged as barbell) (was hevy 'Glute Bridge')",library
+Dumbbell Goal Post Raise,,custom,auto: no Strong or Hevy match,
+Dumbbell Goblet Box Squat,,custom,auto: no Strong or Hevy match,
+Dumbbell Goblet Carry,,custom,auto: no Strong or Hevy match,
+Dumbbell Goblet Curtsy Lunge,,custom,auto: no Strong or Hevy match,
+Dumbbell Goblet Lateral Step-Up,,custom,auto: no Strong or Hevy match,
+Dumbbell Goblet March,,custom,auto: no Strong or Hevy match,
+Dumbbell Goblet Pulse Squat,,custom,auto: no Strong or Hevy match,
+Dumbbell Goblet Reverse Lunge,,custom,auto: no Strong or Hevy match,
+Dumbbell Goblet Split Squat,,custom,auto: no Strong or Hevy match,
+Dumbbell Goblet Squat,Goblet Squat (Kettlebell),medium,equipment differs (Strong lists the kettlebell version),renamed:Kettlebell Goblet Squat
+Dumbbell Good Morning,,custom,auto: no Strong or Hevy match,
+Dumbbell Half Arnold Press,,custom,auto: no Strong or Hevy match,
+Dumbbell Half Kneeling Chop,,custom,auto: no Strong or Hevy match,
+Dumbbell Half-Kneeling Single-Arm Overhead Press,,custom,auto: no Strong or Hevy match,
+Dumbbell Hammer Bench Press,,custom,auto: no Strong or Hevy match,
+Dumbbell Hammer Curl,Hammer Curl (Dumbbell),high,"auto: Strong, same name",library
+Dumbbell Hammer Curl on Stability Ball,,custom,auto: no Strong or Hevy match,
+Dumbbell Hammer Curl to Press,,custom,auto: no Strong or Hevy match,
+Dumbbell Hammer Forearm Curl,,custom,auto: no Strong or Hevy match,
+Dumbbell Hammer Front Raise,,custom,auto: no Strong or Hevy match,
+Dumbbell Hammer-Grip Shoulder Press,,custom,auto: no Strong or Hevy match,
+Dumbbell Hang Power Clean,,custom,auto: no Strong or Hevy match,
+Dumbbell Hang Snatch,Hang Snatch,hevy,"auto: Hevy, equipment (dumbbell) not in target name",library
+Dumbbell High Curl,,custom,auto: no Strong or Hevy match,
+Dumbbell High Low Carry,,custom,auto: no Strong or Hevy match,
+Dumbbell High Pull,,custom,auto: no Strong or Hevy match,
+Dumbbell Hip Thrust,Hip Thrust (Dumbbell),hevy,"auto: Hevy, same name",library
+Dumbbell Hollow Hold,,custom,auto: no Strong or Hevy match,
+Dumbbell Incline Bench Front Raise,,custom,auto: no Strong or Hevy match,
+Dumbbell Incline Bench IYT,,custom,auto: no Strong or Hevy match,
+Dumbbell Incline Bench Press,Incline Bench Press (Dumbbell),high,,library
+Dumbbell Incline Bench Reverse Fly,,custom,auto: no Strong or Hevy match,
+Dumbbell Incline Bench Y Raise,,custom,auto: no Strong or Hevy match,
+Dumbbell Incline Bicep Curl,Incline Curl (Dumbbell),medium,,renamed:Seated Incline Curl (Dumbbell)
+Dumbbell Incline Close-Grip Bench Press,,custom,auto: no Strong or Hevy match,
+Dumbbell Incline Fly,Incline Chest Fly (Dumbbell),high,,library
+Dumbbell Incline Fly on Stability Ball,,custom,auto: no Strong or Hevy match,
+Dumbbell Incline Guillotine Bench Press,,custom,auto: no Strong or Hevy match,
+Dumbbell Incline Hammer Curl,,custom,auto: no Strong or Hevy match,
+Dumbbell Incline Hammer Press on Stability Ball,,custom,auto: no Strong or Hevy match,
+Dumbbell Incline Lateral Raise,,custom,auto: no Strong or Hevy match,
+Dumbbell Incline Press on Stability Ball,,custom,auto: no Strong or Hevy match,
+Dumbbell Incline Reverse Curl,,custom,auto: no Strong or Hevy match,
+Dumbbell Incline Single-Arm Fly,,custom,auto: no Strong or Hevy match,
+Dumbbell Incline Single-Arm Hammer Press,,custom,auto: no Strong or Hevy match,
+Dumbbell Incline Skull Crusher,,custom,incline variant; would distort Skullcrusher (Dumbbell),
+Dumbbell Incline Tricep Extension,,custom,auto: no Strong or Hevy match,
+Dumbbell Incline Zottman Curl,,custom,auto: no Strong or Hevy match,
+Dumbbell Inner Bicep Curl,,custom,auto: no Strong or Hevy match,
+Dumbbell Ipsilateral Lunge,,custom,auto: no Strong or Hevy match,
+Dumbbell Ipsilateral Reverse Lunge,,custom,auto: no Strong or Hevy match,
+Dumbbell Ipsilateral Split Squat,,custom,auto: no Strong or Hevy match,
+Dumbbell Iron Cross,,custom,auto: no Strong or Hevy match,
+Dumbbell Jackknife Sit-Up,,custom,"maptest 2026-12-06: Hevy dropped the weight on the bodyweight exercise ""Jackknife Sit Up"" (no weighted variant in Hevy); custom keeps the weight (was medium 'Jackknife Sit Up')",
+Dumbbell Jefferson Curl,,custom,auto: no Strong or Hevy match,
+Dumbbell Jump Squat,,custom,"maptest 2026-12-06: Hevy dropped the weight on the bodyweight exercise ""Jump Squat"" (no weighted variant in Hevy); custom keeps the weight (was medium 'Jump Squat')",
+Dumbbell Knee Supported Lawnmower Row,,custom,auto: no Strong or Hevy match,
+Dumbbell Kneel to Stand,,custom,auto: no Strong or Hevy match,
+Dumbbell Kneeling Lateral Raise on Stability Ball,,custom,auto: no Strong or Hevy match,
+Dumbbell Kneeling Overhead Hold to Stand,,custom,auto: no Strong or Hevy match,
+Dumbbell Kneeling Wood Chop,,custom,auto: no Strong or Hevy match,
+Dumbbell Lateral Lunge,,custom,"maptest 2026-12-06: Hevy dropped the weight on the bodyweight exercise ""Lateral Lunge"" (no weighted variant in Hevy); custom keeps the weight (was hevy 'Lateral Lunge')",
+Dumbbell Lateral Lunge with Reach,,custom,auto: no Strong or Hevy match,
+Dumbbell Lateral Raise,Lateral Raise (Dumbbell),high,,library
+Dumbbell Lateral Raise on Stability Ball,,custom,auto: no Strong or Hevy match,
+Dumbbell Lateral Step-Up,,custom,auto: no Strong or Hevy match,
+Dumbbell Leaning Single-Arm Lateral Raise,,custom,auto: no Strong or Hevy match,
+Dumbbell Leg Curl,,custom,auto: no Strong or Hevy match,
+Dumbbell Leg Extension,,custom,auto: no Strong or Hevy match,
+Dumbbell Lunge,Lunge (Dumbbell),high,"auto: Strong, same name",library
+Dumbbell Lunge with Twist,,custom,auto: no Strong or Hevy match,
+Dumbbell Lying Around the World,,custom,auto: no Strong or Hevy match,
+Dumbbell Lying Bicep Curl,,custom,auto: no Strong or Hevy match,
+Dumbbell Lying Leg Raise,,custom,"maptest 2026-12-06: Hevy dropped the weight on the bodyweight exercise ""Lying Leg Raise"" (no weighted variant in Hevy); custom keeps the weight (was hevy 'Lying Leg Raise')",
+Dumbbell Man Maker,,custom,auto: no Strong or Hevy match,
+Dumbbell Neutral-Grip Press,,custom,auto: no Strong or Hevy match,
+Dumbbell No Money Curl,,custom,auto: no Strong or Hevy match,
+Dumbbell Overhead Carry,,custom,auto: no Strong or Hevy match,
+Dumbbell Overhead Lunge,,custom,auto: no Strong or Hevy match,
+Dumbbell Overhead March,,custom,auto: no Strong or Hevy match,
+Dumbbell Overhead Side Bend,,custom,auto: no Strong or Hevy match,
+Dumbbell Overhead Squat,Overhead Squat,hevy,"auto: Hevy, equipment (dumbbell) not in target name",library
+Dumbbell Overhead Triceps Extension,,custom,auto: no Strong or Hevy match,
+Dumbbell Pendlay Row,,custom,auto: no Strong or Hevy match,
+Dumbbell Plank Pull Through,,custom,auto: no Strong or Hevy match,
+Dumbbell Powell Raise,,custom,auto: no Strong or Hevy match,
+Dumbbell Power Clean,Power Clean,medium,"auto: Strong, equipment (dumbbell) not in target name",library
+Dumbbell Power Snatch,Power Snatch,hevy,"auto: Hevy, equipment (dumbbell) not in target name",library
+Dumbbell Preacher Curl,Preacher Curl (Dumbbell),high,"auto: Strong, same name",library
+Dumbbell Preacher Curl on Stability Ball,,custom,auto: no Strong or Hevy match,
+Dumbbell Prone IYT,,custom,auto: no Strong or Hevy match,
+Dumbbell Prone Shoulder Press,,custom,auto: no Strong or Hevy match,
+Dumbbell Prone Shoulder Raise (on Stability Ball),,custom,auto: no Strong or Hevy match,
+Dumbbell Prone Y Raise,,custom,auto: no Strong or Hevy match,
+Dumbbell Prone Y-T-W Raise,,custom,auto: no Strong or Hevy match,
+Dumbbell Pull Through,,custom,auto: no Strong or Hevy match,
+Dumbbell Pullover,Pullover (Dumbbell),high,"auto: Strong, same name",library
+Dumbbell Pullover on Stability Ball,,custom,auto: no Strong or Hevy match,
+Dumbbell Punches,,custom,auto: no Strong or Hevy match,
+Dumbbell Push Crunch,,custom,auto: no Strong or Hevy match,
+Dumbbell Push Press,Push Press,medium,"auto: Strong, equipment (dumbbell) not in target name",library
+Dumbbell Radial Deviation,,custom,auto: no Strong or Hevy match,
+Dumbbell Rear Delt (Reverse) Fly,,custom,auto: no Strong or Hevy match,
+Dumbbell Rear Delt Row,,custom,auto: no Strong or Hevy match,
+Dumbbell Renegade Row,Renegade Row (Dumbbell),hevy,"auto: Hevy, same name",library
+Dumbbell Renegade Row with Push-Up,,custom,auto: no Strong or Hevy match,
+Dumbbell Reverse Calf Raise,,custom,auto: no Strong or Hevy match,
+Dumbbell Reverse Crunch,,custom,"maptest 2026-12-06: Hevy dropped the weight on the bodyweight exercise ""Reverse Crunch"" (no weighted variant in Hevy); custom keeps the weight (was medium 'Reverse Crunch')",
+Dumbbell Reverse Fly on Stability Ball,,custom,auto: no Strong or Hevy match,
+Dumbbell Reverse Lunge,Reverse Lunge (Dumbbell),hevy,"auto: Hevy, same name",library
+Dumbbell Reverse Lunge with Curl,,custom,auto: no Strong or Hevy match,
+Dumbbell Reverse-Grip Bench Press,,custom,auto: no Strong or Hevy match,
+Dumbbell Reverse-Grip Bent-Over Row,,custom,auto: no Strong or Hevy match,
+Dumbbell Reverse-Grip Bicep Curl,,custom,auto: no Strong or Hevy match,
+Dumbbell Reverse-Grip Forearm Curl,,custom,auto: no Strong or Hevy match,
+Dumbbell Reverse-Grip Incline Press,,custom,auto: no Strong or Hevy match,
+Dumbbell Reverse-Grip Preacher Curl,,custom,auto: no Strong or Hevy match,
+Dumbbell Reverse-Grip Shoulder Press,,custom,auto: no Strong or Hevy match,
+Dumbbell Rolling Tricep Extension,,custom,auto: no Strong or Hevy match,
+Dumbbell Romanian Deadlift,Romanian Deadlift (Dumbbell),high,"auto: Strong, same name",library
+Dumbbell Romanian Deadlift to High Pull,,custom,auto: no Strong or Hevy match,
+Dumbbell Romanian Deadlift to Row,,custom,auto: no Strong or Hevy match,
+Dumbbell Romanian Deadlift to Shrug,,custom,auto: no Strong or Hevy match,
+Dumbbell Rotational Bench Press,,custom,auto: no Strong or Hevy match,
+Dumbbell Rotational Punch,,custom,auto: no Strong or Hevy match,
+Dumbbell Rotational Row,,custom,auto: no Strong or Hevy match,
+Dumbbell Row,Dumbbell Row,hevy,"auto: Hevy, same name",library
+Dumbbell Russian Twist,Russian Twist (Weighted),hevy,"maptest 2026-12-06: Hevy turned Strong ""Russian Twist"" into ""Russian Twist (Bodyweight)"" and dropped the weight (was medium 'Russian Twist')",library
+Dumbbell Scaption Raise,,custom,auto: no Strong or Hevy match,
+Dumbbell Scoop Press,,custom,auto: no Strong or Hevy match,
+Dumbbell Scott Press,,custom,auto: no Strong or Hevy match,
+Dumbbell Seal Row,Seal Row (Dumbbell),hevy,"auto: Hevy, same name",library
+Dumbbell Seated Bent-Over Triceps Kickback,,custom,auto: no Strong or Hevy match,
+Dumbbell Seated Calf Raise,Seated Calf Raise,hevy,"auto: Hevy, equipment (dumbbell) not in target name",library
+Dumbbell Seated Rear-Delt Row,,custom,auto: no Strong or Hevy match,
+Dumbbell Seated Shrug,,custom,auto: no Strong or Hevy match,
+Dumbbell Seated Side Bend,,custom,auto: no Strong or Hevy match,
+Dumbbell Seesaw Shoulder Press,,custom,auto: no Strong or Hevy match,
+Dumbbell Serrano Press,,custom,auto: no Strong or Hevy match,
+Dumbbell Serve the Platter,,custom,auto: no Strong or Hevy match,
+Dumbbell Shoulder Extension,,custom,auto: no Strong or Hevy match,
+Dumbbell Shoulder Press,Overhead Press (Dumbbell),high,,library
+Dumbbell Shrug,Shrug (Dumbbell),medium,,library
+Dumbbell Shrug on Stability Ball,,custom,auto: no Strong or Hevy match,
+Dumbbell Side Bend,Side Bend (Dumbbell),high,"auto: Strong, same name",library
+Dumbbell Side Lying External Shoulder Rotation,,custom,auto: no Strong or Hevy match,
+Dumbbell Side Lying Hip Abduction,,custom,auto: no Strong or Hevy match,
+Dumbbell Side Plank,Side Plank,medium,"auto: Strong, equipment (dumbbell) not in target name",library
+Dumbbell Side Raise to Front Raise,,custom,combination exercise,
+Dumbbell Side-Lying Rear Delt Raise,,custom,auto: no Strong or Hevy match,
+Dumbbell Side-Lying Shoulder Internal Rotation,,custom,auto: no Strong or Hevy match,
+Dumbbell Side-Lying Supination,,custom,auto: no Strong or Hevy match,
+Dumbbell Silverback Shrug,,custom,auto: no Strong or Hevy match,
+Dumbbell Single-Arm Arnold Press,,custom,auto: no Strong or Hevy match,
+Dumbbell Single-Arm Bench Press,,custom,auto: no Strong or Hevy match,
+Dumbbell Single-Arm Bent Over Row,,custom,auto: no Strong or Hevy match,
+Dumbbell Single-Arm Chest Fly,,custom,auto: no Strong or Hevy match,
+Dumbbell Single-Arm Clean and Jerk,,custom,auto: no Strong or Hevy match,
+Dumbbell Single-Arm Close-Grip Bench Press,,custom,auto: no Strong or Hevy match,
+Dumbbell Single-Arm Cross-Body Romanian Deadlift,,custom,auto: no Strong or Hevy match,
+Dumbbell Single-Arm Deadlift,,custom,auto: no Strong or Hevy match,
+Dumbbell Single-Arm Decline Bench Press,,custom,auto: no Strong or Hevy match,
+Dumbbell Single-Arm Floor Press,,custom,auto: no Strong or Hevy match,
+Dumbbell Single-Arm Hammer Press,,custom,auto: no Strong or Hevy match,
+Dumbbell Single-Arm Hammer Shoulder Press,,custom,auto: no Strong or Hevy match,
+Dumbbell Single-Arm Incline Bench Press,,custom,auto: no Strong or Hevy match,
+Dumbbell Single-Arm Lateral Raise,,custom,auto: no Strong or Hevy match,
+Dumbbell Single-Arm March,,custom,auto: no Strong or Hevy match,
+Dumbbell Single-Arm Neutral-Grip Overhead Press,,custom,auto: no Strong or Hevy match,
+Dumbbell Single-Arm Overhead Lunge,,custom,auto: no Strong or Hevy match,
+Dumbbell Single-Arm Overhead March,,custom,auto: no Strong or Hevy match,
+Dumbbell Single-Arm Overhead Squat,,custom,auto: no Strong or Hevy match,
+Dumbbell Single-Arm Overhead Tricep Extension,,custom,auto: no Strong or Hevy match,
+Dumbbell Single-Arm Power Clean,,custom,auto: no Strong or Hevy match,
+Dumbbell Single-Arm Preacher Curl,Preacher Curl (Dumbbell),medium,,library
+Dumbbell Single-Arm Preacher Hammer Curl,,custom,auto: no Strong or Hevy match,
+Dumbbell Single-Arm Pullover,,custom,auto: no Strong or Hevy match,
+Dumbbell Single-Arm Reverse Grip Bench Press,,custom,auto: no Strong or Hevy match,
+Dumbbell Single-Arm Row,Bent Over One Arm Row (Dumbbell),high,,renamed:Dumbbell Row
+Dumbbell Single-Arm Shoulder Press,,custom,auto: no Strong or Hevy match,
+Dumbbell Single-Arm Skull Crusher,,custom,auto: no Strong or Hevy match,
+Dumbbell Single-Arm Step-Up,,custom,auto: no Strong or Hevy match,
+Dumbbell Single-Arm Stiff-Leg Deadlift,,custom,auto: no Strong or Hevy match,
+Dumbbell Single-Arm Upright Row,,custom,auto: no Strong or Hevy match,
+Dumbbell Single-Leg Calf Raise,,custom,auto: no Strong or Hevy match,
+Dumbbell Single-Leg Deadlift,,custom,auto: no Strong or Hevy match,
+Dumbbell Single-Leg Glute Bridge,,custom,"maptest 2026-12-06: Hevy dropped the weight on the bodyweight exercise ""Single Leg Glute Bridge"" (no weighted variant in Hevy); custom keeps the weight (was hevy 'Single Leg Glute Bridge')",
+Dumbbell Single-Leg Hip Thrust,Single Leg Hip Thrust (Dumbbell),hevy,"auto: Hevy, same name",library
+Dumbbell Single-Leg Reverse Calf Raise,,custom,auto: no Strong or Hevy match,
+Dumbbell Single-Leg Squat to Bench,,custom,auto: no Strong or Hevy match,
+Dumbbell Sit-Up,Sit Up,medium,"auto: Strong, equipment (dumbbell) not in target name",renamed:Sit Up (Weighted)
+Dumbbell Sit-Up & Press,,custom,auto: no Strong or Hevy match,
+Dumbbell Skull Crusher,Skullcrusher (Dumbbell),high,,library
+Dumbbell Skull Crusher on Stability Ball,,custom,auto: no Strong or Hevy match,
+Dumbbell Snatch,Dumbbell Snatch,hevy,"auto: Hevy, same name",library
+Dumbbell Spider Curls,Spider Curl (Dumbbell),hevy,"auto: Hevy, same name",library
+Dumbbell Split Squat,Split Squat (Dumbbell),hevy,"auto: Hevy, same name",library
+Dumbbell Split Squat Jump,,custom,auto: no Strong or Hevy match,
+Dumbbell Squat,Squat (Dumbbell),medium,,library
+Dumbbell Squat with Bicep Curl,,custom,auto: no Strong or Hevy match,
+Dumbbell Squat with Curl to Shoulder Press,,custom,auto: no Strong or Hevy match,
+Dumbbell Squat with Front Raise,,custom,auto: no Strong or Hevy match,
+Dumbbell Squat with Hammer Curl,,custom,auto: no Strong or Hevy match,
+Dumbbell Stability Ball Wall Squat,,custom,auto: no Strong or Hevy match,
+Dumbbell Standing Around the World,,custom,auto: no Strong or Hevy match,
+Dumbbell Standing Calf Raise,Standing Calf Raise (Dumbbell),high,,library
+Dumbbell Standing Hip Abduction,,custom,auto: no Strong or Hevy match,
+Dumbbell Standing IYT,,custom,auto: no Strong or Hevy match,
+Dumbbell Standing Rear Delt Fly,,custom,auto: no Strong or Hevy match,
+Dumbbell Static Hold,,custom,auto: no Strong or Hevy match,
+Dumbbell Step-Up,Dumbbell Step Up,hevy,Hevy library (verified in diagnostic T8),library
+Dumbbell Step-Up with Curl,,custom,auto: no Strong or Hevy match,
+Dumbbell Stiff-Leg Deadlift,Stiff Leg Deadlift (Dumbbell),high,"maptest 2026-12-06: Strong name, Hevy creates a custom exercise with it; auto: Strong, same name",custom
+Dumbbell Suitcase Carry,Suitcase Carry (Dumbbell),hevy,"was custom (no Strong equivalent); auto: Hevy, same name",library
+Dumbbell Suitcase Squat,,custom,auto: no Strong or Hevy match,
+Dumbbell Sumo Deadlift,Sumo Deadlift,hevy,"auto: Hevy, equipment (dumbbell) not in target name",library
+Dumbbell Sumo Squat,Sumo Squat (Dumbbell),hevy,"auto: Hevy, same name",library
+Dumbbell Sumo Squat to Romanian Deadlift,,custom,auto: no Strong or Hevy match,
+Dumbbell Sumo Thruster,,custom,auto: no Strong or Hevy match,
+Dumbbell Superman,Superman,review,"auto: Strong, equipment (dumbbell) not in target name; muscle groups differ (Lower Back, Glutes vs Core)",custom
+Dumbbell Supine Shoulder Internal Rotation at 90 Degrees,,custom,auto: no Strong or Hevy match,
+Dumbbell Swing Lunge,,custom,auto: no Strong or Hevy match,
+Dumbbell Tate Press,,custom,auto: no Strong or Hevy match,
+Dumbbell Thruster,,custom,auto: no Strong or Hevy match,
+Dumbbell Toe Walk,,custom,auto: no Strong or Hevy match,
+Dumbbell Tricep Extension on Stability Ball,,custom,auto: no Strong or Hevy match,
+Dumbbell Tricep Kickback,Triceps Kickback (Dumbbell),hevy,"auto: Hevy, same name",library
+Dumbbell Triceps Extension on Stability Ball,,custom,auto: no Strong or Hevy match,
+Dumbbell Twisted Hammer Curl,,custom,auto: no Strong or Hevy match,
+Dumbbell Ulnar Deviation,,custom,auto: no Strong or Hevy match,
+Dumbbell Underhand-Grip Front Raise,,custom,auto: no Strong or Hevy match,
+Dumbbell Upright Row,Upright Row (Dumbbell),high,"auto: Strong, same name",library
+Dumbbell V-Sit,,custom,auto: no Strong or Hevy match,
+Dumbbell V-Sit Cross Jab,,custom,auto: no Strong or Hevy match,
+Dumbbell V-Up,,custom,"maptest 2026-12-06: Hevy dropped the weight on the bodyweight exercise ""V Up"" (no weighted variant in Hevy); custom keeps the weight (was medium 'V Up')",
+Dumbbell W Press,,custom,auto: no Strong or Hevy match,
+Dumbbell Waiter Curls,Waiter Curl (Dumbbell),hevy,"auto: Hevy, same name",library
+Dumbbell Walking Lunge,Walking Lunge (Dumbbell),hevy,"auto: Hevy, same name",library
+Dumbbell Weighted Chin-Up,,custom,auto: no Strong or Hevy match,
+Dumbbell Wide Curl,,custom,auto: no Strong or Hevy match,
+Dumbbell Windmill,,custom,auto: no Strong or Hevy match,
+Dumbbell Windmill with Opposite Toe Touch,,custom,auto: no Strong or Hevy match,
+Dumbbell Wood Chop,,custom,auto: no Strong or Hevy match,
+Dumbbell Y Press,,custom,auto: no Strong or Hevy match,
+Dumbbell Z Press,,custom,auto: no Strong or Hevy match,
+Dumbbell Zottman Curls,Zottman Curl (Dumbbell),hevy,"auto: Hevy, same name",library
+Easy Pose,,custom,auto: no Strong or Hevy match,
+Easy Pose with Neck Stretch,,custom,auto: no Strong or Hevy match,
+Easy Pose with Twist,,custom,auto: no Strong or Hevy match,
+Elevated Plank,,custom,auto: no Strong or Hevy match,
+Elliptical,Elliptical Machine,medium,,renamed:Elliptical Trainer
+EZ Bar PJR Pullover,,custom,auto: no Strong or Hevy match,
+EZ-Bar Bench Press,Bench Press (Barbell),medium,"auto: Strong, EZ-bar logged as barbell",library
+EZ-Bar Bicep Curl,Bicep Curl (Barbell),medium,EZ-bar logged as barbell,library
+EZ-Bar California Skull Crusher,,custom,auto: no Strong or Hevy match,
+EZ-Bar Chest Supported Front Raise,,custom,auto: no Strong or Hevy match,
+EZ-Bar Close-Grip Bench Press,Bench Press - Close Grip (Barbell),medium,"auto: Strong, EZ-bar logged as barbell",library
+EZ-Bar Close-Grip Bicep Curl,,custom,auto: no Strong or Hevy match,
+EZ-Bar Close-Grip Preacher Curl,,custom,auto: no Strong or Hevy match,
+EZ-Bar Forearm Curl,,custom,auto: no Strong or Hevy match,
+EZ-Bar Front Raise,Front Raise (Barbell),medium,"auto: Strong, EZ-bar logged as barbell",library
+EZ-Bar Military Press,Overhead Press (Barbell),medium,"auto: Strong, EZ-bar logged as barbell",library
+EZ-Bar Overhead Tricep Extension,,custom,auto: no Strong or Hevy match,
+EZ-Bar Preacher Curl,Preacher Curl (Barbell),medium,EZ-bar logged as barbell,library
+EZ-Bar Pullover,,custom,auto: no Strong or Hevy match,
+EZ-Bar Reverse Preacher Curl,,custom,auto: no Strong or Hevy match,
+EZ-Bar Reverse-Grip Bicep Curls,,custom,auto: no Strong or Hevy match,
+EZ-Bar Seated Close-Grip Concentration Curl,,custom,auto: no Strong or Hevy match,
+EZ-Bar Shoulder Press,Overhead Press (Barbell),medium,"auto: Strong, EZ-bar logged as barbell",library
+EZ-Bar Shrug,Shrug (Barbell),medium,"auto: Strong, EZ-bar logged as barbell",library
+EZ-Bar Skull Crusher,Skullcrusher (Barbell),medium,"auto: Strong, EZ-bar logged as barbell",library
+EZ-Bar Spider Curl,Spider Curl (Barbell),hevy,"auto: Hevy, EZ-bar logged as barbell",library
+EZ-Bar Underhand Front Raise,,custom,auto: no Strong or Hevy match,
+EZ-Bar Underhand Shoulder Press,,custom,auto: no Strong or Hevy match,
+EZ-Bar Upright Row,Upright Row (Barbell),medium,"auto: Strong, EZ-bar logged as barbell",library
+Fast Feet to Sprawl,,custom,auto: no Strong or Hevy match,
+Fire Hydrant,Fire Hydrants,hevy,"auto: Hevy, same name",library
+Fire Hydrant Circle,,custom,auto: no Strong or Hevy match,
+Floor Board Straight-Leg Calf Stretch,,custom,auto: no Strong or Hevy match,
+Flutter Kick,Flutter Kicks,hevy,"auto: Hevy, same name",library
+Foam Roller Adductors,,custom,auto: no Strong or Hevy match,
+Foam Roller Calves,,custom,auto: no Strong or Hevy match,
+Foam Roller Chest,,custom,auto: no Strong or Hevy match,
+Foam Roller Glute Release,,custom,auto: no Strong or Hevy match,
+Foam Roller Hamstring,,custom,auto: no Strong or Hevy match,
+Foam Roller Hip Flexor,,custom,auto: no Strong or Hevy match,
+Foam Roller IT Band,,custom,auto: no Strong or Hevy match,
+Foam Roller Lats,,custom,auto: no Strong or Hevy match,
+Foam Roller Pec Release,,custom,auto: no Strong or Hevy match,
+Foam Roller Posterior Shoulder,,custom,auto: no Strong or Hevy match,
+Foam Roller Quadricep,,custom,auto: no Strong or Hevy match,
+Forearm Plank Hip Abduction,,custom,auto: no Strong or Hevy match,
+Forward and Backward Leg Swing,,custom,auto: no Strong or Hevy match,
+Forward Hops,,custom,auto: no Strong or Hevy match,
+Glute Kickback,,custom,equipment unknown; Machine Glute Kickback is mapped separately,
+Glute Push Down (Assisted Pull-up Machine),,custom,auto: no Strong or Hevy match,
+Goblet Cossack Squat,,custom,auto: no Strong or Hevy match,
+Goblet Lateral Lunge,,custom,auto: no Strong or Hevy match,
+Goblet Spanish Squat,,custom,auto: no Strong or Hevy match,
+Goblet Step-Up,,custom,auto: no Strong or Hevy match,
+Gorilla Row,,custom,auto: no Strong or Hevy match,
+Hack Squat (Facing In),,custom,auto: no Strong or Hevy match,
+Hack Squat (Facing Out),Hack Squat,medium,,renamed:Hack Squat (Machine)
+Hack Squat Machine Calf Raise,,custom,auto: no Strong or Hevy match,
+Hack Squat Single-Leg,,custom,auto: no Strong or Hevy match,
+Half Kneeling Hip Flexor Stretch,,custom,auto: no Strong or Hevy match,
+Half Kneeling Psoas Stretch,,custom,auto: no Strong or Hevy match,
+Half Pigeon Pose,,custom,auto: no Strong or Hevy match,
+Hammer-Grip Pull-Up,,custom,auto: no Strong or Hevy match,
+Hamstring Sweeps,,custom,auto: no Strong or Hevy match,
+Hand Release Push-Up,,custom,auto: no Strong or Hevy match,
+Hand Trainer,,custom,no Strong equivalent,
+Handstand,,custom,auto: no Strong or Hevy match,
+Handstand Push-Up,Handstand Push Up,high,"auto: Strong, same name",library
+Hanging Knee Raise,Hanging Knee Raise,high,"auto: Strong, same name",library
+Hanging Leg Raise,Hanging Leg Raise,high,"auto: Strong, same name",library
+Happy Baby Pose,,custom,auto: no Strong or Hevy match,
+Heel Taps,Heel Taps,hevy,"auto: Hevy, same name",library
+Heel Walk,,custom,auto: no Strong or Hevy match,
+Held Squat,,custom,auto: no Strong or Hevy match,
+High Knees,High Knees,hevy,"auto: Hevy, same name",library
+High Knees Jump Rope,,custom,auto: no Strong or Hevy match,
+High Knees with Twist,,custom,auto: no Strong or Hevy match,
+Hip Circles,,custom,auto: no Strong or Hevy match,
+Hollow Hold,,custom,auto: no Strong or Hevy match,
+Hollow Rock,Hollow Rock,hevy,"auto: Hevy, same name",library
+Hurdle Step Over,,custom,auto: no Strong or Hevy match,
+In And Out,,custom,auto: no Strong or Hevy match,
+In and Out Jump Squat,,custom,auto: no Strong or Hevy match,
+Incline Plank March,,custom,auto: no Strong or Hevy match,
+Incline Push-Up,Incline Push Ups,hevy,"auto: Hevy, same name",library
+Inverted Row,Inverted Row (Bodyweight),high,"auto: Strong, same name",renamed:Inverted Row
+Jack Burpees,,custom,auto: no Strong or Hevy match,
+Jackknife Sit-Up,Jackknife Sit Up,high,"auto: Strong, same name",library
+Jacob's Ladder Climb,,custom,auto: no Strong or Hevy match,
+Jump Rope,Jump Rope,high,"auto: Strong, same name",library
+Jump Rope Front to Back,,custom,auto: no Strong or Hevy match,
+Jump Squat,Jump Squat,high,"auto: Strong, same name",library
+Jumping Jacks,Jumping Jack,high,"auto: Strong, same name",library
+Jumping Mountain Climber,,custom,auto: no Strong or Hevy match,
+Kettlebell Alternating Row,,custom,auto: no Strong or Hevy match,
+Kettlebell Alternating Single-Arm Swing,,custom,auto: no Strong or Hevy match,
+Kettlebell American Swing,,custom,auto: no Strong or Hevy match,
+Kettlebell Angled Press,,custom,auto: no Strong or Hevy match,
+Kettlebell Arm Bar,,custom,auto: no Strong or Hevy match,
+Kettlebell Arnold Press,,custom,auto: no Strong or Hevy match,
+Kettlebell Around The Worlds,Kettlebell Around the World,hevy,"auto: Hevy, same name",library
+Kettlebell Bench Press,,custom,auto: no Strong or Hevy match,
+Kettlebell Bent Press,,custom,auto: no Strong or Hevy match,
+Kettlebell Bent-Over Row,,custom,auto: no Strong or Hevy match,
+Kettlebell Bent-Over Single-Arm Row,,custom,auto: no Strong or Hevy match,
+Kettlebell Bicep Curl,Kettlebell Curl,hevy,"auto: Hevy, synonym",library
+Kettlebell Bob and Weave,,custom,auto: no Strong or Hevy match,
+Kettlebell Bulgarian Split Squat,Bulgarian Split Squat,medium,"auto: Strong, equipment (kettlebell) not in target name",renamed:Bulgarian Split Squat (Dumbbell)
+Kettlebell Burpee,,custom,"maptest 2026-12-06: Hevy dropped the weight on the bodyweight exercise ""Burpee"" (no weighted variant in Hevy); custom keeps the weight (was medium 'Burpee')",
+Kettlebell Clean,Kettlebell Clean,hevy,"auto: Hevy, same name",library
+Kettlebell Clean and Jerk,Clean and Jerk,hevy,"auto: Hevy, equipment (kettlebell) not in target name",library
+Kettlebell Clean and Push Press,,custom,auto: no Strong or Hevy match,
+Kettlebell Clean Press,,custom,auto: no Strong or Hevy match,
+"Kettlebell Clean, Squat and Press",,custom,auto: no Strong or Hevy match,
+Kettlebell Concentration Curl,Concentration Curl,hevy,"auto: Hevy, equipment (kettlebell) not in target name",library
+Kettlebell Crossbody Swing,,custom,auto: no Strong or Hevy match,
+Kettlebell Crunch,Crunch,medium,"auto: Strong, equipment (kettlebell) not in target name",renamed:Crunch (Weighted)
+Kettlebell Curtsy Lunge,,custom,auto: no Strong or Hevy match,
+Kettlebell Dead Bug,,custom,"maptest 2026-12-06: Hevy dropped the weight on the bodyweight exercise ""Dead Bug"" (no weighted variant in Hevy); custom keeps the weight (was hevy 'Dead Bug')",
+Kettlebell Deadlift,,custom,auto: no Strong or Hevy match,
+Kettlebell Deck Squat,,custom,auto: no Strong or Hevy match,
+Kettlebell Decline Overhead Sit-Up,,custom,auto: no Strong or Hevy match,
+Kettlebell Decline Sit-Up with Twist,,custom,auto: no Strong or Hevy match,
+Kettlebell Double Windmill,,custom,auto: no Strong or Hevy match,
+Kettlebell Farmer's March,,custom,auto: no Strong or Hevy match,
+Kettlebell Farmer's Walk,Farmers Walk,hevy,"was custom (no confirmed Strong name); auto: Hevy, equipment (kettlebell) not in target name",library
+Kettlebell Figure Eight,,custom,auto: no Strong or Hevy match,
+Kettlebell Floor Press,,custom,auto: no Strong or Hevy match,
+Kettlebell Forearm Curl,,custom,auto: no Strong or Hevy match,
+Kettlebell Forearm Extension,,custom,auto: no Strong or Hevy match,
+Kettlebell Front Rack Curtsy Lunge,,custom,auto: no Strong or Hevy match,
+Kettlebell Front Rack Squat,,custom,auto: no Strong or Hevy match,
+Kettlebell Front Rack Step-Up,,custom,auto: no Strong or Hevy match,
+Kettlebell Front Rack Walking Lunge,,custom,auto: no Strong or Hevy match,
+Kettlebell Front Raise,,custom,auto: no Strong or Hevy match,
+Kettlebell Glute Bridge March,,custom,auto: no Strong or Hevy match,
+Kettlebell Goblet Bulgarian Split Squat,,custom,auto: no Strong or Hevy match,
+Kettlebell Goblet Carry,,custom,auto: no Strong or Hevy match,
+Kettlebell Goblet Curl,,custom,auto: no Strong or Hevy match,
+Kettlebell Goblet Curtsy Lunge,,custom,auto: no Strong or Hevy match,
+Kettlebell Goblet Good Morning,,custom,auto: no Strong or Hevy match,
+Kettlebell Goblet March,,custom,auto: no Strong or Hevy match,
+Kettlebell Goblet Pulse Squat,,custom,auto: no Strong or Hevy match,
+Kettlebell Goblet Reverse Lunge,,custom,auto: no Strong or Hevy match,
+Kettlebell Goblet Split Squat,,custom,auto: no Strong or Hevy match,
+Kettlebell Goblet Squat,Goblet Squat (Kettlebell),high,"auto: Strong, same name",renamed:Kettlebell Goblet Squat
+Kettlebell Goblet Squat to Lunge,,custom,auto: no Strong or Hevy match,
+Kettlebell Goblet Walking Lunge,,custom,auto: no Strong or Hevy match,
+Kettlebell Good Morning,,custom,auto: no Strong or Hevy match,
+Kettlebell Half Kneeling Chop,,custom,auto: no Strong or Hevy match,
+Kettlebell Half Kneeling Single-Arm Press,,custom,auto: no Strong or Hevy match,
+Kettlebell Halo,Kettlebell Halo,hevy,"auto: Hevy, same name",library
+Kettlebell High Low Carry,,custom,auto: no Strong or Hevy match,
+Kettlebell High Pull,Kettlebell High Pull,hevy,"auto: Hevy, same name",library
+Kettlebell Hip Thrust,Hip Thrust (Dumbbell),hevy,"maptest 2026-12-06: Hevy dropped the weight on the bodyweight exercise ""Hip Thrust""; weighted variant (kettlebell logged as dumbbell) (was hevy 'Hip Thrust')",library
+Kettlebell Hollow Hold,,custom,auto: no Strong or Hevy match,
+Kettlebell Incline Bench Press,,custom,auto: no Strong or Hevy match,
+Kettlebell Jefferson Curl,,custom,auto: no Strong or Hevy match,
+Kettlebell Kickstand Squat,,custom,auto: no Strong or Hevy match,
+Kettlebell Kneeling Around the World,,custom,auto: no Strong or Hevy match,
+Kettlebell Kneeling Overhead Hold to Stand,,custom,auto: no Strong or Hevy match,
+Kettlebell Kneeling Wood Chop,,custom,auto: no Strong or Hevy match,
+Kettlebell Lateral Lunge,,custom,"maptest 2026-12-06: Hevy dropped the weight on the bodyweight exercise ""Lateral Lunge"" (no weighted variant in Hevy); custom keeps the weight (was hevy 'Lateral Lunge')",
+Kettlebell Lateral Lunge with Reach,,custom,auto: no Strong or Hevy match,
+Kettlebell Lateral Raise,,custom,no Strong equivalent,
+Kettlebell Lateral Swing,,custom,auto: no Strong or Hevy match,
+Kettlebell Lunge,Lunge (Dumbbell),hevy,"maptest 2026-12-06: Hevy dropped the weight on the bodyweight exercise ""Lunge""; weighted variant (kettlebell logged as dumbbell) (was hevy 'Lunge')",library
+Kettlebell Lunge and Press,,custom,auto: no Strong or Hevy match,
+Kettlebell Lunge with Pass Under,,custom,auto: no Strong or Hevy match,
+Kettlebell Lunge with Twist,,custom,auto: no Strong or Hevy match,
+Kettlebell One-Arm Bench Press,,custom,auto: no Strong or Hevy match,
+Kettlebell One-Arm Seated Press,,custom,auto: no Strong or Hevy match,
+Kettlebell Overhead Carry,,custom,auto: no Strong or Hevy match,
+Kettlebell Overhead March,,custom,auto: no Strong or Hevy match,
+Kettlebell Overhead Side Bend,,custom,auto: no Strong or Hevy match,
+Kettlebell Overhead Squat,Overhead Squat,hevy,"auto: Hevy, equipment (kettlebell) not in target name",library
+Kettlebell Overhead Tricep Extension,,custom,auto: no Strong or Hevy match,
+Kettlebell Pec Fly,,custom,auto: no Strong or Hevy match,
+Kettlebell Preacher Curl,,custom,auto: no Strong or Hevy match,
+Kettlebell Pullover,,custom,auto: no Strong or Hevy match,
+Kettlebell Push Crunch,,custom,auto: no Strong or Hevy match,
+Kettlebell Push Press,Push Press,medium,"auto: Strong, equipment (kettlebell) not in target name",library
+Kettlebell Push-Up,Push Up,medium,"auto: Strong, equipment (kettlebell) not in target name",renamed:Push Up (Weighted)
+Kettlebell Rear Delt Row,,custom,auto: no Strong or Hevy match,
+Kettlebell Renegade Row,,custom,auto: no Strong or Hevy match,
+Kettlebell Reverse Crunch,,custom,"maptest 2026-12-06: Hevy dropped the weight on the bodyweight exercise ""Reverse Crunch"" (no weighted variant in Hevy); custom keeps the weight (was medium 'Reverse Crunch')",
+Kettlebell Reverse Curl,,custom,auto: no Strong or Hevy match,
+Kettlebell Reverse Lunge,Reverse Lunge (Dumbbell),hevy,"maptest 2026-12-06: Hevy dropped the weight on the bodyweight exercise ""Reverse Lunge""; weighted variant (kettlebell logged as dumbbell) (was hevy 'Reverse Lunge')",library
+Kettlebell Reverse Lunge and Press,,custom,auto: no Strong or Hevy match,
+Kettlebell Romanian Deadlift,,custom,auto: no Strong or Hevy match,
+Kettlebell Row,,custom,auto: no Strong or Hevy match,
+Kettlebell Russian Twist,Russian Twist (Weighted),hevy,"maptest 2026-12-06: Hevy turned Strong ""Russian Twist"" into ""Russian Twist (Bodyweight)"" and dropped the weight (was medium 'Russian Twist')",library
+Kettlebell Seated Calf Raise,Seated Calf Raise,hevy,"auto: Hevy, equipment (kettlebell) not in target name",library
+Kettlebell Seated Press,,custom,auto: no Strong or Hevy match,
+Kettlebell Seated Side Bend,,custom,auto: no Strong or Hevy match,
+Kettlebell Shoulder Press,Kettlebell Shoulder Press,hevy,"auto: Hevy, same name",library
+Kettlebell Shrug,,custom,auto: no Strong or Hevy match,
+Kettlebell Side Bend,Side Bend (Dumbbell),hevy,"maptest 2026-12-06: Hevy dropped the weight on the bodyweight exercise ""Side Bend""; weighted variant (kettlebell logged as dumbbell) (was hevy 'Side Bend')",library
+Kettlebell Side Lunge and Clean,,custom,auto: no Strong or Hevy match,
+Kettlebell Side Stepping Swing,,custom,auto: no Strong or Hevy match,
+Kettlebell Sidewinder,,custom,auto: no Strong or Hevy match,
+Kettlebell Single-Arm Deadlift,,custom,auto: no Strong or Hevy match,
+Kettlebell Single-Arm Floor Fly,,custom,auto: no Strong or Hevy match,
+Kettlebell Single-Arm Floor Press,,custom,auto: no Strong or Hevy match,
+Kettlebell Single-Arm Front Rack Step-Up,,custom,auto: no Strong or Hevy match,
+Kettlebell Single-Arm Jerk,,custom,auto: no Strong or Hevy match,
+Kettlebell Single-Arm March,,custom,auto: no Strong or Hevy match,
+Kettlebell Single-Arm Overhead Lunge,,custom,auto: no Strong or Hevy match,
+Kettlebell Single-Arm Overhead March,,custom,auto: no Strong or Hevy match,
+Kettlebell Single-Arm Push Press,,custom,auto: no Strong or Hevy match,
+Kettlebell Single-Arm Rear Delt Fly,,custom,auto: no Strong or Hevy match,
+Kettlebell Single-Arm Split Jerk,,custom,auto: no Strong or Hevy match,
+Kettlebell Single-Arm Split Snatch,,custom,auto: no Strong or Hevy match,
+Kettlebell Single-Arm Swing,,custom,auto: no Strong or Hevy match,
+Kettlebell Single-Arm Upright Row,,custom,auto: no Strong or Hevy match,
+Kettlebell Single-Arm Z Press,,custom,auto: no Strong or Hevy match,
+Kettlebell Single-Leg Clean,,custom,auto: no Strong or Hevy match,
+Kettlebell Single-Leg Deadlift,,custom,auto: no Strong or Hevy match,
+Kettlebell Single-Leg Glute Bridge,,custom,"maptest 2026-12-06: Hevy dropped the weight on the bodyweight exercise ""Single Leg Glute Bridge"" (no weighted variant in Hevy); custom keeps the weight (was hevy 'Single Leg Glute Bridge')",
+Kettlebell Single-Leg Romanian Deadlift,,custom,auto: no Strong or Hevy match,
+Kettlebell Sit-Up,Sit Up,medium,"auto: Strong, equipment (kettlebell) not in target name",renamed:Sit Up (Weighted)
+Kettlebell Sit-Up & Press,,custom,auto: no Strong or Hevy match,
+Kettlebell Skull Crusher,,custom,auto: no Strong or Hevy match,
+Kettlebell Slasher,,custom,auto: no Strong or Hevy match,
+Kettlebell Snatch,Kettlebell Snatch,hevy,"auto: Hevy, same name",library
+Kettlebell Split Squat,,custom,auto: no Strong or Hevy match,
+Kettlebell Squat,,custom,auto: no Strong or Hevy match,
+Kettlebell Squat to Curl,,custom,auto: no Strong or Hevy match,
+Kettlebell Squat to Halo,,custom,auto: no Strong or Hevy match,
+Kettlebell Squat to Upright Row,,custom,auto: no Strong or Hevy match,
+Kettlebell Standing Calf Raise,Standing Calf Raise (Dumbbell),hevy,"maptest 2026-12-06: Hevy dropped the weight on the bodyweight exercise ""Standing Calf Raise""; weighted variant (kettlebell logged as dumbbell) (was hevy 'Standing Calf Raise')",library
+Kettlebell Starfish Reach,,custom,auto: no Strong or Hevy match,
+Kettlebell Static Hold,,custom,auto: no Strong or Hevy match,
+Kettlebell Step-Up,Dumbbell Step Up,hevy,"maptest 2026-12-06: Hevy turned Strong ""Step-up"" into bodyweight ""Step Up"" and dropped the weight (kettlebell logged as dumbbell) (was medium 'Step-up')",library
+Kettlebell Suitcase Carry,,custom,no Strong equivalent,
+Kettlebell Suitcase Hold,,custom,auto: no Strong or Hevy match,
+Kettlebell Sumo Deadlift,Sumo Deadlift,hevy,"auto: Hevy, equipment (kettlebell) not in target name",library
+Kettlebell Sumo Deadlift to High Pull,,custom,auto: no Strong or Hevy match,
+Kettlebell Sumo Squat,Sumo Squat (Kettlebell),hevy,"auto: Hevy, same name",library
+Kettlebell Surrender,,custom,auto: no Strong or Hevy match,
+Kettlebell Swing,Kettlebell Swing,high,"auto: Strong, same name",library
+Kettlebell Swing Clean,,custom,auto: no Strong or Hevy match,
+Kettlebell Swing to Squat,,custom,auto: no Strong or Hevy match,
+Kettlebell Tate Press,,custom,auto: no Strong or Hevy match,
+Kettlebell Thruster,Thruster (Kettlebell),high,"auto: Strong, same name",library
+Kettlebell Tibialis Raise,,custom,auto: no Strong or Hevy match,
+Kettlebell Turkish Get Up,Kettlebell Turkish Get Up,high,"auto: Strong, same name",library
+Kettlebell Upright Row,,custom,auto: no Strong or Hevy match,
+Kettlebell V-Sit,,custom,auto: no Strong or Hevy match,
+Kettlebell V-Up,,custom,"maptest 2026-12-06: Hevy dropped the weight on the bodyweight exercise ""V Up"" (no weighted variant in Hevy); custom keeps the weight (was medium 'V Up')",
+Kettlebell Walking Lunge,Walking Lunge (Dumbbell),hevy,"maptest 2026-12-06: Hevy dropped the weight on the bodyweight exercise ""Walking Lunge""; weighted variant (kettlebell logged as dumbbell) (was hevy 'Walking Lunge')",library
+Kettlebell Windmill,,custom,auto: no Strong or Hevy match,
+Kettlebell Windmill with Opposite Toe Touch,,custom,auto: no Strong or Hevy match,
+Kettlebell Wood Chop,,custom,auto: no Strong or Hevy match,
+Kipping Pull-Up,Kipping Pull Up,high,"auto: Strong, same name",library
+Knee Circles,,custom,auto: no Strong or Hevy match,
+Knee to Chest Stretch,,custom,auto: no Strong or Hevy match,
+Kneeling Neck Stretch,,custom,auto: no Strong or Hevy match,
+Kneeling Quadricep Stretch,,custom,auto: no Strong or Hevy match,
+Kneeling Warrior Lunge,,custom,auto: no Strong or Hevy match,
+L-Sit,,custom,auto: no Strong or Hevy match,
+L-Sit Pull-Up,,custom,auto: no Strong or Hevy match,
+Lacrosse Ball Glute Release,,custom,auto: no Strong or Hevy match,
+Landmine Curtsy Lunge,,custom,auto: no Strong or Hevy match,
+Landmine Romanian Deadlift,,custom,auto: no Strong or Hevy match,
+Landmine Single-Leg Romanian Deadlift,,custom,auto: no Strong or Hevy match,
+Landmine Sissy Squat,,custom,auto: no Strong or Hevy match,
+Landmine Staggered Stance Romanian Deadlift,,custom,auto: no Strong or Hevy match,
+Lat Side Stretch,,custom,auto: no Strong or Hevy match,
+Lateral Cone Hops,,custom,auto: no Strong or Hevy match,
+Lateral Frog Hops,,custom,auto: no Strong or Hevy match,
+Lateral Hops,,custom,auto: no Strong or Hevy match,
+Lateral Leg Swing,,custom,auto: no Strong or Hevy match,
+Lateral Lunge,Lateral Lunge,hevy,"was custom (no confirmed Strong name); auto: Hevy, same name",library
+Lateral Lunge Stretch,,custom,auto: no Strong or Hevy match,
+Lateral Lunge with Reach,,custom,auto: no Strong or Hevy match,
+Leg / Hamstring Curl Seated,Seated Leg Curl (Machine),high,,library
+Leg Press Calf Raise,,custom,auto: no Strong or Hevy match,
+Lunge with Overhead Reach,,custom,auto: no Strong or Hevy match,
+Lunge with Reach (C-Shape),,custom,auto: no Strong or Hevy match,
+Lying Hamstring Stretch,,custom,auto: no Strong or Hevy match,
+Lying Leg Raise,Lying Leg Raise,hevy,"auto: Hevy, same name",library
+Machine Ab Crunch,Crunch (Machine),high,,library
+Machine Alternate Arm Curl,Bicep Curl (Machine),medium,alternating variant,library
+Machine Assisted Chin-Up,,custom,auto: no Strong or Hevy match,
+Machine Assisted Dip,Triceps Dip (Assisted),hevy,Hevy library (bodyweight_assisted); assist weight written positive (diagnostic T7),library
+Machine Assisted Pull-Up,,custom,auto: no Strong or Hevy match,
+Machine Belted Squat,,custom,auto: no Strong or Hevy match,
+Machine Decline Bench Press,Decline Bench Press (Machine),hevy,"was custom (no confirmed Strong name); auto: Hevy, same name",library
+Machine Fly (Pec Dec),Chest Fly,medium,Strong's Chest Fly without equipment,renamed:Chest Fly (Machine)
+Machine Forearm Curl,,custom,auto: no Strong or Hevy match,
+Machine Front Pull Down,,custom,auto: no Strong or Hevy match,
+Machine Glute Kickback,Glute Kickback (Machine),medium,,library
+Machine Hammer-Grip Preacher Curl,,custom,auto: no Strong or Hevy match,
+Machine Hammer-Grip Row,Seated Row (Machine),medium,grip variant,library
+Machine Hammer-Grip Seated Chest Press,Chest Press (Machine),medium,grip variant,library
+Machine Hammer-Grip Shoulder Press,Shoulder Press (Machine),medium,grip variant,renamed:Seated Shoulder Press (Machine)
+Machine Hammer-Grip T-Bar Row,,custom,auto: no Strong or Hevy match,
+Machine High Row (MTS Row),,custom,auto: no Strong or Hevy match,
+Machine Hip Abduction,Hip Abductor (Machine),high,,renamed:Hip Abduction (Machine)
+Machine Hip Adduction,Hip Adductor (Machine),high,,renamed:Hip Adduction (Machine)
+Machine Hip Thrust (Glute Bridge),,custom,no confirmed Strong name,
+Machine Incline Bench Press,,custom,no confirmed Strong name,
+Machine Lat Pull Down Wide-Grip,Lat Pulldown (Machine),high,,library
+Machine Lateral Raise,Lateral Raise (Machine),medium,,library
+Machine Leg / Hamstring Curl Prone,Lying Leg Curl (Machine),medium,,library
+Machine Leg Extension,Leg Extension (Machine),high,,library
+Machine Leg Press,Leg Press,high,,renamed:Leg Press (Machine)
+Machine Leg Press (Moving Chair),,custom,auto: no Strong or Hevy match,
+Machine Low Row,,custom,auto: no Strong or Hevy match,
+Machine Overhead Tricep Extension,,custom,auto: no Strong or Hevy match,
+Machine Pendulum Squat,Pendulum Squat (Machine),hevy,"auto: Hevy, same name",library
+Machine Preacher Curl,Preacher Curl (Machine),medium,,library
+Machine Rear Delt (Reverse) Fly,Reverse Fly (Machine),high,,renamed:Rear Delt Reverse Fly (Machine)
+Machine Reverse Forearm Curl,,custom,auto: no Strong or Hevy match,
+Machine Reverse Hyperextension,Reverse Hyperextension,hevy,"auto: Hevy, equipment (machine) not in target name",library
+Machine Rope Pull,,custom,auto: no Strong or Hevy match,
+Machine Row,Seated Row (Machine),high,,library
+Machine Seated Back Extension,Back Extension (Machine),high,,library
+Machine Seated Calf Raise,Seated Calf Raise (Machine),medium,,renamed:Seated Calf Raise
+Machine Seated Chest Press,Chest Press (Machine),high,,library
+Machine Seated Single-Leg Calf Raise,,custom,auto: no Strong or Hevy match,
+Machine Shoulder Press,Shoulder Press (Machine),high,,renamed:Seated Shoulder Press (Machine)
+Machine Shrug,Shrug (Machine),high,"auto: Strong, same name",library
+Machine Single-Leg Leg / Hamstring Curl,,custom,single-leg variant; would distort Seated Leg Curl (Machine),
+Machine Single-Leg Leg Extension,,custom,single-leg variant; would distort Leg Extension (Machine),
+Machine Single-Leg Leg Press,,custom,auto: no Strong or Hevy match,
+Machine Standing Calf Raise,Standing Calf Raise (Machine),high,"auto: Strong, same name",library
+Machine Standing Single-Leg Calf Raise,,custom,auto: no Strong or Hevy match,
+Machine Supine Bench Press,,custom,auto: no Strong or Hevy match,
+Machine Supine Press,,custom,auto: no Strong or Hevy match,
+Machine T-Bar Row,T Bar Row,medium,"auto: Strong, equipment (machine) not in target name",library
+Machine T-Bar Row (45 Deg),T Bar Row,medium,machine variant,library
+Machine Torso Rotation,Torso Rotation (Machine),medium,,renamed:Torso Rotation
+Machine Tricep Extension,Triceps Extension (Machine),high,"auto: Strong, same name",library
+Machine Tricep Press,,custom,no confirmed Strong name,
+Machine V Squat,,custom,auto: no Strong or Hevy match,
+Machine V Squat (Facing In / Reverse),,custom,auto: no Strong or Hevy match,
+Machine Wide-Grip Row,,custom,auto: no Strong or Hevy match,
+Massage Bench,,custom,not an exercise,
+Medicine Ball Alternating Push-Up,,custom,auto: no Strong or Hevy match,
+Medicine Ball Balance Trainer Russian Twist,,custom,auto: no Strong or Hevy match,
+Medicine Ball Burpee,,custom,auto: no Strong or Hevy match,
+Medicine Ball Chest Press Slam,,custom,auto: no Strong or Hevy match,
+Medicine Ball Curtsy Lunge,,custom,auto: no Strong or Hevy match,
+Medicine Ball Decline Overhead Sit-Up,,custom,auto: no Strong or Hevy match,
+Medicine Ball Decline Sit Up with Toss,,custom,auto: no Strong or Hevy match,
+Medicine Ball Decline Sit-Up with Twist,,custom,auto: no Strong or Hevy match,
+Medicine Ball Glute Bridge,,custom,auto: no Strong or Hevy match,
+Medicine Ball Hip Thrusts,,custom,auto: no Strong or Hevy match,
+Medicine Ball Lateral Lunge Slam,,custom,auto: no Strong or Hevy match,
+Medicine Ball Leg Crunch,,custom,auto: no Strong or Hevy match,
+Medicine Ball Lunge,,custom,auto: no Strong or Hevy match,
+Medicine Ball Lunge with Twist,,custom,auto: no Strong or Hevy match,
+Medicine Ball Overhead Lunge,,custom,auto: no Strong or Hevy match,
+Medicine Ball Overhead Sit-Up,,custom,auto: no Strong or Hevy match,
+Medicine Ball Press Jack,,custom,auto: no Strong or Hevy match,
+Medicine Ball Push Up,,custom,auto: no Strong or Hevy match,
+Medicine Ball Rainbow Slams,,custom,auto: no Strong or Hevy match,
+Medicine Ball Reverse Lunge,,custom,auto: no Strong or Hevy match,
+Medicine Ball Romanian Deadlift,,custom,auto: no Strong or Hevy match,
+Medicine Ball Russian Twist,,custom,auto: no Strong or Hevy match,
+Medicine Ball Side Lunge,,custom,auto: no Strong or Hevy match,
+Medicine Ball Single-Leg Romanian Deadlift,,custom,auto: no Strong or Hevy match,
+Medicine Ball Sit-Up & Press,,custom,auto: no Strong or Hevy match,
+Medicine Ball Sit-Up Throw,,custom,auto: no Strong or Hevy match,
+Medicine Ball Slams,,custom,auto: no Strong or Hevy match,
+Medicine Ball Squat,,custom,auto: no Strong or Hevy match,
+Medicine Ball Superman,,custom,auto: no Strong or Hevy match,
+Medicine Ball Wall Balls,,custom,auto: no Strong or Hevy match,
+Mini Loop Band Bicycle Crunch,,custom,auto: no Strong or Hevy match,
+Mini Loop Band Dead Bug,,custom,auto: no Strong or Hevy match,
+Mini Loop Band Fire Hydrant,,custom,auto: no Strong or Hevy match,
+Mini Loop Band Fire Hydrant Circle,,custom,auto: no Strong or Hevy match,
+Mini Loop Band Goblet Squat,,custom,auto: no Strong or Hevy match,
+Mini Loop Band Hip Thrust,,custom,auto: no Strong or Hevy match,
+Mini Loop Band Jump Squat,,custom,auto: no Strong or Hevy match,
+Mini Loop Band Kneeling Bicep Curl,,custom,auto: no Strong or Hevy match,
+Mini Loop Band Kneeling Row,,custom,auto: no Strong or Hevy match,
+Mini Loop Band Lunge,,custom,auto: no Strong or Hevy match,
+Mini Loop Band Mountain Climber,,custom,auto: no Strong or Hevy match,
+Mini Loop Band Plank Row,,custom,auto: no Strong or Hevy match,
+Mini Loop Band Pulse Lunge,,custom,auto: no Strong or Hevy match,
+Mini Loop Band Reverse Fly,,custom,auto: no Strong or Hevy match,
+Mini Loop Band Scissor Kick,,custom,auto: no Strong or Hevy match,
+Mini Loop Band Single-Leg RDL with Row,,custom,auto: no Strong or Hevy match,
+Mini Loop Band Spider Crawl,,custom,auto: no Strong or Hevy match,
+Mini Loop Band Squat,Squat (Band),high,"auto: Strong, same name",library
+Mini Loop Band Standing Hip Flexion,,custom,auto: no Strong or Hevy match,
+Mini Loop Band Tricep Extension,,custom,auto: no Strong or Hevy match,
+Mountain Climber,Mountain Climber,high,"auto: Strong, same name",library
+Mountain Climber with Push-Up,,custom,auto: no Strong or Hevy match,
+Mountain Pose,,custom,auto: no Strong or Hevy match,
+Muscle-Up,Muscle Up,high,"auto: Strong, same name",library
+Navy Seal Burpee,,custom,auto: no Strong or Hevy match,
+Neck Curl,,custom,auto: no Strong or Hevy match,
+Neck Extension,,custom,auto: no Strong or Hevy match,
+Neck Flexion,,custom,auto: no Strong or Hevy match,
+Neck Rotation Stretch,,custom,auto: no Strong or Hevy match,
+Nordic Hamstring Curl,Nordic Hamstrings Curls,hevy,"auto: Hevy, same name",library
+Oblique V-Up,,custom,auto: no Strong or Hevy match,
+Overhead Lunge with Twist,,custom,auto: no Strong or Hevy match,
+Overhead Stretch,,custom,auto: no Strong or Hevy match,
+Pancake Stretch,,custom,auto: no Strong or Hevy match,
+Pelvic Tilt,,custom,auto: no Strong or Hevy match,
+Pigeon Pose,,custom,auto: no Strong or Hevy match,
+Pike Push-Up,Pike Pushup,hevy,"auto: Hevy, same name",library
+Pike Straight-Leg Calf Stretch,,custom,auto: no Strong or Hevy match,
+Pilates Swimmer,,custom,auto: no Strong or Hevy match,
+Pistol Squats,Pistol Squat,high,"auto: Strong, same name",library
+Plank,Plank,high,"auto: Strong, same name",library
+Plank Jack,,custom,auto: no Strong or Hevy match,
+Plank Jack on Elbows,,custom,auto: no Strong or Hevy match,
+Plank Reach Through,,custom,auto: no Strong or Hevy match,
+Plank Tap,,custom,auto: no Strong or Hevy match,
+Plank to Downward Facing Dog,,custom,auto: no Strong or Hevy match,
+Plank Twist,,custom,auto: no Strong or Hevy match,
+Plank Up Down,,custom,auto: no Strong or Hevy match,
+Plank Walk Out,,custom,auto: no Strong or Hevy match,
+Plate Crunch,Crunch,medium,"auto: Strong, equipment (plate) not in target name",renamed:Crunch (Weighted)
+Plate Decline Overhead Sit-Up,,custom,auto: no Strong or Hevy match,
+Plate Decline Sit-Up with Twist,,custom,auto: no Strong or Hevy match,
+Plate Farmer's Carry,,custom,auto: no Strong or Hevy match,
+Plate Front Raise,Front Raise (Plate),high,"auto: Strong, same name",renamed:Plate Front Raise
+Plate Good Morning,,custom,auto: no Strong or Hevy match,
+Plate Hollow Hold,,custom,auto: no Strong or Hevy match,
+Plate Jefferson Curl,,custom,auto: no Strong or Hevy match,
+Plate Kneeling Overhead Hold to Stand,,custom,auto: no Strong or Hevy match,
+Plate Overhead Carry,,custom,auto: no Strong or Hevy match,
+Plate Overhead March,,custom,auto: no Strong or Hevy match,
+Plate Overhead Side Bend,,custom,auto: no Strong or Hevy match,
+Plate Push,,custom,auto: no Strong or Hevy match,
+Plate Push Crunch,,custom,auto: no Strong or Hevy match,
+Plate Reverse Crunch,,custom,"maptest 2026-12-06: Hevy dropped the weight on the bodyweight exercise ""Reverse Crunch"" (no weighted variant in Hevy); custom keeps the weight (was medium 'Reverse Crunch')",
+Plate Russian Twist,Russian Twist (Weighted),hevy,"maptest 2026-12-06: Hevy turned Strong ""Russian Twist"" into ""Russian Twist (Bodyweight)"" and dropped the weight (was medium 'Russian Twist')",library
+Plate Seated Side Bend,,custom,auto: no Strong or Hevy match,
+Plate Side Bend,Side Bend (Dumbbell),hevy,"maptest 2026-12-06: Hevy dropped the weight on the bodyweight exercise ""Side Bend""; weighted variant (plate logged as dumbbell) (was hevy 'Side Bend')",library
+Plate Single-Arm March,,custom,auto: no Strong or Hevy match,
+Plate Sit-Up,Sit Up,medium,"auto: Strong, equipment (plate) not in target name",renamed:Sit Up (Weighted)
+Plate Sit-Up & Press,,custom,auto: no Strong or Hevy match,
+Plate Static Hold,,custom,auto: no Strong or Hevy match,
+Plate Steering Wheel,,custom,auto: no Strong or Hevy match,
+Plate Suitcase Carry,,custom,auto: no Strong or Hevy match,
+Plate Suitcase Hold,,custom,auto: no Strong or Hevy match,
+Plate Thruster,,custom,auto: no Strong or Hevy match,
+Plate V-Sit,,custom,auto: no Strong or Hevy match,
+Plate V-Up,,custom,"maptest 2026-12-06: Hevy dropped the weight on the bodyweight exercise ""V Up"" (no weighted variant in Hevy); custom keeps the weight (was medium 'V Up')",
+Plow Pose,,custom,auto: no Strong or Hevy match,
+Plyo Box Toe Taps,,custom,auto: no Strong or Hevy match,
+Plyometric Box Lateral Shuffle,,custom,auto: no Strong or Hevy match,
+Pretzel Stretch,,custom,auto: no Strong or Hevy match,
+Prone Abdominal Stretch,,custom,auto: no Strong or Hevy match,
+Prone I Raise,,custom,auto: no Strong or Hevy match,
+Prone Quadricep Stretch,,custom,auto: no Strong or Hevy match,
+Prone T Raise,,custom,auto: no Strong or Hevy match,
+Prone W Raise,,custom,auto: no Strong or Hevy match,
+Prone Y Raise,,custom,auto: no Strong or Hevy match,
+Pull-Up,Pull Up,high,"auto: Strong, same name",library
+Pulse Lunge,,custom,auto: no Strong or Hevy match,
+Puppy Pose,,custom,auto: no Strong or Hevy match,
+Push Up on Knees,,custom,no confirmed Strong name,
+Push-Up,Push Up,high,"auto: Strong, same name",library
+Push-Up Jacks,,custom,auto: no Strong or Hevy match,
+Push-Up to Box Jump,,custom,auto: no Strong or Hevy match,
+Push-Up with Toe Touch,,custom,auto: no Strong or Hevy match,
+PVC Pipe Around the World,,custom,auto: no Strong or Hevy match,
+PVC Pipe Chest and Shoulder Stretch,,custom,auto: no Strong or Hevy match,
+PVC Pipe Chest Mobilization,,custom,auto: no Strong or Hevy match,
+PVC Pipe Front Rack Stretch,,custom,auto: no Strong or Hevy match,
+PVC Pipe Good Morning,,custom,auto: no Strong or Hevy match,
+PVC Pipe Overhead Squat,,custom,auto: no Strong or Hevy match,
+PVC Pipe Shoulder Flexion,,custom,auto: no Strong or Hevy match,
+PVC Pipe Side Bend,,custom,auto: no Strong or Hevy match,
+PVC Pipe Windmill,,custom,auto: no Strong or Hevy match,
+Quadruped T-Spine Rotation,,custom,auto: no Strong or Hevy match,
+Quick Feet,,custom,auto: no Strong or Hevy match,
+Reclined Bound Angle Pose,,custom,auto: no Strong or Hevy match,
+Reclining Pigeon Pose,,custom,auto: no Strong or Hevy match,
+Resistance Band 90-Degree Shoulder Internal Rotation,,custom,auto: no Strong or Hevy match,
+Resistance Band Alternating Chest Fly,Chest Fly (Band),medium,"auto: Strong, synonym",library
+Resistance Band Alternating Lat Pull Down,Lat Pulldown (Band),hevy,"auto: Hevy, synonym",library
+Resistance Band Alternating Lateral Raise,Lateral Raise (Band),medium,"auto: Strong, synonym",library
+Resistance Band Assisted Archer Pull-Up,,custom,auto: no Strong or Hevy match,
+Resistance Band Assisted Chin-Up,,custom,auto: no Strong or Hevy match,
+Resistance Band Assisted Dip,,custom,auto: no Strong or Hevy match,
+Resistance Band Assisted Glute Ham Raise,,custom,auto: no Strong or Hevy match,
+Resistance Band Assisted Hammer-Grip Pull-Up,,custom,auto: no Strong or Hevy match,
+Resistance Band Assisted Muscle-Up,,custom,auto: no Strong or Hevy match,
+Resistance Band Assisted Nordic Hamstring Curl,,custom,auto: no Strong or Hevy match,
+Resistance Band Assisted Sit-Up,,custom,auto: no Strong or Hevy match,
+Resistance Band Assisted Wide-Grip Pull-Up,,custom,auto: no Strong or Hevy match,
+Resistance Band Barbell Deadlift,,custom,auto: no Strong or Hevy match,
+Resistance Band Barbell Sumo Deadlift,,custom,auto: no Strong or Hevy match,
+Resistance Band Bayesian Single-Arm Hammer Curl,,custom,auto: no Strong or Hevy match,
+Resistance Band Bear Pull-Through,,custom,auto: no Strong or Hevy match,
+Resistance Band Bench Press,,custom,auto: no Strong or Hevy match,
+Resistance Band Bent Over Row,Bent Over Row (Band),high,"auto: Strong, same name",library
+Resistance Band Bent-Over Rear Delt Fly,,custom,auto: no Strong or Hevy match,
+Resistance Band Bicep Curl,,custom,auto: no Strong or Hevy match,
+Resistance Band Bird Dog with RNT,,custom,auto: no Strong or Hevy match,
+Resistance Band Bulgarian Split Squat,,custom,auto: no Strong or Hevy match,
+Resistance Band Calf Raise,,custom,auto: no Strong or Hevy match,
+Resistance Band Chest Fly,Chest Fly (Band),high,"auto: Strong, same name",library
+Resistance Band Chest Press,Chest Press (Band),high,"auto: Strong, same name",library
+Resistance Band Chest Press Jack,,custom,auto: no Strong or Hevy match,
+Resistance Band Chin-Up,,custom,auto: no Strong or Hevy match,
+Resistance Band Cross-Body Reach,,custom,auto: no Strong or Hevy match,
+Resistance Band Crossover,,custom,auto: no Strong or Hevy match,
+Resistance Band Curtsy Lunge,,custom,auto: no Strong or Hevy match,
+Resistance Band Deadlift,Deadlift (Band),high,"auto: Strong, same name",library
+Resistance Band Decline Chest Press,,custom,auto: no Strong or Hevy match,
+Resistance Band Donkey Kick,,custom,auto: no Strong or Hevy match,
+Resistance Band Dumbbell Bench Press,,custom,auto: no Strong or Hevy match,
+Resistance Band Face Pull,,custom,auto: no Strong or Hevy match,
+Resistance Band Frog Pump,,custom,auto: no Strong or Hevy match,
+Resistance Band Front Raise,Front Raise (Band),high,"auto: Strong, same name",library
+Resistance Band Front Squat,,custom,auto: no Strong or Hevy match,
+Resistance Band Glute Bridge,,custom,auto: no Strong or Hevy match,
+Resistance Band Good Morning,,custom,auto: no Strong or Hevy match,
+Resistance Band Half-Kneeling Shoulder External Rotation,,custom,auto: no Strong or Hevy match,
+Resistance Band Hammer Curl,Hammer Curl (Band),high,"auto: Strong, same name",library
+Resistance Band Hammer-Grip Pull-Up,,custom,auto: no Strong or Hevy match,
+Resistance Band Hamstring Curl,,custom,auto: no Strong or Hevy match,
+Resistance Band High Chest Fly,,custom,auto: no Strong or Hevy match,
+Resistance Band High Curl,,custom,auto: no Strong or Hevy match,
+Resistance Band High Hammer Curl,,custom,auto: no Strong or Hevy match,
+Resistance Band High Reverse Curl,,custom,auto: no Strong or Hevy match,
+Resistance Band High-to-Low Wood Chop,,custom,auto: no Strong or Hevy match,
+Resistance Band Hip Adduction,,custom,no Strong equivalent,
+Resistance Band Hip Hinge Abduction,,custom,auto: no Strong or Hevy match,
+Resistance Band Horizontal Shrug,,custom,auto: no Strong or Hevy match,
+Resistance Band Incline Chest Press,,custom,auto: no Strong or Hevy match,
+Resistance Band Internally Rotated Chest Fly,,custom,auto: no Strong or Hevy match,
+Resistance Band Jackknife Sit-Up,,custom,auto: no Strong or Hevy match,
+Resistance Band Kneeling Deadlift,,custom,auto: no Strong or Hevy match,
+Resistance Band Kneeling Hip Mobilization,,custom,auto: no Strong or Hevy match,
+Resistance Band Kneeling Lat Pull Down,,custom,auto: no Strong or Hevy match,
+Resistance Band Kneeling Pallof Press,,custom,auto: no Strong or Hevy match,
+Resistance Band Kneeling Single-Arm Lat Pull Down,,custom,auto: no Strong or Hevy match,
+Resistance Band Lat Pull Down,Lat Pulldown (Band),hevy,"auto: Hevy, same name",library
+Resistance Band Lateral Raise,Lateral Raise (Band),high,"auto: Strong, same name",library
+Resistance Band Lateral Walk,,custom,auto: no Strong or Hevy match,
+Resistance Band Leg Drive,,custom,auto: no Strong or Hevy match,
+Resistance Band Low Chest Fly,,custom,auto: no Strong or Hevy match,
+Resistance Band Low-to-High Wood Chop,,custom,auto: no Strong or Hevy match,
+Resistance Band Lunge,,custom,auto: no Strong or Hevy match,
+Resistance Band Lying Alternate Leg Press,,custom,auto: no Strong or Hevy match,
+Resistance Band Lying Leg and Hip Raise,,custom,auto: no Strong or Hevy match,
+Resistance Band Machine Hack Squat,,custom,auto: no Strong or Hevy match,
+Resistance Band Negative Chin-Up,,custom,auto: no Strong or Hevy match,
+Resistance Band Negative Pull-Up,,custom,auto: no Strong or Hevy match,
+Resistance Band Overhead Pull Apart,,custom,auto: no Strong or Hevy match,
+Resistance Band Overhead Squat,,custom,auto: no Strong or Hevy match,
+Resistance Band Overhead Tricep Extension,,custom,auto: no Strong or Hevy match,
+Resistance Band Pallof Hold,,custom,auto: no Strong or Hevy match,
+Resistance Band Pallof Press,,custom,auto: no Strong or Hevy match,
+Resistance Band Pallof Press and Twist,,custom,auto: no Strong or Hevy match,
+Resistance Band Pallof Press Walk Out,,custom,auto: no Strong or Hevy match,
+Resistance Band Prone Hip External Rotation,,custom,auto: no Strong or Hevy match,
+Resistance Band Prone Quad Stretch,,custom,auto: no Strong or Hevy match,
+Resistance Band Pull Apart,,custom,auto: no Strong or Hevy match,
+Resistance Band Pull-Through,,custom,auto: no Strong or Hevy match,
+Resistance Band Pull-Up,Pull Up (Band),high,"auto: Strong, same name",library
+Resistance Band Pullover,,custom,auto: no Strong or Hevy match,
+Resistance Band Push-Up,Push Up (Band),high,"maptest 2026-12-06: Strong name, Hevy creates a custom exercise with it; auto: Strong, same name",custom
+Resistance Band Push-Up on Knees,,custom,auto: no Strong or Hevy match,
+Resistance Band Rear Delt Fly,,custom,auto: no Strong or Hevy match,
+Resistance Band Reverse Curl,Reverse Curl (Band),high,"maptest 2026-12-06: Strong name, Hevy creates a custom exercise with it; auto: Strong, same name",custom
+Resistance Band Reverse Hyperextension,,custom,auto: no Strong or Hevy match,
+Resistance Band Reverse Lunge,,custom,auto: no Strong or Hevy match,
+Resistance Band Reverse Lunge with Pallof Press,,custom,auto: no Strong or Hevy match,
+Resistance Band Row,,custom,auto: no Strong or Hevy match,
+Resistance Band Seal Jack,,custom,auto: no Strong or Hevy match,
+Resistance Band Seated Calf Stretch,,custom,auto: no Strong or Hevy match,
+Resistance Band Seated Hip Abduction,,custom,auto: no Strong or Hevy match,
+Resistance Band Seated Hip Internal Rotation,,custom,auto: no Strong or Hevy match,
+Resistance Band Seated Row,,custom,auto: no Strong or Hevy match,
+Resistance Band Seated Single-Arm Row,,custom,auto: no Strong or Hevy match,
+Resistance Band Seated Wood Chop,,custom,auto: no Strong or Hevy match,
+Resistance Band Shoulder Adduction,,custom,auto: no Strong or Hevy match,
+Resistance Band Shoulder Dislocate,,custom,auto: no Strong or Hevy match,
+Resistance Band Shoulder Extension,,custom,auto: no Strong or Hevy match,
+Resistance Band Shoulder External Rotation,,custom,auto: no Strong or Hevy match,
+Resistance Band Shoulder Flexion,,custom,auto: no Strong or Hevy match,
+Resistance Band Shoulder Internal Rotation,,custom,auto: no Strong or Hevy match,
+Resistance Band Shoulder Press,,custom,auto: no Strong or Hevy match,
+Resistance Band Shoulder Press on Stability Ball,,custom,auto: no Strong or Hevy match,
+Resistance Band Shrug,,custom,auto: no Strong or Hevy match,
+Resistance Band Side Bend,Side Bend (Band),high,"maptest 2026-12-06: Strong name, Hevy creates a custom exercise with it; was custom (no Strong equivalent); auto: Strong, same name",custom
+Resistance Band Side Plank Row,,custom,auto: no Strong or Hevy match,
+Resistance Band Side-Lying Clamshell,,custom,auto: no Strong or Hevy match,
+Resistance Band Side-Lying Hip Abduction,,custom,auto: no Strong or Hevy match,
+Resistance Band Single-Arm Archer Pull,,custom,auto: no Strong or Hevy match,
+Resistance Band Single-Arm Bayesian Curl,,custom,auto: no Strong or Hevy match,
+Resistance Band Single-Arm Bicep Curl,,custom,auto: no Strong or Hevy match,
+Resistance Band Single-Arm Chest Fly,,custom,auto: no Strong or Hevy match,
+Resistance Band Single-Arm Chest Press,,custom,auto: no Strong or Hevy match,
+Resistance Band Single-Arm Incline Chest Press,,custom,auto: no Strong or Hevy match,
+Resistance Band Single-Arm Lat Pull Down,,custom,auto: no Strong or Hevy match,
+Resistance Band Single-Arm Overhead Press,,custom,auto: no Strong or Hevy match,
+Resistance Band Single-Arm Overhead Tricep Extension,,custom,auto: no Strong or Hevy match,
+Resistance Band Single-Arm Skull Crusher,,custom,auto: no Strong or Hevy match,
+Resistance Band Single-Arm Tricep Pushdown,,custom,auto: no Strong or Hevy match,
+Resistance Band Single-Arm Upright Row,,custom,auto: no Strong or Hevy match,
+Resistance Band Single-Leg Deadlift,,custom,auto: no Strong or Hevy match,
+Resistance Band Single-Leg Glute Bridge,,custom,auto: no Strong or Hevy match,
+Resistance Band Single-Leg Leg Press,,custom,auto: no Strong or Hevy match,
+Resistance Band Single-Leg Romanian Deadlift,,custom,auto: no Strong or Hevy match,
+Resistance Band Single-Leg Seated Leg Extension,,custom,auto: no Strong or Hevy match,
+Resistance Band Single-Leg Standing Leg Extension,,custom,auto: no Strong or Hevy match,
+Resistance Band Skull Crusher,,custom,auto: no Strong or Hevy match,
+Resistance Band Spanish Squat,,custom,auto: no Strong or Hevy match,
+Resistance Band Split Squat,,custom,auto: no Strong or Hevy match,
+Resistance Band Squat,Squat (Band),high,"auto: Strong, same name",library
+Resistance Band Squat Hold Row,,custom,auto: no Strong or Hevy match,
+Resistance Band Squat to Press,,custom,auto: no Strong or Hevy match,
+Resistance Band Squat with Row,,custom,auto: no Strong or Hevy match,
+Resistance Band Standing Crunch,,custom,auto: no Strong or Hevy match,
+Resistance Band Standing Donkey Kick,,custom,auto: no Strong or Hevy match,
+Resistance Band Standing External Rotation,,custom,auto: no Strong or Hevy match,
+Resistance Band Standing Hip Abduction,,custom,auto: no Strong or Hevy match,
+Resistance Band Standing Hip Extension,,custom,auto: no Strong or Hevy match,
+Resistance Band Standing Multi-Directional Toe-Taps,,custom,auto: no Strong or Hevy match,
+Resistance Band Standing Straight Leg Raise,,custom,auto: no Strong or Hevy match,
+Resistance Band Standing Wood Chop,,custom,auto: no Strong or Hevy match,
+Resistance Band Step-Up,,custom,auto: no Strong or Hevy match,
+Resistance Band Superman,,custom,auto: no Strong or Hevy match,
+Resistance Band Supine Pallof Press,,custom,auto: no Strong or Hevy match,
+Resistance Band T-Bar Row,,custom,auto: no Strong or Hevy match,
+Resistance Band Terminal Knee Extension,,custom,auto: no Strong or Hevy match,
+Resistance Band Toe-Touch Crunch,,custom,auto: no Strong or Hevy match,
+Resistance Band Trap Bar Deadlift,,custom,auto: no Strong or Hevy match,
+Resistance Band Tricep Kickback,,custom,auto: no Strong or Hevy match,
+Resistance Band Tricep Pushdown,,custom,auto: no Strong or Hevy match,
+Resistance Band Underhand Front Raise,,custom,auto: no Strong or Hevy match,
+Resistance Band Upright Row,,custom,auto: no Strong or Hevy match,
+Resistance Band Y-Fly,,custom,auto: no Strong or Hevy match,
+Resistance Band Y-Raise,,custom,auto: no Strong or Hevy match,
+Reverse Band Barbell Deadlift,,custom,auto: no Strong or Hevy match,
+Reverse Bear Crawl,,custom,auto: no Strong or Hevy match,
+Reverse Calf Raise,,custom,auto: no Strong or Hevy match,
+Reverse Crunch,Reverse Crunch,high,"auto: Strong, same name",library
+Reverse Lunge with Twist,,custom,auto: no Strong or Hevy match,
+Reverse Plank,Reverse Plank,high,"auto: Strong, same name",library
+Reverse Plank Elbows,,custom,auto: no Strong or Hevy match,
+Reverse Resistance Band Barbell Sumo Deadlift,,custom,auto: no Strong or Hevy match,
+Reverse Shoulder Stretch,,custom,auto: no Strong or Hevy match,
+Ring Dip,Ring Dips,hevy,"auto: Hevy, same name",library
+Ring Pull-Up,Ring Pull Up,hevy,"auto: Hevy, same name",library
+Rocket Jump,,custom,auto: no Strong or Hevy match,
+Roman Chair Side Bend,,custom,no Strong equivalent,
+Rotating Mountain Climber,,custom,auto: no Strong or Hevy match,
+Rotating Toe Touches,,custom,auto: no Strong or Hevy match,
+Rowing Machine,Rowing (Machine),medium,,renamed:Rowing Machine
+Runner's Butt Kick,,custom,auto: no Strong or Hevy match,
+Runner's Lunge Pose,,custom,auto: no Strong or Hevy match,
+Saddle Pose (Yin Yoga),,custom,auto: no Strong or Hevy match,
+Sandbag Bear Hug Walk,,custom,auto: no Strong or Hevy match,
+Sandbag Lunges,,custom,auto: no Strong or Hevy match,
+Sandbag Squat Thruster,,custom,auto: no Strong or Hevy match,
+Scapular Push-Up,,custom,auto: no Strong or Hevy match,
+Scissor Kick,,custom,auto: no Strong or Hevy match,
+Scorpion Stretch,,custom,auto: no Strong or Hevy match,
+Seal Jacks,,custom,auto: no Strong or Hevy match,
+Seated Battling Rope,,custom,auto: no Strong or Hevy match,
+Seated Chest Stretch,,custom,auto: no Strong or Hevy match,
+Seated Figure Four Glute Stretch,,custom,auto: no Strong or Hevy match,
+Seated Forward Bend,,custom,auto: no Strong or Hevy match,
+Seated Hamstring Stretch,,custom,auto: no Strong or Hevy match,
+Seated Hip External Rotator Stretch,,custom,stretch,
+Seated Leg Press,,custom,auto: no Strong or Hevy match,
+Seated Quadricep Stretch,,custom,auto: no Strong or Hevy match,
+Seated Single-Leg Hamstring Stretch,,custom,auto: no Strong or Hevy match,
+Seated Toe Touches,,custom,auto: no Strong or Hevy match,
+Seated Trunk Rotation,,custom,auto: no Strong or Hevy match,
+Seated Twist,,custom,auto: no Strong or Hevy match,
+Shadow Boxing,,custom,auto: no Strong or Hevy match,
+Shell Stretch,,custom,auto: no Strong or Hevy match,
+Shoulder Circles,,custom,auto: no Strong or Hevy match,
+Side (Lateral) Shuffle,,custom,auto: no Strong or Hevy match,
+Side Lying Leg Circle,,custom,auto: no Strong or Hevy match,
+Side Plank,Side Plank,high,"auto: Strong, same name",library
+Side Plank Hip Dips,,custom,auto: no Strong or Hevy match,
+Side Plank with Hip Abduction,,custom,auto: no Strong or Hevy match,
+Side Plank with Reach Under,,custom,auto: no Strong or Hevy match,
+Side Shuffle with Floor Touch,,custom,auto: no Strong or Hevy match,
+Side Wrist Pull Stretch,,custom,auto: no Strong or Hevy match,
+Side-Lying Thoracic Rotation Stretch,,custom,auto: no Strong or Hevy match,
+Single Dumbbell Overhead Tricep Extension,Triceps Extension (Dumbbell),high,,library
+Single Dumbbell Spider Hammer Curl,,custom,auto: no Strong or Hevy match,
+Single-Arm Landmine Press with Resistance Band,,custom,auto: no Strong or Hevy match,
+Single-Leg Burpee,,custom,auto: no Strong or Hevy match,
+Single-Leg Calf Raise,,custom,auto: no Strong or Hevy match,
+Single-Leg Forward Hops,,custom,auto: no Strong or Hevy match,
+Single-Leg Glute Bridge,Single Leg Glute Bridge,hevy,"auto: Hevy, same name",library
+Single-Leg Hip Thrust,Single Leg Hip Thrust,hevy,"auto: Hevy, same name",library
+Single-Leg Jump Rope,,custom,auto: no Strong or Hevy match,
+Single-Leg Reverse Calf Raise,,custom,auto: no Strong or Hevy match,
+Sissy Squat,,custom,auto: no Strong or Hevy match,
+Sit-Up,Sit Up,high,,library
+Skater Hops,,custom,auto: no Strong or Hevy match,
+Skier Jumps,,custom,auto: no Strong or Hevy match,
+SkiErg Machine Pull,,custom,auto: no Strong or Hevy match,
+Sled Drag,,custom,auto: no Strong or Hevy match,
+Sled Pull (Moving),,custom,auto: no Strong or Hevy match,
+Sled Pull (Stationary),,custom,auto: no Strong or Hevy match,
+Sled Push,Sled Push,hevy,"auto: Hevy, same name",library
+Smith Machine Assisted Pull-Up,,custom,auto: no Strong or Hevy match,
+Smith Machine Behind Back Forearm Curl,,custom,auto: no Strong or Hevy match,
+Smith Machine Behind Back Shrug,,custom,auto: no Strong or Hevy match,
+Smith Machine Behind Neck Press,,custom,auto: no Strong or Hevy match,
+Smith Machine Bench Press,Bench Press (Smith Machine),high,"auto: Strong, same name",library
+Smith Machine Bent Over Row,Bent Over Row (Smith Machine),hevy,"auto: Hevy, same name",library
+Smith Machine Bent-Over Row,Bent Over Row (Smith Machine),hevy,"auto: Hevy, same name",library
+Smith Machine Bicep Curl,,custom,auto: no Strong or Hevy match,
+Smith Machine Bulgarian Split Squats,Bulgarian Split Squat,medium,"auto: Strong, equipment (smith) not in target name",renamed:Bulgarian Split Squat (Dumbbell)
+Smith Machine Calf Raise,,custom,auto: no Strong or Hevy match,
+Smith Machine Close-Grip Bench Press,,custom,auto: no Strong or Hevy match,
+Smith Machine Curtsy Lunge,,custom,auto: no Strong or Hevy match,
+Smith Machine Deadlift,Deadlift (Smith Machine),high,"auto: Strong, same name",library
+Smith Machine Decline Bench Press,Decline Bench Press (Smith Machine),high,"auto: Strong, same name",library
+Smith Machine Decline Reverse-Grip Bench Press,,custom,auto: no Strong or Hevy match,
+Smith Machine Decline Wide-Grip Bench Press,,custom,auto: no Strong or Hevy match,
+Smith Machine Donkey Kick,,custom,auto: no Strong or Hevy match,
+Smith Machine Drag Curl,Drag Curl,hevy,"auto: Hevy, equipment (smith) not in target name",library
+Smith Machine Feet-Forward Squat,,custom,auto: no Strong or Hevy match,
+Smith Machine Forearm Curl,,custom,auto: no Strong or Hevy match,
+Smith Machine Front Foot Elevated Split Squat,,custom,auto: no Strong or Hevy match,
+Smith Machine Front Squat,Front Squat,hevy,"auto: Hevy, equipment (smith) not in target name",library
+Smith Machine Good Morning,,custom,auto: no Strong or Hevy match,
+Smith Machine Guillotine Bench Press,,custom,auto: no Strong or Hevy match,
+Smith Machine Hang Power Clean,,custom,auto: no Strong or Hevy match,
+Smith Machine Heel Elevated Squat,,custom,auto: no Strong or Hevy match,
+Smith Machine Hex Press,,custom,auto: no Strong or Hevy match,
+Smith Machine Hip Thrust,Hip Thrust (Smith Machine),hevy,"auto: Hevy, same name",library
+Smith Machine Incline Bench Press,Incline Bench Press (Smith Machine),high,"auto: Strong, same name",library
+Smith Machine Incline Tricep Extension,,custom,auto: no Strong or Hevy match,
+Smith Machine Inverted Leg Press,,custom,auto: no Strong or Hevy match,
+Smith Machine Inverted Row,,custom,"maptest 2026-12-06: Hevy dropped the weight on the bodyweight exercise ""Inverted Row"" (no weighted variant in Hevy); custom keeps the weight (was hevy 'Inverted Row')",
+Smith Machine JM Press,,custom,auto: no Strong or Hevy match,
+Smith Machine KAS Glute Bridge,,custom,auto: no Strong or Hevy match,
+Smith Machine Narrow Stance Squat,,custom,auto: no Strong or Hevy match,
+Smith Machine Pistol Squat,,custom,"maptest 2026-12-06: Hevy dropped the weight on the bodyweight exercise ""Pistol Squat"" (no weighted variant in Hevy); custom keeps the weight (was medium 'Pistol Squat')",
+Smith Machine Rear Delt Row,,custom,auto: no Strong or Hevy match,
+Smith Machine Reverse Calf Raise,,custom,auto: no Strong or Hevy match,
+Smith Machine Reverse Kickback,,custom,auto: no Strong or Hevy match,
+Smith Machine Reverse Lunge,Reverse Lunge (Barbell),hevy,"maptest 2026-12-06: Hevy dropped the weight on the bodyweight exercise ""Reverse Lunge""; weighted variant (Smith logged as barbell) (was hevy 'Reverse Lunge')",library
+Smith Machine Reverse-Grip Bench Press,,custom,auto: no Strong or Hevy match,
+Smith Machine Reverse-Grip Bent-Over Row,,custom,auto: no Strong or Hevy match,
+Smith Machine Romanian Deadlift,Romanian Deadlift (Smith Machine),hevy,"auto: Hevy, same name",library
+Smith Machine Seated Calf Raise,Seated Calf Raise,hevy,"auto: Hevy, equipment (smith) not in target name",library
+Smith Machine Shoulder Press,Overhead Press (Smith Machine),medium,,library
+Smith Machine Shrug,Shrug (Smith Machine),high,"auto: Strong, same name",library
+Smith Machine Side Bend,Side Bend (Dumbbell),hevy,"maptest 2026-12-06: Hevy dropped the weight on the bodyweight exercise ""Side Bend""; weighted variant (Smith logged as dumbbell) (was hevy 'Side Bend')",library
+Smith Machine Single-Arm Row,,custom,auto: no Strong or Hevy match,
+Smith Machine Single-Arm Upright Row,,custom,auto: no Strong or Hevy match,custom
+Smith Machine Single-Leg Calf Raise,,custom,auto: no Strong or Hevy match,custom
+Smith Machine Single-Leg Deadlift,,custom,auto: no Strong or Hevy match,custom
+Smith Machine Single-Leg Hip Thrust,Single Leg Hip Thrust (Dumbbell),hevy,"maptest 2026-12-06: Hevy dropped the weight on the bodyweight exercise ""Single Leg Hip Thrust""; weighted variant (Smith logged as dumbbell) (was hevy 'Single Leg Hip Thrust')",library
+Smith Machine Sissy Squat,,custom,auto: no Strong or Hevy match,custom
+Smith Machine Sit-Up,Sit Up,medium,"auto: Strong, equipment (smith) not in target name",renamed:Sit Up (Weighted)
+Smith Machine Skull Crusher,,custom,auto: no Strong or Hevy match,custom
+Smith Machine Split Squat,,custom,auto: no Strong or Hevy match,custom
+Smith Machine Squat,Squat (Smith Machine),high,"auto: Strong, same name",library
+Smith Machine Staggered Deadlift,,custom,auto: no Strong or Hevy match,custom
+Smith Machine Step-Up,Dumbbell Step Up,hevy,"maptest 2026-12-06: Hevy turned Strong ""Step-up"" into bodyweight ""Step Up"" and dropped the weight (Smith logged as dumbbell) (was medium 'Step-up')",library
+Smith Machine Sumo Squat,Sumo Squat (Barbell),hevy,"maptest 2026-12-06: Hevy dropped the weight on the bodyweight exercise ""Sumo Squat""; weighted variant (Smith logged as barbell) (was hevy 'Sumo Squat')",library
+Smith Machine Upright Row,,custom,auto: no Strong or Hevy match,custom
+Smith Machine Wide-Grip Bench Press,,custom,auto: no Strong or Hevy match,custom
+Smith Machine Zercher Squat,Zercher Squat,hevy,"auto: Hevy, equipment (smith) not in target name",library
+Soldier Kick,,custom,auto: no Strong or Hevy match,custom
+Sphinx Pose,,custom,auto: no Strong or Hevy match,custom
+Spiderman Lunge,,custom,auto: no Strong or Hevy match,custom
+Spiderman Push-Up,,custom,auto: no Strong or Hevy match,custom
+Spinning / Stationary Biking,Cycling (Indoor),high,,renamed:Spinning
+Split Jacks,,custom,auto: no Strong or Hevy match,custom
+Split Squat Jump,,custom,auto: no Strong or Hevy match,custom
+Sprinter Sit-Up,,custom,auto: no Strong or Hevy match,custom
+Squat Side Kick,,custom,auto: no Strong or Hevy match,custom
+Squat Thrust,,custom,auto: no Strong or Hevy match,custom
+Squat to Stand,,custom,auto: no Strong or Hevy match,custom
+Squat Tuck Jump,,custom,auto: no Strong or Hevy match,custom
+Stability Ball Ab Rollout,,custom,auto: no Strong or Hevy match,custom
+Stability Ball Abdominal Twist,,custom,auto: no Strong or Hevy match,custom
+Stability Ball Alternating Dumbbell Chest Press,,custom,auto: no Strong or Hevy match,custom
+Stability Ball Atomic Push-Up,,custom,auto: no Strong or Hevy match,custom
+Stability Ball Back Extension,,custom,auto: no Strong or Hevy match,custom
+Stability Ball Back Extension and Twist,,custom,auto: no Strong or Hevy match,custom
+Stability Ball Bear Plank Tuck,,custom,auto: no Strong or Hevy match,custom
+Stability Ball Bicycle Crunch,,custom,auto: no Strong or Hevy match,custom
+Stability Ball Cobra,,custom,auto: no Strong or Hevy match,custom
+Stability Ball Crunch,Crunch (Stability Ball),high,"maptest 2026-12-06: Strong name, Hevy creates a custom exercise with it; auto: Strong, same name",custom
+Stability Ball Deadbug,,custom,auto: no Strong or Hevy match,custom
+Stability Ball Decline Push-Up,,custom,auto: no Strong or Hevy match,custom
+Stability Ball Dumbbell Chest Press,,custom,auto: no Strong or Hevy match,custom
+Stability Ball Dumbbell Preacher Curls,,custom,auto: no Strong or Hevy match,custom
+Stability Ball Glute Bridge,,custom,auto: no Strong or Hevy match,custom
+Stability Ball Half Moon,,custom,auto: no Strong or Hevy match,custom
+Stability Ball Hamstring Curl,,custom,auto: no Strong or Hevy match,custom
+Stability Ball Hamstring Floor Tap,,custom,auto: no Strong or Hevy match,custom
+Stability Ball Hamstring Squeeze,,custom,auto: no Strong or Hevy match,custom
+Stability Ball Hip Thrust,,custom,auto: no Strong or Hevy match,custom
+Stability Ball Hyperextension,,custom,auto: no Strong or Hevy match,custom
+Stability Ball Jackknife Sit-Up,,custom,auto: no Strong or Hevy match,custom
+Stability Ball Kneeling Dumbbell Triceps Extensions,,custom,auto: no Strong or Hevy match,custom
+Stability Ball Leg Raise,,custom,auto: no Strong or Hevy match,custom
+Stability Ball Lift Superman,,custom,auto: no Strong or Hevy match,custom
+Stability Ball Mountain Climbers,,custom,auto: no Strong or Hevy match,custom
+Stability Ball Oblique Crunch,,custom,auto: no Strong or Hevy match,custom
+Stability Ball Pike,,custom,auto: no Strong or Hevy match,custom
+Stability Ball Pike Push-Up,,custom,auto: no Strong or Hevy match,custom
+Stability Ball Plank,,custom,auto: no Strong or Hevy match,custom
+Stability Ball Pull In,,custom,auto: no Strong or Hevy match,custom
+Stability Ball Push-Up,,custom,auto: no Strong or Hevy match,custom
+Stability Ball Rollout,,custom,auto: no Strong or Hevy match,custom
+Stability Ball Russian Twist,,custom,auto: no Strong or Hevy match,custom
+Stability Ball Seated Dumbbell Shoulder Press,,custom,auto: no Strong or Hevy match,custom
+Stability Ball Single-Leg Glute Raise,,custom,auto: no Strong or Hevy match,custom
+Stability Ball Single-Leg Hip Thrust,,custom,auto: no Strong or Hevy match,custom
+Stability Ball Sprinters,,custom,auto: no Strong or Hevy match,custom
+Stability Ball Stir The Pot,,custom,auto: no Strong or Hevy match,custom
+Stability Ball Teaser Toe Taps,,custom,auto: no Strong or Hevy match,custom
+Stability Ball V-Up,,custom,auto: no Strong or Hevy match,custom
+Stability Ball Wall Squat,,custom,auto: no Strong or Hevy match,custom
+Stair Climber,,custom,no confirmed Strong name,custom
+Stance Jack,,custom,auto: no Strong or Hevy match,custom
+Standing Dynamic Adductor Stretch,,custom,auto: no Strong or Hevy match,custom
+Standing Dynamic Chest Stretch,,custom,auto: no Strong or Hevy match,custom
+Standing Hip Flexor Stretch,,custom,auto: no Strong or Hevy match,custom
+Standing Knee Hug,,custom,auto: no Strong or Hevy match,custom
+Standing Knee Raise,,custom,auto: no Strong or Hevy match,custom
+Standing Leg Circle,,custom,auto: no Strong or Hevy match,custom
+Standing Quadricep Stretch,,custom,auto: no Strong or Hevy match,custom
+Standing Side Bend Stretch,,custom,auto: no Strong or Hevy match,custom
+Standing Single-Leg Hamstring Stretch,,custom,auto: no Strong or Hevy match,custom
+Standing Tibialis Anterior Stretch,,custom,auto: no Strong or Hevy match,custom
+Standing Toe Touch,,custom,auto: no Strong or Hevy match,custom
+Star Jump,,custom,auto: no Strong or Hevy match,custom
+Step Jacks,,custom,auto: no Strong or Hevy match,custom
+Step-Up,Step-up,high,"auto: Strong, same name",renamed:Step Up
+Straight Leg Dead Bug,,custom,auto: no Strong or Hevy match,custom
+Suitcase Crunch,,custom,auto: no Strong or Hevy match,custom
+Sun Salutation,,custom,auto: no Strong or Hevy match,custom
+Superman Hold,,custom,auto: no Strong or Hevy match,custom
+Supine Lat Stretch,,custom,auto: no Strong or Hevy match,custom
+Supine Lumbar Rotation Stretch,,custom,auto: no Strong or Hevy match,custom
+Supine Spinal Twist Pose,,custom,auto: no Strong or Hevy match,custom
+Suspension Trainer Alternating Hamstring Pull-In,,custom,auto: no Strong or Hevy match,custom
+Suspension Trainer Atomic Push-Up,,custom,auto: no Strong or Hevy match,custom
+Suspension Trainer Atomic Push-Up With Crunch,,custom,auto: no Strong or Hevy match,custom
+Suspension Trainer Back Row,Low Row (Suspension),hevy,Hevy library name; TRX back row = standard row (not High Row),library
+Suspension Trainer Bicep Curl,Bicep Curl (Suspension),hevy,Hevy library name,library
+Suspension Trainer Bodysaw,,custom,auto: no Strong or Hevy match,custom
+Suspension Trainer Calf Raise,,custom,auto: no Strong or Hevy match,custom
+Suspension Trainer Chest Fly,Chest Fly (Suspension),hevy,Hevy library name,library
+Suspension Trainer Chest Press,,custom,TRX: keep Motra name,custom
+Suspension Trainer Chest Stretch,,custom,auto: no Strong or Hevy match,custom
+Suspension Trainer Chin-Up,,custom,auto: no Strong or Hevy match,custom
+Suspension Trainer Clock Press,,custom,auto: no Strong or Hevy match,custom
+Suspension Trainer Clock Pull,,custom,auto: no Strong or Hevy match,custom
+Suspension Trainer Cossack Squat,,custom,auto: no Strong or Hevy match,custom
+Suspension Trainer Crunch and Curl,,custom,auto: no Strong or Hevy match,custom
+Suspension Trainer Curtsy Lunge,,custom,auto: no Strong or Hevy match,custom
+Suspension Trainer Curtsy Lunge to Lateral Lunge,,custom,auto: no Strong or Hevy match,custom
+Suspension Trainer External Shoulder Rotation,,custom,auto: no Strong or Hevy match,custom
+Suspension Trainer Face Pull,,custom,auto: no Strong or Hevy match,custom
+Suspension Trainer Forearm Plank,,custom,auto: no Strong or Hevy match,custom
+Suspension Trainer Forward Lunge with Chest Stretch,,custom,auto: no Strong or Hevy match,custom
+Suspension Trainer Hammer Curl,,custom,auto: no Strong or Hevy match,custom
+Suspension Trainer Hamstring Curl,,custom,TRX: keep Motra name,custom
+Suspension Trainer Hamstring Runner,,custom,TRX: keep Motra name,custom
+Suspension Trainer High Row,,custom,TRX: keep Motra name,custom
+Suspension Trainer Hip Throw,,custom,auto: no Strong or Hevy match,custom
+Suspension Trainer Hip Thrust,,custom,TRX: keep Motra name,custom
+Suspension Trainer Jump Squat,,custom,auto: no Strong or Hevy match,custom
+Suspension Trainer Knee Tuck,Jack Knife (Suspension),hevy,Hevy library name; knee tuck from plank,library
+Suspension Trainer Kneeling Ab Rollout,,custom,auto: no Strong or Hevy match,custom
+Suspension Trainer Kneeling Oblique Rollout,,custom,auto: no Strong or Hevy match,custom
+Suspension Trainer Kneeling Tricep Extension,,custom,auto: no Strong or Hevy match,custom
+Suspension Trainer L-Sit,,custom,auto: no Strong or Hevy match,custom
+Suspension Trainer Lateral Lunge,,custom,auto: no Strong or Hevy match,custom
+Suspension Trainer Leg Raise,,custom,auto: no Strong or Hevy match,custom
+Suspension Trainer Lower Back Stretch,,custom,auto: no Strong or Hevy match,custom
+Suspension Trainer Mountain Climber,,custom,TRX: keep Motra name,custom
+Suspension Trainer Oblique Crunch,,custom,auto: no Strong or Hevy match,custom
+Suspension Trainer Overhead Squat,,custom,auto: no Strong or Hevy match,custom
+Suspension Trainer Pendulum Swings,,custom,auto: no Strong or Hevy match,custom
+Suspension Trainer Pike,,custom,auto: no Strong or Hevy match,custom
+Suspension Trainer Pike Push-Up,,custom,auto: no Strong or Hevy match,custom
+Suspension Trainer Plank,,custom,auto: no Strong or Hevy match,custom
+Suspension Trainer Plank Abduction,,custom,auto: no Strong or Hevy match,custom
+Suspension Trainer Power Pull,,custom,auto: no Strong or Hevy match,custom
+Suspension Trainer Pull-Up,,custom,auto: no Strong or Hevy match,custom
+Suspension Trainer Pulse Lunge,,custom,auto: no Strong or Hevy match,custom
+Suspension Trainer Push-Up,,custom,TRX: keep Motra name,custom
+Suspension Trainer Rear Delt Row,,custom,auto: no Strong or Hevy match,custom
+Suspension Trainer Reverse Curl,,custom,auto: no Strong or Hevy match,custom
+Suspension Trainer Reverse Lunge,,custom,auto: no Strong or Hevy match,custom
+Suspension Trainer Reverse Lunge to Jump,,custom,auto: no Strong or Hevy match,custom
+Suspension Trainer Reverse Lunge to Knee Drive,,custom,auto: no Strong or Hevy match,custom
+Suspension Trainer Reverse Mountain Climber,,custom,auto: no Strong or Hevy match,custom
+Suspension Trainer Reverse Plank,,custom,TRX: keep Motra name,custom
+Suspension Trainer Rocket Launcher,,custom,auto: no Strong or Hevy match,custom
+Suspension Trainer Rotating Row,,custom,auto: no Strong or Hevy match,custom
+Suspension Trainer Scapular Push-Up,,custom,auto: no Strong or Hevy match,custom
+Suspension Trainer Side Plank,,custom,auto: no Strong or Hevy match,custom
+Suspension Trainer Side-Straddle Golf Swings,,custom,auto: no Strong or Hevy match,custom
+Suspension Trainer Single-Arm Row,,custom,auto: no Strong or Hevy match,custom
+Suspension Trainer Single-Leg Burpee,,custom,auto: no Strong or Hevy match,custom
+Suspension Trainer Single-Leg Calf Raise,,custom,auto: no Strong or Hevy match,custom
+Suspension Trainer Single-Leg Hamstring Curl,,custom,auto: no Strong or Hevy match,custom
+Suspension Trainer Single-Leg Romanian Deadlift,,custom,auto: no Strong or Hevy match,custom
+Suspension Trainer Single-Leg Squat,,custom,auto: no Strong or Hevy match,custom
+Suspension Trainer Skater,,custom,auto: no Strong or Hevy match,custom
+Suspension Trainer Spiderman Push-Up,,custom,auto: no Strong or Hevy match,custom
+Suspension Trainer Split Squat,,custom,auto: no Strong or Hevy match,custom
+Suspension Trainer Sprinter Start,,custom,TRX: keep Motra name,custom
+Suspension Trainer Squat,Squat (Suspension),hevy,Hevy library name,library
+Suspension Trainer Squat and Row,,custom,auto: no Strong or Hevy match,custom
+Suspension Trainer Squat to Y Fly,,custom,auto: no Strong or Hevy match,custom
+Suspension Trainer Standing Fallout,,custom,auto: no Strong or Hevy match,custom
+Suspension Trainer Swimmer Pull,,custom,auto: no Strong or Hevy match,custom
+Suspension Trainer T-Deltoid Fly,,custom,TRX: keep Motra name,custom
+Suspension Trainer Three-Way Row,,custom,auto: no Strong or Hevy match,custom
+Suspension Trainer Torso Rotation,,custom,auto: no Strong or Hevy match,custom
+Suspension Trainer Tricep Dip,,custom,auto: no Strong or Hevy match,custom
+Suspension Trainer Tricep Extension,Triceps Extension (Suspension),hevy,Hevy library name,library
+Suspension Trainer Tricep Kickback,,custom,auto: no Strong or Hevy match,custom
+Suspension Trainer W-Deltoid Fly,,custom,auto: no Strong or Hevy match,custom
+Suspension Trainer Y-Deltoid Fly,,custom,TRX: keep Motra name,custom
+Suspension Trainer YTW,,custom,auto: no Strong or Hevy match,custom
+Svend Press (Plate Push),,custom,auto: no Strong or Hevy match,custom
+Table Top Forearm Stretch,,custom,auto: no Strong or Hevy match,custom
+Tall Kneeling Battle Rope,,custom,auto: no Strong or Hevy match,custom
+Thread the Needle Pose,,custom,auto: no Strong or Hevy match,custom
+Three-Step Heisman,,custom,auto: no Strong or Hevy match,custom
+Tib Bar Raise,,custom,auto: no Strong or Hevy match,custom
+Tiger Pose,,custom,auto: no Strong or Hevy match,custom
+Tire Flip,,custom,auto: no Strong or Hevy match,custom
+Toe Touches,,custom,auto: no Strong or Hevy match,custom
+Toes to Bar,Toes To Bar,high,"auto: Strong, same name",renamed:Toes to Bar
+Touchdown Jacks,,custom,auto: no Strong or Hevy match,custom
+Towel Triceps Stretch,,custom,auto: no Strong or Hevy match,custom
+Trap Bar Deadlift,Trap Bar Deadlift,high,"auto: Strong, same name",renamed:Deadlift (Trap bar)
+Trap Bar Shrug,,custom,auto: no Strong or Hevy match,custom
+Treadmill Run,Running (Treadmill),high,,renamed:Treadmill
+Treadmill Walk,Walking,medium,,library
+Tree Pose,,custom,auto: no Strong or Hevy match,custom
+Triangle Pose,,custom,auto: no Strong or Hevy match,custom
+Tricep Stretch,,custom,auto: no Strong or Hevy match,custom
+Trunk Rotation,,custom,auto: no Strong or Hevy match,custom
+TRX Half Kneeling Roll Out,,custom,TRX: keep Motra name,custom
+TRX Kneeling Push Up,,custom,TRX: keep Motra name,custom
+TRX Roll Up,,custom,TRX: keep Motra name,custom
+Tuck Jump,,custom,auto: no Strong or Hevy match,custom
+Twisted Lizard Pose,,custom,auto: no Strong or Hevy match,custom
+Up Downs,,custom,auto: no Strong or Hevy match,custom
+Upper Trapezius Stretch,,custom,auto: no Strong or Hevy match,custom
+Upward Facing Dog,,custom,auto: no Strong or Hevy match,custom
+V-Sit,,custom,auto: no Strong or Hevy match,custom
+V-Up,V Up,high,"auto: Strong, same name",library
+VersaClimber,,custom,auto: no Strong or Hevy match,custom
+Walking Calf Raise,,custom,auto: no Strong or Hevy match,custom
+Walking Figure 4 Stretch,,custom,auto: no Strong or Hevy match,custom
+Walking Quadricep Stretch,,custom,auto: no Strong or Hevy match,custom
+Walking Single-Leg Toe Touch,,custom,auto: no Strong or Hevy match,custom
+Wall Calf Stretch,,custom,auto: no Strong or Hevy match,custom
+Wall Forearm Stretch,,custom,auto: no Strong or Hevy match,custom
+Wall Knee Drive,,custom,auto: no Strong or Hevy match,custom
+Wall Pectoral Stretch,,custom,auto: no Strong or Hevy match,custom
+Wall Shoulder Stretch,,custom,auto: no Strong or Hevy match,custom
+Wall Sit,Wall Sit,hevy,"auto: Hevy, same name",library
+Wall Slide,,custom,auto: no Strong or Hevy match,custom
+Warrior 2 Pose,,custom,auto: no Strong or Hevy match,custom
+Warrior 3 Pose,,custom,auto: no Strong or Hevy match,custom
+Weighted Decline Sit-Up,,custom,auto: no Strong or Hevy match,custom
+Weighted Hanging Knee Raise,,custom,auto: no Strong or Hevy match,custom
+Weighted Pistol Squat,,custom,auto: no Strong or Hevy match,custom
+Weighted Pullover with Leg Raise,,custom,auto: no Strong or Hevy match,custom
+Weighted Seated Calf Raise,,custom,auto: no Strong or Hevy match,custom
+Weighted Sit-Up on Stability Ball,,custom,auto: no Strong or Hevy match,custom
+Weighted Step-Down,,custom,auto: no Strong or Hevy match,custom
+Weighted Wall Sit,,custom,auto: no Strong or Hevy match,custom
+Wide-Grip Push-Up,,custom,auto: no Strong or Hevy match,custom
+Wide-Legged Standing Forward Bend,,custom,auto: no Strong or Hevy match,custom
+World's Greatest Stretch,,custom,auto: no Strong or Hevy match,custom
+Wrist Extension Stretch,,custom,auto: no Strong or Hevy match,custom
+Wrist Roller,Wrist Roller (Custom),custom,"maptest 2026-12-06: Hevy imports Strong/Hevy ""Wrist Roller"" as Zercher Squat; written under a custom name (was high 'Wrist Roller')",custom
+Y Squat,,custom,auto: no Strong or Hevy match,custom
+Zig Zag Hops,,custom,auto: no Strong or Hevy match,custom

@@ -21,7 +21,7 @@ import converter  # noqa: E402
 from compare_hevy import drop_reason, load_strong  # noqa: E402
 
 SAMPLE = ROOT / 'workouts-sample.strong.csv'
-MOTRA = ROOT / 'motra-source' / 'Motra_Workouts_Export_2026-12-01.xlsx'
+MOTRA = converter.newest_xlsx(ROOT / 'motra-source') if (ROOT / 'motra-source').is_dir() else None
 DURATION = re.compile(r'^(\d+h)?( ?\d+m)?$')
 
 
@@ -106,7 +106,54 @@ class TestSetReshaping(unittest.TestCase):
         self.assertEqual(converter.strong_set(self.make(0, 0, 600, 1200))[:4], (0, 0, 1200, 600))
 
 
-@unittest.skipUnless(MOTRA.exists(), 'Motra export not present')
+class TestExerciseMap(unittest.TestCase):
+
+    def write(self, text: str) -> Path:
+        tmp = tempfile.NamedTemporaryFile('w', suffix='.csv', delete=False, encoding='utf-8')
+        tmp.write(text)
+        tmp.close()
+        self.addCleanup(Path(tmp.name).unlink)
+        return Path(tmp.name)
+
+    def test_resolution_by_confidence(self):
+        mapping = {'A': ('Bench Press (Barbell)', 'high'), 'B': ('Lateral Raise (Dumbbell)', 'medium'),
+                   'C': ('Bird Dog', 'hevy'), 'D': ('', 'custom'), 'E': ('Plank', 'review')}
+        resolved = {n: converter.resolve_name(n, mapping) for n in 'ABCDEF'}
+        self.assertEqual(resolved, {'A': 'Bench Press (Barbell)', 'B': 'Lateral Raise (Dumbbell)',
+                                    'C': 'Bird Dog', 'D': 'D', 'E': 'E', 'F': 'F'})
+
+    def test_custom_row_may_name_its_custom_exercise(self):
+        mapping = {'Wrist Roller': ('Wrist Roller (Custom)', 'custom')}
+        self.assertEqual(converter.resolve_name('Wrist Roller', mapping), 'Wrist Roller (Custom)')
+        self.assertEqual(converter.resolve_name('Wrist Roller', converter.strong_names_only(mapping)),
+                         'Wrist Roller (Custom)')
+        self.assertEqual(converter.check_map_targets({'X': ('Plank', 'custom')}),
+                         ["'X' -> 'Plank' is \"custom\" but a library name"])
+
+    def test_strong_names_only_drops_hevy_targets(self):
+        mapping = {'A': ('Bench Press (Barbell)', 'high'), 'C': ('Bird Dog', 'hevy')}
+        only = converter.strong_names_only(mapping)
+        self.assertEqual(converter.resolve_name('A', only), 'Bench Press (Barbell)')
+        self.assertEqual(converter.resolve_name('C', only), 'C')
+
+    def test_reads_old_map_format(self):
+        path = self.write('motra_name,strong_name,confidence,note\n'
+                          'Dumbbell Shrug,Shrug (Dumbbell),outside-list,\nBird Dog,,keep,x\n')
+        self.assertEqual(converter.load_map(path), {'Dumbbell Shrug': ('Shrug (Dumbbell)', 'medium'),
+                                                    'Bird Dog': ('', 'custom')})
+
+    def test_map_targets_are_in_the_libraries(self):
+        mapping = converter.load_map(ROOT / 'exercise_map.csv')
+        self.assertEqual(converter.check_map_targets(mapping), [])
+        self.assertEqual({c for _, c in mapping.values()} - {'high', 'medium', 'hevy', 'custom', 'review'}, set())
+
+    def test_map_covers_motra_library(self):
+        with (ROOT / 'exercise-master-lists' / 'motra-exercises-list.csv').open(newline='', encoding='utf-8') as f:
+            motra = {r['Full Exercise Name'] for r in csv.DictReader(f)}
+        self.assertEqual(motra - set(converter.load_map(ROOT / 'exercise_map.csv')), set())
+
+
+@unittest.skipUnless(MOTRA, 'Motra export not present')
 class TestFullConversion(unittest.TestCase):
 
     def test_no_row_hevy_would_drop(self):
