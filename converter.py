@@ -20,7 +20,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
-from exerciseList import hevy_exercises, strong_exercises
+from exerciseList import hevy_library, strong_library
 
 STRONG_HEADER = ['Date', 'Workout Name', 'Duration', 'Exercise Name', 'Set Order', 'Weight',
                  'Reps', 'Distance', 'Seconds', 'Notes', 'Workout Notes', 'RPE']
@@ -28,7 +28,6 @@ MAP_HEADER = ['motra_name', 'target_name', 'confidence', 'note', 'test_result']
 # Confidence values whose target_name is written to the CSV. custom / review keep the Motra name.
 STRONG_TARGETS = ('high', 'medium')
 MAPPED = STRONG_TARGETS + ('hevy',)
-LEGACY_CONFIDENCE = {'keep': 'custom', 'outside-list': 'medium'}
 SET_HEADER_FIRST = ('Exercise', 'Weight (kgs)')
 DEFAULT_OUTPUT = 'output/motra-converted-to-hevy.strong.csv'
 DEFAULT_MAP = 'exercise_map.csv'
@@ -157,10 +156,7 @@ def select_workouts(workouts: list[Workout], ranges: list[tuple[int, int]] | Non
 # --------------------------------------------------------------------------- exercise map
 
 def load_map(path: str | Path) -> dict[str, tuple[str, str]]:
-    """Return {motra_name: (target_name, confidence)}. Missing file -> empty map.
-
-    Older maps name the column strong_name and use the labels keep / outside-list; both are read.
-    """
+    """Return {motra_name: (target_name, confidence)}. Missing file -> empty map."""
     path = Path(path)
     if not path.exists():
         return {}
@@ -169,9 +165,7 @@ def load_map(path: str | Path) -> dict[str, tuple[str, str]]:
         for r in csv.DictReader(f):
             if not r.get('motra_name'):
                 continue
-            target = (r.get('target_name') if 'target_name' in r else r.get('strong_name')) or ''
-            conf = (r.get('confidence') or '').strip()
-            mapping[r['motra_name']] = (target.strip(), LEGACY_CONFIDENCE.get(conf, conf))
+            mapping[r['motra_name']] = ((r.get('target_name') or '').strip(), (r.get('confidence') or '').strip())
         return mapping
 
 
@@ -190,38 +184,16 @@ def resolve_name(motra_name: str, mapping: dict) -> str:
 
 
 def check_map_targets(mapping: dict) -> list[str]:
-    """Flag targets whose confidence does not match the reference lists in exerciseList.py."""
+    """Flag targets whose confidence does not match the libraries in exerciseList.py."""
     issues = []
     for motra, (target, conf) in mapping.items():
-        if conf in STRONG_TARGETS and target not in strong_exercises:
-            issues.append(f'{motra!r} -> {target!r} is "{conf}" but not in strong_exercises')
-        if conf == 'hevy' and target not in hevy_exercises:
-            issues.append(f'{motra!r} -> {target!r} is "hevy" but not in hevy_exercises')
-        if conf == 'custom' and target and (target in strong_exercises or target in hevy_exercises):
+        if conf in STRONG_TARGETS and target not in strong_library:
+            issues.append(f'{motra!r} -> {target!r} is "{conf}" but not in Strong\'s library')
+        if conf == 'hevy' and target not in hevy_library:
+            issues.append(f'{motra!r} -> {target!r} is "hevy" but not in Hevy\'s library')
+        if conf == 'custom' and target and (target in strong_library or target in hevy_library):
             issues.append(f'{motra!r} -> {target!r} is "custom" but a library name')
     return issues
-
-
-def write_map(path: Path, names: list[str], existing: dict) -> tuple[int, int]:
-    """Write the map: keep existing rows (with notes), append new names for review."""
-    old_rows = []
-    if path.exists():
-        with path.open(newline='', encoding='utf-8') as f:
-            old_rows = list(csv.DictReader(f))
-    known = {r['motra_name'] for r in old_rows}
-    for r in old_rows:   # older maps: strong_name column, keep / outside-list labels
-        if 'target_name' not in r:
-            r['target_name'] = r.pop('strong_name', '')
-        r['confidence'] = LEGACY_CONFIDENCE.get(r.get('confidence', ''), r.get('confidence', ''))
-    new_rows = [{'motra_name': n, 'target_name': '', 'confidence': 'review',
-                 'note': 'new name: fill in target_name or set confidence to custom'}
-                for n in names if n not in known]
-    path.parent.mkdir(parents=True, exist_ok=True)
-    with path.open('w', newline='', encoding='utf-8') as f:
-        w = csv.DictWriter(f, fieldnames=MAP_HEADER, lineterminator='\n')
-        w.writeheader()
-        w.writerows({k: r.get(k, '') for k in MAP_HEADER} for r in old_rows + new_rows)
-    return len(old_rows), len(new_rows)
 
 
 # --------------------------------------------------------------------------- Strong rows
@@ -405,9 +377,8 @@ def validate(workouts: list[Workout], rows_written: int, mapping: dict, keep_nam
     if keep_names:
         print('  exercise names: all kept as Motra names (--keep-motra-names)')
     else:
-        kinds = Counter('strong' if mapping.get(n, ('', ''))[1] in STRONG_TARGETS
-                        else 'hevy' if mapping.get(n, ('', ''))[1] == 'hevy' and resolve_name(n, mapping) != n
-                        else 'kept' for n in names)
+        confs = [mapping.get(n, ('', ''))[1] for n in names]
+        kinds = Counter('strong' if c in STRONG_TARGETS else 'hevy' if c == 'hevy' else 'kept' for c in confs)
         print(f'  exercise names: {kinds["strong"]} Strong names, {kinds["hevy"]} Hevy names, '
               f'{kinds["kept"]} kept as Motra names (custom in Hevy)')
     print(f'  {len(workouts) - len(empty)} workouts, {rows_written} sets written')
@@ -451,10 +422,6 @@ def main(argv: list[str] | None = None) -> int:
     p.add_argument('--list', action='store_true', help='list workouts with their row spans and exit')
     p.add_argument('--list-exercises', action='store_true', help='list Motra exercise names and their mapping, then exit')
     p.add_argument('--map', default=DEFAULT_MAP, help=f'exercise name map (default: {DEFAULT_MAP})')
-    p.add_argument('--init-map', action='store_true',
-                   help='write the exercise map from the workbook names and exit (needs --force if the map exists; '
-                        'existing rows are kept, new names are added for review)')
-    p.add_argument('--force', action='store_true', help='allow --init-map to rewrite an existing map')
     p.add_argument('--keep-motra-names', action='store_true', help='ignore the map, keep Motra exercise names')
     p.add_argument('--strong-names-only', action='store_true',
                    help='write Motra names instead of Hevy names for "hevy" rows (only Strong names are mapped)')
@@ -509,29 +476,20 @@ def main(argv: list[str] | None = None) -> int:
     if args.list_exercises:
         print_exercise_list(workouts, mapping)
         return 0
-    if args.init_map:
-        map_path = Path(args.map)
-        if map_path.exists() and not args.force:
-            print(f'{map_path} exists. Use --force to add new names to it (existing rows are kept).', file=sys.stderr)
-            return 1
-        names = sorted({s.exercise for w in workouts for s in w.sets}, key=str.lower)
-        kept, added = write_map(map_path, names, mapping)
-        print(f'{map_path}: kept {kept} rows, added {added} new names for review')
-        return 0
 
     if not args.keep_motra_names:
+        names = {s.exercise for w in workouts for s in w.sets}
         if not Path(args.map).exists():
             print(f'warning: {args.map} not found, keeping all Motra names', file=sys.stderr)
         for issue in check_map_targets(mapping):
             print(f'warning: map: {issue}', file=sys.stderr)
-        unmapped = sorted({s.exercise for w in workouts for s in w.sets} - set(mapping))
+        unmapped = sorted(names - set(mapping))
         if unmapped and mapping:
             print(f'warning: {len(unmapped)} exercise names not in {args.map} (kept as is): '
                   + '; '.join(unmapped), file=sys.stderr)
             if args.strict:
                 return 1
-        review = sorted(n for n in {s.exercise for w in workouts for s in w.sets}
-                        if mapping.get(n, ('', ''))[1] == 'review')
+        review = sorted(n for n in names if mapping.get(n, ('', ''))[1] == 'review')
         if review:
             print(f'warning: {len(review)} exercise names marked "review" in {args.map} (kept as is): '
                   + '; '.join(review), file=sys.stderr)

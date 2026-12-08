@@ -14,13 +14,13 @@ and the set's values are checked: "weight lost", "reps lost" or "time lost" are 
 the exercise but not the value we sent (for example a weighted set on a bodyweight exercise).
 
   uv run --no-project python tools/compare_map_test.py \\
-      --before hevy-export/before.csv hevy-export/maptest-*.csv
+      --before hevy-export/before.csv hevy-export/workout_data-*.csv
 
-Pass the Hevy export taken after each batch import (one per output/maptest-NN.strong.csv). Batches
-without an export are reported as "not tested", not as dropped.
+Pass the Hevy export taken after each batch import (one per output/maptest-NN.strong.csv); --before
+is optional. Batches without an export are reported as "not tested", not as dropped.
 
---update writes the B results into the test_result column of exercise_map.csv and the import_tested
-column of hevy-exercises-list-annotated.csv. Without it, nothing is written.
+--update writes the B results into the test_result column of exercise_map.csv. Without it, nothing
+is written.
 """
 
 from __future__ import annotations
@@ -40,7 +40,6 @@ from converter import load_map, resolve_name  # noqa: E402
 from exerciseList import hevy_library  # noqa: E402
 
 MAP_CSV = ROOT / 'exercise_map.csv'
-ANNOTATED_CSV = ROOT / 'hevy-exercises-list-annotated.csv'
 SENT_GLOB = 'maptest-[0-9]*.strong.csv'
 NOTE = re.compile(r'motra(-A)?:\s*(.+?)\s*$', re.M)
 
@@ -98,8 +97,7 @@ def main() -> int:
     p.add_argument('--sent', type=Path, default=ROOT / 'output',
                    help='folder with the maptest-NN.strong.csv files that were imported (default output/)')
     p.add_argument('--before', help='Hevy export before the tests (to tell new custom exercises from old ones)')
-    p.add_argument('--update', action='store_true', help='write the results to exercise_map.csv and '
-                                                         'hevy-exercises-list-annotated.csv')
+    p.add_argument('--update', action='store_true', help='write the results to exercise_map.csv')
     p.add_argument('--show', choices=['custom', 'renamed', 'dropped', 'lost', 'gained', 'worse'], action='append',
                    help='list these rows (gained = custom with the Motra name, recognised with the Hevy name)')
     args = p.parse_args()
@@ -184,18 +182,7 @@ def main() -> int:
             w = csv.DictWriter(f, fieldnames=header, lineterminator='\n')
             w.writeheader()
             w.writerows(rows)
-        recognised = {sent[('B', n)]['name'] for n, r in b.items() if r.startswith('library')}
-        with ANNOTATED_CSV.open(newline='', encoding='utf-8') as f:
-            reader = csv.DictReader(f)
-            header, rows = reader.fieldnames, list(reader)
-        for r in rows:
-            if r['hevy_name'] in recognised:
-                r['import_tested'] = 'library (maptest)'
-        with ANNOTATED_CSV.open('w', newline='', encoding='utf-8') as f:
-            w = csv.DictWriter(f, fieldnames=header, lineterminator='\n')
-            w.writeheader()
-            w.writerows(rows)
-        print(f'\nwrote test_result to {MAP_CSV.name} and import_tested to {ANNOTATED_CSV.name}; '
+        print(f'\nwrote test_result to {MAP_CSV.name}; '
               f'{stale} rows skipped because the map now writes a different name')
     return 0
 

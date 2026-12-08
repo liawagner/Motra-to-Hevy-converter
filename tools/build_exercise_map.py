@@ -5,9 +5,7 @@ Sources (exercise-master-lists/): motra-exercises-list.csv (1,753 Motra names), 
 
 For each Motra name:
   1. A hand-checked row already in exercise_map.csv (note not starting with "auto:") wins and is
-     kept as is; auto rows are regenerated. Two exceptions for hand rows:
-     its old labels are renamed (keep -> custom, outside-list -> medium), and a `custom` row whose
-     only reason was "no Strong name" is upgraded when Strong or Hevy now has a match.
+     kept as is; auto rows are regenerated.
   2. Otherwise the name is matched against Strong and Hevy, in this order:
        Strong, same movement and equipment                 -> high
        Hevy,   same movement and equipment                 -> hevy    (note: exact)
@@ -35,11 +33,11 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
+from converter import MAP_HEADER  # noqa: E402
 from exerciseList import hevy_library, strong_library  # noqa: E402
 
 MOTRA_CSV = ROOT / 'exercise-master-lists' / 'motra-exercises-list.csv'
 MAP_CSV = ROOT / 'exercise_map.csv'
-HEADER = ['motra_name', 'target_name', 'confidence', 'note', 'test_result']
 
 # Equipment words, longest first. Value = equipment class used for matching.
 EQUIPMENT = [
@@ -197,42 +195,24 @@ def load_existing(path: Path) -> dict[str, dict]:
     if not path.exists():
         return {}
     with path.open(newline='', encoding='utf-8') as f:
-        rows = {}
-        for r in csv.DictReader(f):
-            target = (r.get('target_name') if 'target_name' in r else r.get('strong_name')) or ''
-            conf = {'keep': 'custom', 'outside-list': 'medium'}.get(r['confidence'].strip(), r['confidence'].strip())
-            rows[r['motra_name']] = {'motra_name': r['motra_name'], 'target_name': target.strip(),
-                                     'confidence': conf, 'note': r.get('note', ''),
-                                     'test_result': r.get('test_result', '')}
-        return rows
-
-
-UPGRADABLE_NOTES = {'no Strong equivalent', 'no confirmed Strong name'}
+        return {r['motra_name']: {k: (r.get(k) or '').strip() for k in MAP_HEADER} for r in csv.DictReader(f)}
 
 
 def main() -> int:
     p = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     p.add_argument('--dry-run', action='store_true', help='print the summary, do not write exercise_map.csv')
-    p.add_argument('--show', choices=['high', 'medium', 'hevy', 'review', 'custom', 'upgraded'],
+    p.add_argument('--show', choices=['high', 'medium', 'hevy', 'review', 'custom'],
                    action='append', help='list the rows of this kind')
     args = p.parse_args()
 
     with MOTRA_CSV.open(newline='', encoding='utf-8') as f:
         motra = {r['Full Exercise Name']: r for r in csv.DictReader(f)}
     existing = load_existing(MAP_CSV)
-    out, upgraded = {}, []
+    out = {}
 
     for name, row in motra.items():
         if name in existing and not existing[name]['note'].startswith('auto:'):   # hand-checked row
-            r = existing[name]
-            if r['confidence'] == 'custom' and r['note'] in UPGRADABLE_NOTES:
-                target, conf, note = match(name)
-                if target:
-                    # The note starts with "was custom", not "auto:", so later runs keep this row as is.
-                    r = dict(r, target_name=target, confidence=conf,
-                             note=f'was custom ({r["note"]}); {note}')
-                    upgraded.append(name)
-            out[name] = r
+            out[name] = existing[name]
             continue
         target, conf, note = match(name)
         # Same name = same exercise even if the apps file it under different muscles (Strong puts
@@ -253,17 +233,16 @@ def main() -> int:
     for conf in ('high', 'medium', 'hevy', 'review', 'custom'):
         print(f'  {conf:<7} {counts.get(conf, 0):>5}')
     hand = sum(not r['note'].startswith('auto:') for r in rows)
-    print(f'  hand-checked rows: {hand}, upgraded from custom in this run: {len(upgraded)}')
+    print(f'  hand-checked rows: {hand}')
     for kind in args.show or []:
         print(f'\n-- {kind}')
-        names = upgraded if kind == 'upgraded' else [r['motra_name'] for r in rows if r['confidence'] == kind]
-        for n in names:
-            r = out[n]
-            print(f'  {n}  ->  {r["target_name"] or "-"}   [{r["note"]}]')
+        for r in rows:
+            if r['confidence'] == kind:
+                print(f'  {r["motra_name"]}  ->  {r["target_name"] or "-"}   [{r["note"]}]')
 
     if not args.dry_run:
         with MAP_CSV.open('w', newline='', encoding='utf-8') as f:
-            w = csv.DictWriter(f, fieldnames=HEADER, lineterminator='\n')
+            w = csv.DictWriter(f, fieldnames=MAP_HEADER, lineterminator='\n')
             w.writeheader()
             w.writerows(rows)
         print(f'\nwrote {MAP_CSV.relative_to(ROOT)}')

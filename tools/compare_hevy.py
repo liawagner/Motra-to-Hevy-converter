@@ -35,12 +35,6 @@ def drop_reason(s: dict) -> str | None:
     return None
 
 
-def expected_in_hevy(s: dict) -> tuple:
-    """The (weight, reps, seconds) Hevy stores for a kept set. Negative weight on a
-    custom exercise is kept as reps only (weight lost)."""
-    return (max(s['weight'], 0.0), s['reps'], s['seconds'])
-
-
 def load_strong(path):
     workouts = {}
     with open(path, newline='', encoding='utf-8') as f:
@@ -139,7 +133,8 @@ def main():
             continue
         for (name, exp_sets), (h_title, h_sets) in zip(expected, got):
             names[name][h_title] += 1
-            pairs = [expected_in_hevy(e) for e in exp_sets]
+            # Hevy stores a negative weight on a custom exercise as reps only (weight lost).
+            pairs = [(max(e['weight'], 0.0), e['reps'], e['seconds']) for e in exp_sets]
             hpairs = [(h['weight'], h['reps'], h['seconds']) for h in h_sets]
             if pairs != hpairs:
                 unexplained.append(f'{start} {title} / {name}: sets differ {pairs} vs Hevy {hpairs}')
