@@ -267,13 +267,16 @@ def print_workout_list(workouts: list[Workout]) -> None:
 
 def print_exercise_list(workouts: list[Workout], mapping: dict) -> None:
     counts = Counter(s.exercise for w in workouts for s in w.sets)
-    width = max(len(n) for n in counts)
+    width = max(len('Motra exercise'), max(len(n) for n in counts))
+    print()
+    print(f'{"Motra exercise":<{width}}  {"sets":>4}  {"confidence":<12}  Strong/Hevy name')
+    print(f'{"-" * width}  {"-" * 4}  {"-" * 12}  {"-" * 16}')
     for name in sorted(counts, key=str.lower):
         target, conf = mapping.get(name, ('', 'UNMAPPED'))
         shown = resolve_name(name, mapping)
         arrow = f'-> {shown}' if shown != name else '(kept)'
         print(f'{name:<{width}}  {counts[name]:>4}  {conf or "?":<12}  {arrow}')
-    print(f'\n{len(counts)} distinct exercise names')
+    print(f'\n{len(counts)} distinct exercise names\n')
 
 
 def validate(workouts: list[Workout], rows_written: int, mapping: dict, keep_names: bool,

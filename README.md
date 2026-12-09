@@ -1,30 +1,94 @@
-# Motra-to-Strong.csv-converter
+# Motra to Hevy converter
 
-Converts a workout export from the **Motra** app (`.xlsx`) into a **Strong**-format CSV, so the history can be imported into **Hevy** (or possibly other apps that read Strong exports, such as FitNotes and Liftin, but this has not been tested).
+Converts your workout history from the **Motra** app into a file you can import into **Hevy**. The file uses the **Strong** CSV layout, which Hevy can read. Other apps that read Strong files (such as FitNotes and Liftin) might work too, but this has not been tested.
 
-Motra shuts down on 2027-03-31. Export your data before then and keep the original `.xlsx` as your archive. This converter does not change it.
+> **Motra shuts down on 2027-03-31.** Export your data before then. Keep the original Motra file as your archive. This converter never changes it.
 
-## Setup
+You don't need to know how to program. You will type a few short commands into a window called the *terminal*. Every command is spelled out below, so you can copy and paste them.
 
-You need Python 3.10 or newer and one library, `openpyxl`.
+- [Quickstart](#quickstart): the shortest path to a converted file
+- [User manual](#user-manual): the same steps in detail, with checks and fixes
+- [Developer notes](docs/README-DEV.md): how it works inside, and tools for testing it
+- [Hevy data access notes](docs/HEVY-DATA-ACCESS.md): what Hevy's import, API and web app can and cannot do
 
-Run the script:
+---
+
+## Quickstart
+
+You need about 15 minutes. Do each step once.
+
+### 1. Install Python (once)
+
+Download Python 3.10 or newer from <https://www.python.org/downloads/> and run the installer.
+
+- **Windows:** on the first installer screen, tick **"Add python.exe to PATH"**, then click *Install Now*.
+- **macOS:** open the downloaded `.pkg` file and click through the installer.
+
+### 2. Open a terminal
+
+- **Windows:** press the Windows key, type `PowerShell`, press Enter.
+- **macOS:** press `Cmd` + `Space`, type `Terminal`, press Enter.
+
+A window with a blinking cursor opens. You type commands there and press Enter to run them.
+
+### 3. Install the helper tool `uv` (once)
+
+Type the line for your system and press Enter:
+
+| Windows | macOS |
+|---|---|
+| `python -m pip install uv` | `python3 -m pip install uv` |
+
+This is the only command that differs between the two systems. Everything after this is identical.
+
+### 4. Download this converter
+
+On the project's GitHub page (<https://github.com/liawagner/Motra-to-Strong.csv-converter>) click the green **Code** button, then **Download ZIP**. Unzip it. You get a folder called `Motra-to-Strong.csv-converter-main` (or similar). Move it somewhere you can find, for example your Documents folder.
+
+### 5. Point the terminal at that folder
+
+In the terminal, type `cd ` (the letters c, d and a space), then **drag the unzipped folder into the terminal window** and press Enter. The terminal now works inside that folder.
+
+### 6. Get your Motra file into the folder
+
+*Set Motra to kilograms before exporting! Hevy expects kg and km.*
+
+1. Export your workouts in Motra (see [Motra's help page](https://help.motra.com/en/articles/10057923-data-import-and-export)). You get a file like `Motra_Workouts_Export_2026-12-01.xlsx`.
+2. Get that file onto your computer. Any way works: iCloud Drive, AirDrop, email it to yourself, a USB cable, Google Drive, Dropbox.
+3. Put the `.xlsx` file in the `motra-source` folder inside the converter folder.
+
+### 7. Convert
 
 ```sh
-#  uv (no install step; uv reads the dependency from the script header)
-uv run converter.py --help
+uv run converter.py motra-source/
 ```
 
-## Get the Motra export
+The first run takes a little longer because it sets itself up. When it finishes you will see a short summary, and the result is here:
 
-Request the export in Motra ([Motra help: data import and export](https://help.motra.com/en/articles/10057923-data-import-and-export)) and save it in `motra-source/`. That folder, `output/` and all `.xlsx` files are git-ignored, so your personal data is never committed.
+```
+output/motra-converted-to-hevy.strong.csv
+```
 
-## Workflow
+### 8. Import into Hevy
 
-### 1. See what is in the file
+*Set Hevy to kilograms before importing! The file is written in kg and km.*
+
+In the Hevy app: **Profile > Settings > Export & Import Data > Import Data > Import Strong CSV**, then pick that file. (Get the file to your phone the same way you got the Motra file onto your computer.)
+
+Before you do this for real, read [Test first, import once](#test-first-import-once) below. Hevy lets you revert an import, but it is easier to get right with a small test first.
+
+---
+
+## User manual
+
+All commands are typed in the terminal, inside the converter folder (steps 2 and 5 above). If you closed the terminal, open it again and repeat step 5.
+
+Commands use `motra-source/` (the folder) and the converter picks the **newest** `.xlsx` in it. If you prefer, give the file name instead: `motra-source/Motra_Workouts_Export_2026-12-01.xlsx`.
+
+### See what is in your Motra file
 
 ```sh
-uv run converter.py motra-source/Motra_Workouts_Export_2026-12-01.xlsx --list
+uv run converter.py motra-source/ --list
 ```
 
 ```
@@ -34,317 +98,113 @@ uv run converter.py motra-source/Motra_Workouts_Export_2026-12-01.xlsx --list
  ...
 ```
 
-`rows` are the Excel row numbers of each workout block, as shown when you open the `.xlsx` in Excel or Numbers.
+One line per workout. `rows` are the row numbers you would see when opening the file in Excel or Numbers.
 
-### 2. Review the exercise names
+### See how your exercises will be renamed
 
 ```sh
-uv run converter.py motra-source/Motra_Workouts_Export_2026-12-01.xlsx --list-exercises
+uv run converter.py motra-source/ --list-exercises
 ```
 
-Motra writes the equipment first ("Dumbbell Lateral Raise"). Strong writes it last ("Lateral Raise (Dumbbell)"). [`exercise_map.csv`](exercise_map.csv) translates the names and is meant to be edited by you. It has a row for **every exercise in Motra's library** (1,753 names, plus a few app-only ones), so new exercises in your workouts are already covered:
+```
+Motra exercise                             sets  confidence    Strong/Hevy name
+-----------------------------------------  ----  ------------  ----------------
+Arm Ergometer Cycle                           6  custom        (kept)
+Back Extension (Hyperextension)              22  high          -> Back Extension
+```
 
-| column | meaning |
+Motra and Strong name exercises differently ("Dumbbell Lateral Raise" vs. "Lateral Raise (Dumbbell)"), so the converter renames them using the table in `exercise_map.csv`. The columns tell you what happens to each exercise:
+
+| confidence | what you get in Hevy |
 |---|---|
-| `motra_name` | the name in the Motra export |
-| `target_name` | the name to write (empty = keep the Motra name) |
-| `confidence` | see below |
-| `note` | why; `auto: …` rows were generated by [tools/build_exercise_map.py](tools/build_exercise_map.py) |
-| `test_result` | what Hevy did with the name in the test import (see "Testing the exercise map") |
+| `high`, `medium` | The matching Strong/Hevy exercise. `medium` is a close variant. |
+| `hevy` | The matching Hevy exercise. |
+| `custom` | No match. The exercise keeps its Motra name and Hevy creates a **custom exercise** for it. That is fine. |
+| `review` | Unsure. The Motra name is kept, with a warning. |
 
-| confidence | target_name | written to the CSV |
-|---|---|---|
-| `high` | a Strong library name, same exercise | the Strong name |
-| `medium` | a Strong library name, close variant (alternating, grip, EZ-bar as barbell, equipment not in Strong's name) | the Strong name |
-| `hevy` | a Hevy library name; Strong has no equivalent | the Hevy name |
-| `custom` | empty, or a name of your own | the Motra name (or that name): Hevy creates a **custom exercise**. A name of your own is for Motra names Hevy's import misreads, such as Wrist Roller, which Hevy turns into Zercher Squat |
-| `review` | empty or a candidate | the Motra name, with a warning |
+You can edit `exercise_map.csv` in Excel or Numbers if you disagree with a match. Change the `target_name` column and save the file **as CSV**. When in doubt, leave the `target_name` empty: a custom exercise is safer than a wrong match, which would merge two different exercises into one progress chart.
 
-The libraries are [strong-exercises-list.csv](exercise-master-lists/strong-exercises-list.csv) and [hevy-exercises-list.csv](exercise-master-lists/hevy-exercises-list.csv), read by [exerciseList.py](exerciseList.py). The converter warns if a `high`/`medium` target is not in Strong's library or a `hevy` target is not in Hevy's.
+### Test first, import once
 
-`--strong-names-only` writes the Motra name instead of the Hevy name for `hevy` rows, so only Strong names are mapped. A wrong match quietly merges two exercises into one progress chart, so when in doubt, use `custom`.
+Hevy allows only **one import per account at a time**. You can undo (revert) an import in the app, so a small test costs nothing. Do this before the full import:
 
-To regenerate the `auto` rows (for example after the master lists change), run `uv run --no-project python tools/build_exercise_map.py`. Hand-edited rows (any row whose note does not start with `auto:`) are kept.
+1. Pick a few workouts from the `--list` output (for example a strength workout, a cardio workout, and a longer one). Note a row number inside each. Convert only those:
 
-If the converter warns that an exercise name is not in the map, add a row for it to `exercise_map.csv`.
+   ```sh
+   uv run converter.py motra-source/ --rows 1,39,100 -o output/test.strong.csv
+   ```
 
-### 3. Pilot with a few workouts
+   `--rows` takes single rows and ranges, separated by commas: `--rows 1-62,300-340`. A workout is always converted whole.
 
-Pick a strength, a TRX and a cardio workout from `--list` and pass any row inside each one. A workout is always converted whole:
+2. In Hevy, import `output/test.strong.csv` (**Profile > Settings > Export & Import Data > Import Data > Import Strong CSV**).
+3. Look at the imported workouts. Check:
+   - exercise names look right
+   - durations are right, also for workouts over an hour
+   - cardio shows time and distance (distance is in km)
+   - assisted exercises (such as Machine Assisted Dip) show a positive assist weight
+   - the workout notes contain Motra's summary (effort, calories, heart-rate zones)
+4. If something is wrong, **revert the import in Hevy** (look for the revert/undo option for imports in the same Export & Import Data screen), fix `exercise_map.csv` or the options, and test again.
+5. When the test looks right, revert it, then convert everything:
 
-```sh
-uv run converter.py motra-source/Motra_Workouts_Export_2026-12-01.xlsx \
-    --rows 1,122,308 -o output/pilot.strong.csv
-```
+   ```sh
+   uv run converter.py motra-source/ -o output/motra-converted-to-hevy.strong.csv
+   ```
 
-`--rows` takes single rows and ranges, comma-separated: `--rows 1-62,2756-2800`.
+   Leaving out `-o ...` writes to that same file name anyway.
 
-### 4. Import the pilot into Hevy and check it
+6. Import `output/motra-converted-to-hevy.strong.csv` into Hevy.
 
-In Hevy: **Profile > Settings > Export & Import Data > Import Data > Import Strong CSV**, then select `output/pilot.strong.csv`.
+Set Hevy to **kilograms** before importing. The file is written in kg and km.
 
-Hevy allows **only one import**, but an import can be reverted. To test, import, check, revert, then import the next version. Do the final import only when you are ready to switch completely.
+### Read the summary
 
-Check:
-- exercise names (mapped ones joined Hevy's library, kept ones became custom exercises)
-- durations of workouts over one hour (written as `1h 15m`)
-- cardio time (Elliptical, Treadmill) and distance (written in km)
-- Machine Assisted Dip (Motra stores the assist as negative weight, e.g. `-25`)
-- Workout Notes (summary of Motra's Effort, calories, TVL and heart-rate zones)
-
-If something is wrong, adjust `exercise_map.csv` or the options, and revert the pilot import in Hevy before importing again.
-
-### 5. Convert everything
-
-```sh
-uv run converter.py motra-source/Motra_Workouts_Export_2026-12-01.xlsx -o output/motra-converted-to-hevy.strong.csv
-```
-
-After writing, the converter prints a check:
+After a conversion the converter prints a check:
 
 ```
   skipped 56 workouts with no sets (rows 110, 1200, ...)
   set counts: 167 of 167 workouts match Motra's Total Sets
-  volume (info only): 94 of 167 workouts equal Motra TVL; Motra counts dumbbells per hand
   exercise names: 71 Strong names, 16 Hevy names, 40 kept as Motra names (custom in Hevy)
   111 workouts, 1417 sets written
   times: Motra local time (this computer: PST, UTC+0800) written as UTC
 ```
 
-### 6. Check what Hevy kept
+- **Skipped workouts with no sets** are activities Motra recorded from your Apple Watch (walks, sports) that have no logged sets. The Strong layout has one row per set, so they cannot be included. They are still in Apple Health.
+- **set counts** should say all workouts match. If not, tell the person who gave you this tool.
+- **times:** workout times are taken from the clock of the computer you run this on. If you exported in a different time zone than your computer is set to, add `--timezone` with the zone name, for example `--timezone Europe/Berlin`.
 
-Export from Hevy (**Profile > Settings > Export & Import Data > Export Workouts**). Save the file in `hevy-export/` (git-ignored) as `hevy-export-YYYY-MM-DD(01).csv`, where `(01)` counts the exports made that day: `(01)`, `(02)`, … Then compare the export with the CSV you imported:
+### Useful options
 
-```sh
-uv run --no-project python tools/compare_hevy.py output/motra-converted-to-hevy.strong.csv "hevy-export/hevy-export-2026-12-05(01).csv"
-```
-
-It explains every set Hevy did not keep, flags anything it cannot explain, and lists the exercise names Hevy renamed to its own library names. Hevy allows one import per account, but an import can be reverted.
-
-- **Workouts with no sets** are Apple Watch activities Motra recorded (walks, pickleball, "Functional Strength" with no sets logged). A Strong CSV has one row per set, so they cannot be included. They remain in Apple Health.
-- **Volume** differs from Motra's TVL because Motra counts dumbbell exercises per hand and treats assisted weight differently. This is expected. `--verbose` lists the differences.
-
-## Testing the exercise map
-
-The map's matches are made by name. Only an import shows which names Hevy actually recognises, because Hevy's import reports nothing. You see it afterwards by exporting from Hevy and looking at the exercise names that come back. A name in Hevy's library means it was recognised. Any other name is a custom exercise that Hevy created.
-
-Hevy refuses an import with more than 300 custom exercises. The test is therefore split into batch files, each with at most 250 names that Hevy may not know:
-
-```sh
-uv run --no-project --with openpyxl python tools/make_map_test.py
-```
-
-- `output/maptest-01.strong.csv` holds the real test. It has every mapped exercise (Strong and Hevy names) and the `review` rows. Each `hevy` row appears twice, once with its Hevy name and once with its Motra name (as `--strong-names-only` writes it), so one import shows whether the Hevy name avoids a custom exercise. The rest is filled up with `custom` rows.
-- `output/maptest-02.strong.csv` to `-07` hold the remaining `custom` rows (Motra names). They only confirm that Hevy doesn't recognise those names, so skip them if the clutter isn't worth it.
-
-Workouts are titled `MAPTEST bb-nn` (batch-workout) and dated 2021, one month per batch. Every set's note is `motra: <Motra name>`, or `motra-A: <Motra name>` for the Motra-name copy of a `hevy` row. The note traces each set back to its Motra exercise even when Hevy renames it.
-
-In Hevy (**Profile > Settings > Export & Import Data**), one step at a time:
-
-1. **Start clean.** If a test import is still in Hevy, revert it first.
-2. **For each batch file:** import `output/maptest-NN.strong.csv` as a Strong CSV. Export and save as `hevy-export/workout_data-NN.csv` (same number). Then revert the import before the next batch, because Hevy allows only one import at a time.
-
-Reverting removes the test workouts and the custom exercises the import created. If your account already holds imported workouts, export it first as `hevy-export/before.csv` and pass `--before`, so their custom exercises are not counted as new.
-
-Then compare (any number of batch exports; batches without an export are reported as "not tested"):
-
-```sh
-uv run --no-project python tools/compare_map_test.py hevy-export/workout_data-*.csv \
-    --show gained --show custom --show renamed --show lost
-```
-
-Each exercise is classified as `library` (name kept), `renamed:<Hevy name>` (Hevy swapped in its own name), `custom` or `dropped`. `weight lost`, `reps lost` or `time lost` is added when Hevy kept the exercise but not the value, for example a weighted set mapped to a bodyweight exercise. Add `--update` to write the results into the `test_result` column of `exercise_map.csv` (only for rows whose written name has not changed since the test). Then fix the rows that went wrong.
-
-## Back up or move a Hevy account
-
-Hevy cannot import its own export, but a Strong CSV it can import. [hevy_converter.py](hevy_converter.py) rewrites a Hevy export in that layout, so the export doubles as a backup that can be loaded into a new account.
-
-```sh
-# 1. Hevy app: Profile > Settings > Export & Import Data > Export Data > Export Workouts; save as hevy-export/workout_data.csv
-# 2. convert (the export has no time zone: give the one your phone was in)
-uv run --no-project python hevy_converter.py hevy-export/workout_data.csv --timezone Asia/Manila -o output/hevy-backup.strong.csv
-# 3. new account: Import Data > Import Strong CSV > output/hevy-backup.strong.csv
-```
-
-The converter prints what cannot be carried. To check a round trip, export again after the import and compare the two exports:
-
-```sh
-uv run --no-project python tools/compare_roundtrip.py hevy-export/workout_data.csv hevy-export/after-import.csv
-```
-
-Importing into the **same** account duplicates every workout you logged in the app, because reverting removes only imported ones. Revert first, or use a new account.
-
-### What the round trip keeps and loses
-
-Tested on 9 December 2026 with a real export (111 workouts, 1,417 sets, 119 exercises, 41 of them custom): export, convert, import into the emptied account, export again. The two export files are **byte-identical**, and `compare_roundtrip.py` reports no differences. That history has only normal sets, no supersets and no RPE; the probes below cover the rest.
-
-| In the Hevy export | After export > convert > import |
-|---|---|
-| title, description (workout note), start time, duration | kept; start is written as UTC (`--timezone`), seconds are not in the export |
-| exercise, weight, reps, distance, seconds, exercise note | kept; the note goes on the first set (Hevy keeps one note per exercise) |
-| notes with line breaks | kept; the app exports them as a literal `\n`, the converter restores them (a backslash-n you typed yourself becomes a line break too). Quotes, commas, umlauts and emoji survive |
-| exercise names | kept; 45 Hevy names are written as the Strong name Hevy renames to them (`import_name` in [exerciseList.py](exerciseList.py)). `Hack Squat` would otherwise become `Hack Squat (Machine)`, and `Wrist Roller` always becomes `Zercher Squat`, so it is written as a custom exercise |
-| sets mixing weight + distance, weight + time, reps + time | reshaped like the Motra sets (see above); the value moves into the note |
-| set type (warm-up, drop, failure) | kept: written as `W` / `D` / `F` in Set Order, which Hevy turns back into the set type (probe, 9 Dec 2026). `--no-set-type-codes` writes normal sets |
-| RPE | kept (6, 7.5 and 10 came back) |
-| weights and distances | Hevy rounds to 0.01 kg and 0.01 km (10 m) in its export, so finer values are not in the file and do not come back |
-| superset | lost: the Strong CSV has no column |
-| two blocks of one exercise in a row | merge into one, and the second block's note is lost (a block with another exercise between stays separate) |
-| custom exercises | recreated by name with muscle "Other", no equipment, type guessed from the values (at most 300 per import) |
-| routines, folders, photos, gym, visibility, body measurements | not in the workout export |
-
-**Probe results (9 Dec 2026).** Of Hevy's 451 library names, 437 came back unchanged. `Wrist Roller` and `Seated Overhead Press (Dumbbell)` are merged into other exercises by the import (`Zercher Squat`, `Shoulder Press (Dumbbell)`), so they are written as custom exercises. 12 activities (`Walking`, `Running`, `Yoga` ...) were dropped in the probe only because it sent them with reps; they are time/distance exercises. Custom exercises keep their type when the values show it (reps, time, weight and reps, distance and time). A bodyweight exercise with a weight comes back as its weighted variant (`Pull Up` becomes `Pull Up (Weighted)`). Times are shown in the phone's local time, to the minute (seconds are cut off).
-
-**To repeat the probe:** [tools/make_roundtrip_probe.py](tools/make_roundtrip_probe.py) writes two small files: `rtprobe-01` asks one question per workout (set types, RPE, decimals, repeated exercises, notes, names, times) and `rtprobe-02` holds every Hevy library name as the converter writes it. Import one, export, save as `hevy-export/rtprobe-NN.csv`, revert, then:
-
-```sh
-uv run --no-project python tools/make_roundtrip_probe.py make
-uv run --no-project python tools/make_roundtrip_probe.py check hevy-export/rtprobe-01.csv hevy-export/rtprobe-02.csv
-```
-
-Hevy's public API could carry more (supersets, set types, custom exercise details) but needs Hevy Pro; see [docs/HEVY-DATA-ACCESS.md](docs/HEVY-DATA-ACCESS.md).
-
-## Options
+Add these to the end of the convert command.
 
 | option | effect |
 |---|---|
-| `-o, --output FILE` | output CSV (default `output/motra-converted-to-hevy.strong.csv`) |
-| `--rows RANGES` | only workouts touching these Excel rows, e.g. `1-38,122` |
-| `--list` | list workouts with row spans, then exit |
-| `--list-exercises` | list Motra exercise names, set counts and mapping, then exit |
-| `--map FILE` | exercise map (default `exercise_map.csv`) |
-| `--keep-motra-names` | ignore the map and keep all Motra names |
-| `--strong-names-only` | write Motra names for `hevy` rows (only Strong names are mapped) |
-| `--strict` | fail if an exercise name is missing from the map |
-| `--distance-unit km\|m` | unit of the Distance column (default `km`) |
-| `--no-workout-notes` | leave Workout Notes empty |
-| `--timezone NAME` | time zone of the Motra times, e.g. `Asia/Manila` (default: this computer's) |
-| `-v, --verbose` | list per-workout volume differences |
+| `-o FILE` | name and place of the output file |
+| `--rows 1-38,122` | convert only the workouts containing these rows |
+| `--timezone NAME` | time zone of your Motra times, e.g. `Asia/Manila` |
+| `--distance-unit m` | write distances in meters instead of kilometers |
+| `--no-workout-notes` | leave the workout notes empty |
+| `--keep-motra-names` | don't rename exercises at all: every exercise becomes a custom exercise in Hevy |
+| `--strong-names-only` | only use Strong's exercise names, never Hevy-only ones |
+| `--help` | show every option |
 
-## Column mapping
+### If something goes wrong
 
-| Strong column | from Motra |
+| what you see | what to do |
 |---|---|
-| Date | Workout Start, converted from local time to **UTC** (Hevy reads this column as UTC) |
-| Workout Name | workout title |
-| Duration | Total Duration (seconds), as `45m` / `1h 15m` |
-| Exercise Name | Exercise, translated by `exercise_map.csv` |
-| Set Order | counted per exercise within each workout |
-| Weight | Weight (kgs), kept in kg (set Hevy to kg before importing); assistance written positive |
-| Reps | Reps |
-| Distance | Distance (m), converted to km (cardio only, see below) |
-| Seconds | Time (seconds), for time-only sets |
-| Notes | Note (Hevy keeps the first set's note as the exercise note) |
-| Workout Notes | `Motra: Effort 6/10 · 458 kcal · TVL 6830 kg · HR Z1 35m 11s, …` |
-| RPE | empty (Motra's Effort is per workout, not per set) |
+| `python` or `pip` is "not found" / "not recognized" | Close and reopen the terminal. On Windows, rerun the Python installer, choose *Modify* and make sure "Add Python to environment variables" is ticked. |
+| `uv` is "not found" | Close and reopen the terminal and try again. If it still fails, run step 3 again. |
+| `error: no .xlsx files in motra-source/` | The Motra export is not inside the `motra-source` folder (step 6), or the terminal is not in the converter folder (step 5). |
+| `warning: … exercise names not in exercise_map.csv` | Motra added a new exercise. It is imported as a custom exercise. You can add a row for it in `exercise_map.csv`. |
+| Hevy shows an exercise twice or with no muscle groups | Custom exercises created by an import have no muscle or equipment. Fill them in on <https://hevy.com> or in the app. |
 
-Not carried over: Rest Time, Primary Muscle Groups, Workout End (Start plus Duration) and the duration of strength sets. Your original `.xlsx` keeps them.
+### What gets converted, and what doesn't
 
-### How Motra sets are reshaped
+- Carried over: date and time, workout name, duration, exercises, sets, weight, reps, distance, time, notes, and a per-workout summary in the workout notes.
+- Not carried over: rest times, muscle groups, and the duration of strength sets. Your original Motra file keeps them.
+- Hevy only accepts one kind of value per set (weight and reps, *or* time, *or* distance and time). A few Motra sets mix these, such as carries with weight and distance. The converter reshapes them and puts the extra value into the set's note, so nothing is lost. [Developer notes](docs/README-DEV.md#how-motra-sets-are-reshaped) has the list.
+- Hevy officially supports only files from the Strong app itself. This tool matches that layout and has been tested against real Hevy imports, but treat the first import as a test (see above).
 
-A real Strong export gives each set one type: weight and reps, time, or distance and time. Hevy **silently drops** any set that mixes them. This was measured on 2026-12-05 by importing and reconciling with `tools/compare_hevy.py`. The converter therefore reshapes Motra's sets:
+### More
 
-| Motra set | Written as | Why |
-|---|---|---|
-| reps + set duration (e.g. `16 reps, 59.99 s`) | reps only, Seconds 0 | Hevy drops reps + seconds |
-| carry: weight + distance (Farmer's Walk, Suitcase Carry) | weight × 1 rep, `Motra distance per set: 50 m` in the note | Hevy drops weight + distance, even for its own carry exercises |
-| weight + time, no reps (Arm Ergometer level `1`) | time only, `Motra weight/level per set: 1` in the note | Hevy drops weight + seconds |
-| negative weight (Machine Assisted Dip `-25`) | `Triceps Dip (Assisted)`, weight `25` | Hevy's assisted exercises take a positive assist weight |
-
-The converter warns if any row of a kind Hevy drops remains. Normally there are none.
-
-## Known limits
-
-- Hevy officially supports only CSV files exported by the Strong app itself. This file follows the layout of a real Strong export, [workouts-sample.strong.csv](workouts-sample.strong.csv), and the tests check it against that export.
-- `exercise_map.csv` was matched by name and then tested by importing into Hevy (batches 01, 02 and 07, December 2026): every mapped name and every name fix was confirmed, see the `test_result` column. The 45 Strong names Hevy renames on import are recorded in `hevy_renames` in [exerciseList.py](exerciseList.py).
-- Custom exercises created by the import have no muscle groups or equipment, because the Strong CSV has no columns for them. Fill them in afterwards on [hevy.com](https://hevy.com) or in the app.
-- Other apps that read Strong CSVs are untested. Some may expect Strong's other export layout (`;`-separated, `Weight (kg)`, `Duration (sec)`).
-
-## Files
-
-Output files end in `.strong.csv`, which marks them as Strong-compatible CSVs:
-
-- `output/motra-converted-to-hevy.strong.csv`: the full conversion (default output)
-- `output/pilot.strong.csv`: a few workouts for a test import
-- `output/maptest-NN.strong.csv`: the map test in batches of at most 250 possibly custom names, from `tools/make_map_test.py`
-- `hevy-export/`: Hevy exports, for `tools/compare_hevy.py` and `tools/compare_map_test.py`
-
-Source files:
-
-- [converter.py](converter.py): the Motra converter
-- [hevy_converter.py](hevy_converter.py): Hevy export to Strong CSV (backup, move to a new account)
-- [strong_format.py](strong_format.py): writing a Strong CSV and reshaping sets Hevy drops (shared by both converters)
-- [hevy_format.py](hevy_format.py): reading a Hevy export (shared by `hevy_converter.py` and the compare tools)
-- [exercise_map.csv](exercise_map.csv): Motra → Strong / Hevy exercise names (edit this)
-- [exercise-master-lists/](exercise-master-lists/): the exercise libraries of Motra, Strong and Hevy
-- [tools/build_exercise_map.py](tools/build_exercise_map.py): generate the `auto` rows of the map from the libraries
-- [tools/make_map_test.py](tools/make_map_test.py), [tools/compare_map_test.py](tools/compare_map_test.py): test the map with an import into Hevy
-- [exerciseList.py](exerciseList.py): loads the Strong and Hevy libraries; known Hevy renames
-- [tools/compare_hevy.py](tools/compare_hevy.py): reconcile an imported CSV with a Hevy export
-- [tools/compare_roundtrip.py](tools/compare_roundtrip.py): compare two Hevy exports (before and after a round trip)
-- [tools/make_roundtrip_probe.py](tools/make_roundtrip_probe.py): probe files and checker for the round trip
-- [tools/hevy_api.py](tools/hevy_api.py): try Hevy's public API (needs Hevy Pro; `HEVY_API_KEY` in `.env`, run with `uv run --env-file .env`)
-- [docs/HEVY-DATA-ACCESS.md](docs/HEVY-DATA-ACCESS.md): what the CSV import, API, Claude connector and web app can and cannot do
-
-- [workouts-sample.strong.csv](workouts-sample.strong.csv): a real Strong app export (1,903 sets), the format reference and test data. Source: [AlexandrosKyriakakis/StrongAppAnalytics](https://github.com/AlexandrosKyriakakis/StrongAppAnalytics/blob/main/Data/strong.csv), MIT license.
-- [tests/test_strong_format.py](tests/test_strong_format.py), [tests/test_hevy_roundtrip.py](tests/test_hevy_roundtrip.py): tests
-- [tools/clean.py](tools/clean.py): empty the working folders
-
-## Cleaning up
-
-[tools/clean.py](tools/clean.py) deletes the files in the working folders and keeps the folders. It lists the files and asks before deleting:
-
-```sh
-uv run --no-project python tools/clean.py                 # output/ only (always regenerable)
-uv run --no-project python tools/clean.py --hevy-export   # also hevy-export/
-uv run --no-project python tools/clean.py --all           # also motra-source/
-```
-
-Add `--dry-run` to only list the files. `motra-source/` must also be confirmed by typing `DELETE`: it holds your Motra export, which cannot be requested again after Motra shuts down on 2027-03-31. Keep a copy elsewhere first.
-
-## Tests
-
-```sh
-uv run --no-project --with openpyxl python -m unittest discover tests
-```
-
-The tests check the converter against the real Strong export: header, date and duration formats, quoting, and that none of its rows would be dropped by Hevy's rules. They also check the set reshaping rules. If your Motra export is in `motra-source/`, they convert it and check that no row of a kind Hevy drops remains.
-
-## Hevy connector (Claude)
-
-When Claude has the Hevy connector, it can read your Hevy account to check an import, without a CSV export. Descriptions marked *(inferred)* are based on the tool names only.
-
-**Read**
-
-| Tool | What it does |
-|---|---|
-| `get_user_preferences` | Account profile and units (username, kg/lbs, km/miles, Pro status) |
-| `get_user_workouts` | Workouts with exercises and sets, page by page (up to 10 per page) |
-| `get_user_exercise_history` | Every set of one exercise between two dates |
-| `search_hevy_exercises` | Find exercises by name (library and custom), with ID, type and equipment |
-| `get_user_routines` | *(inferred)* List your saved routines |
-| `get_hevy_routine_folders` | *(inferred)* List your routine folders |
-
-**Display**
-
-| Tool | What it does |
-|---|---|
-| `render_hevy_workouts` | *(inferred)* Show workouts as a formatted view |
-| `render_hevy_routine` | *(inferred)* Show a routine as a formatted view |
-| `render_hevy_plan` | *(inferred)* Show a training plan as a formatted view |
-
-**Write**
-
-| Tool | What it does |
-|---|---|
-| `create_custom_exercise` | Create a custom exercise with name, tracking type, primary and other muscles, and equipment |
-| `create_hevy_routine` | *(inferred)* Create a routine |
-| `update_hevy_routine` | *(inferred)* Change an existing routine |
-| `create_hevy_routine_folder` | *(inferred)* Create a routine folder |
-| `create_hevy_plan` | *(inferred)* Create a training plan |
-
-The connector can't create, edit or delete workouts, and it can't import, export or revert a CSV. Those steps are done in the Hevy app.
-
-Learned in testing (December 2026):
-- Neither the connector nor Hevy's public API can **edit** an existing exercise. Edit custom exercises on [hevy.com](https://hevy.com) (Exercises > the exercise > Edit) or in the app.
-- The Strong import never reuses an existing custom exercise with the same name. It creates a second one (muscle "Other", no equipment), so creating custom exercises before the import does not help.
+- [Developer notes](docs/README-DEV.md): exercise map testing, backing up a Hevy account, all options, tests.
+- [Hevy data access notes](docs/HEVY-DATA-ACCESS.md)
