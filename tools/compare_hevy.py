@@ -16,8 +16,11 @@ from collections import Counter, defaultdict
 from datetime import datetime, timedelta
 from pathlib import Path
 
+ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT))
+from hevy_format import read_export  # noqa: E402
+
 STRONG_DATE = '%Y-%m-%d %H:%M:%S'
-HEVY_DATE = '%d %b %Y, %H:%M'
 
 
 def num(v) -> float:
@@ -48,17 +51,9 @@ def load_strong(path):
 
 def load_hevy(path):
     """Return {(start, title): [(exercise_title, [sets...]), ...]} in Hevy's exercise order."""
-    workouts = defaultdict(list)
-    with open(path, newline='', encoding='utf-8') as f:
-        for r in csv.DictReader(f):
-            key = (datetime.strptime(r['start_time'], HEVY_DATE), r['title'])
-            exercises = workouts[key]
-            idx = int(r['set_index'])
-            if not exercises or exercises[-1][0] != r['exercise_title'] or idx == 0:
-                exercises.append((r['exercise_title'], []))
-            exercises[-1][1].append({'weight': num(r['weight_kg']), 'reps': num(r['reps']),
-                                     'seconds': num(r['duration_seconds'])})
-    return dict(workouts)
+    return {(w.start, w.title): [(b.exercise, [{'weight': x.weight_kg, 'reps': x.reps, 'seconds': x.seconds}
+                                               for x in b.sets]) for b in w.blocks]
+            for w in read_export(path).workouts}
 
 
 def detect_offset(strong, hevy) -> timedelta:

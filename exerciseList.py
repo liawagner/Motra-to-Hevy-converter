@@ -95,3 +95,26 @@ hevy_weighted_renames = {'Crunch': 'Crunch (Weighted)', 'Push Up': 'Push Up (Wei
 # under a custom name instead.
 hevy_wrong_renames = {'Wrist Roller': 'Zercher Squat'}
 
+
+
+# Writing a Hevy export back through Hevy's Strong import (hevy_converter.py).
+# hevy name -> the Strong name Hevy renames to it. Writing the Strong name is the verified way to get
+# that exercise: writing the Hevy name itself fails for "Hack Squat" (Hevy's barbell exercise), which the
+# import turns into "Hack Squat (Machine)".
+hevy_import_aliases = {hevy: strong for strong, hevy in hevy_renames.items()}
+
+
+def import_name(hevy_name: str) -> tuple[str, str]:
+    """(name to write, reason) so that Hevy's Strong import gives back the exercise named hevy_name.
+
+    reason is '' when the name is written unchanged, 'alias' when the Strong name that Hevy renames
+    to it is written, 'custom-clash' when Hevy would misread the name (Wrist Roller, or a custom
+    exercise named like a Strong exercise): it then gets a " (Custom)" suffix and becomes a custom
+    exercise, as exercise_map.csv does for Wrist Roller."""
+    if hevy_name in hevy_import_aliases:
+        return hevy_import_aliases[hevy_name], 'alias'
+    # A name Hevy always misreads cannot be written even for its own library exercise.
+    if hevy_name in hevy_wrong_renames or (hevy_name not in hevy_library and (
+            hevy_name in hevy_renames or hevy_name in hevy_weighted_renames)):
+        return f'{hevy_name} (Custom)', 'custom-clash'
+    return hevy_name, ''

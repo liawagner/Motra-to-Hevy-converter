@@ -155,6 +155,50 @@ uv run --no-project python tools/compare_map_test.py hevy-export/workout_data-*.
 
 Each exercise is classified as `library` (name kept), `renamed:<Hevy name>` (Hevy swapped in its own name), `custom` or `dropped`. `weight lost`, `reps lost` or `time lost` is added when Hevy kept the exercise but not the value, for example a weighted set mapped to a bodyweight exercise. Add `--update` to write the results into the `test_result` column of `exercise_map.csv` (only for rows whose written name has not changed since the test). Then fix the rows that went wrong.
 
+## Back up or move a Hevy account
+
+Hevy cannot import its own export, but a Strong CSV it can import. [hevy_converter.py](hevy_converter.py) rewrites a Hevy export in that layout, so the export doubles as a backup that can be loaded into a new account.
+
+```sh
+# 1. Hevy app: Profile > Settings > Export & Import Data > Export Data > Export Workouts; save as hevy-export/workout_data.csv
+# 2. convert (the export has no time zone: give the one your phone was in)
+uv run --no-project python hevy_converter.py hevy-export/workout_data.csv --timezone Asia/Manila -o output/hevy-backup.strong.csv
+# 3. new account: Import Data > Import Strong CSV > output/hevy-backup.strong.csv
+```
+
+The converter prints what cannot be carried. To check a round trip, export again after the import and compare the two exports:
+
+```sh
+uv run --no-project python tools/compare_roundtrip.py hevy-export/workout_data.csv hevy-export/after-import.csv
+```
+
+Importing into the **same** account duplicates every workout you logged in the app, because reverting removes only imported ones. Revert first, or use a new account.
+
+### What the round trip keeps and loses
+
+| In the Hevy export | After export > convert > import |
+|---|---|
+| title, description (workout note), start time, duration | kept; start is written as UTC (`--timezone`), seconds are not in the export |
+| exercise, weight, reps, distance, seconds, exercise note | kept; the note goes on the first set (Hevy keeps one note per exercise) |
+| notes with line breaks | kept; the app exports them as a literal `\n`, the converter restores them |
+| exercise names | kept; 45 Hevy names are written as the Strong name Hevy renames to them (`import_name` in [exerciseList.py](exerciseList.py)). `Hack Squat` would otherwise become `Hack Squat (Machine)`, and `Wrist Roller` always becomes `Zercher Squat`, so it is written as a custom exercise |
+| sets mixing weight + distance, weight + time, reps + time | reshaped like the Motra sets (see above); the value moves into the note |
+| set type (warm-up, drop, failure) | lost unless `--set-type-codes` is used (writes `W`/`D`/`F`; **untested**, see the probe) |
+| RPE | written to the RPE column; whether Hevy keeps it is **untested** |
+| superset | lost: the Strong CSV has no column |
+| two blocks of one exercise in a row | merge into one |
+| custom exercises | recreated by name with muscle "Other", no equipment, type guessed from the values (at most 300 per import) |
+| routines, folders, photos, gym, visibility, body measurements | not in the workout export |
+
+**Probe the untested rows first.** [tools/make_roundtrip_probe.py](tools/make_roundtrip_probe.py) writes two small files: `rtprobe-01` asks one question per workout (set types, RPE, decimals, repeated exercises, notes, names, times) and `rtprobe-02` holds every Hevy library name as the converter writes it. Import one, export, save as `hevy-export/rtprobe-NN.csv`, revert, then:
+
+```sh
+uv run --no-project python tools/make_roundtrip_probe.py make
+uv run --no-project python tools/make_roundtrip_probe.py check hevy-export/rtprobe-01.csv hevy-export/rtprobe-02.csv
+```
+
+Hevy's public API could carry more (supersets, set types, custom exercise details) but needs Hevy Pro; see [docs/HEVY-DATA-ACCESS.md](docs/HEVY-DATA-ACCESS.md).
+
 ## Options
 
 | option | effect |
@@ -222,18 +266,23 @@ Output files end in `.strong.csv`, which marks them as Strong-compatible CSVs:
 
 Source files:
 
-- [converter.py](converter.py): the converter
+- [converter.py](converter.py): the Motra converter
+- [hevy_converter.py](hevy_converter.py): Hevy export to Strong CSV (backup, move to a new account)
+- [strong_format.py](strong_format.py): writing a Strong CSV and reshaping sets Hevy drops (shared by both converters)
+- [hevy_format.py](hevy_format.py): reading a Hevy export (shared by `hevy_converter.py` and the compare tools)
 - [exercise_map.csv](exercise_map.csv): Motra → Strong / Hevy exercise names (edit this)
 - [exercise-master-lists/](exercise-master-lists/): the exercise libraries of Motra, Strong and Hevy
 - [tools/build_exercise_map.py](tools/build_exercise_map.py): generate the `auto` rows of the map from the libraries
 - [tools/make_map_test.py](tools/make_map_test.py), [tools/compare_map_test.py](tools/compare_map_test.py): test the map with an import into Hevy
 - [exerciseList.py](exerciseList.py): loads the Strong and Hevy libraries; known Hevy renames
 - [tools/compare_hevy.py](tools/compare_hevy.py): reconcile an imported CSV with a Hevy export
+- [tools/compare_roundtrip.py](tools/compare_roundtrip.py): compare two Hevy exports (before and after a round trip)
+- [tools/make_roundtrip_probe.py](tools/make_roundtrip_probe.py): probe files and checker for the round trip
 - [tools/hevy_api.py](tools/hevy_api.py): try Hevy's public API (needs Hevy Pro; `HEVY_API_KEY` in `.env`, run with `uv run --env-file .env`)
 - [docs/HEVY-DATA-ACCESS.md](docs/HEVY-DATA-ACCESS.md): what the CSV import, API, Claude connector and web app can and cannot do
 
 - [workouts-sample.strong.csv](workouts-sample.strong.csv): a real Strong app export (1,903 sets), the format reference and test data. Source: [AlexandrosKyriakakis/StrongAppAnalytics](https://github.com/AlexandrosKyriakakis/StrongAppAnalytics/blob/main/Data/strong.csv), MIT license.
-- [tests/test_strong_format.py](tests/test_strong_format.py): tests
+- [tests/test_strong_format.py](tests/test_strong_format.py), [tests/test_hevy_roundtrip.py](tests/test_hevy_roundtrip.py): tests
 - [tools/clean.py](tools/clean.py): empty the working folders
 
 ## Cleaning up

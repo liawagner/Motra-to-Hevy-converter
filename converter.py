@@ -16,14 +16,16 @@ import sys
 import zipfile
 from collections import Counter
 from dataclasses import dataclass, field
-from datetime import datetime, timezone
+from datetime import datetime
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
 from exerciseList import hevy_library, strong_library
+# Shared Strong-CSV writing lives in strong_format.py; re-exported here for tools and tests.
+from strong_format import (STRONG_HEADER, format_duration, format_number, format_row,  # noqa: F401
+                           missing_file_message, note_with_extras, quote, reshape_set, to_utc, unsupported_rows,
+                           write_strong_csv)
 
-STRONG_HEADER = ['Date', 'Workout Name', 'Duration', 'Exercise Name', 'Set Order', 'Weight',
-                 'Reps', 'Distance', 'Seconds', 'Notes', 'Workout Notes', 'RPE']
 MAP_HEADER = ['motra_name', 'target_name', 'confidence', 'note', 'test_result']
 # Confidence values whose target_name is written to the CSV. custom / review keep the Motra name.
 STRONG_TARGETS = ('high', 'medium')
@@ -198,18 +200,6 @@ def check_map_targets(mapping: dict) -> list[str]:
 
 # --------------------------------------------------------------------------- Strong rows
 
-def format_duration(seconds: float) -> str:
-    minutes = max(1, round(seconds / 60))
-    h, m = divmod(minutes, 60)
-    if h and m:
-        return f'{h}h {m}m'
-    return f'{h}h' if h else f'{m}m'
-
-
-def format_number(value: float) -> str:
-    return repr(float(value))
-
-
 def workout_notes(w: Workout) -> str:
     parts = []
     effort = w.meta.get('Effort')
@@ -227,34 +217,9 @@ def workout_notes(w: Workout) -> str:
     return ('Motra: ' + ' · '.join(parts)) if parts else ''
 
 
-def to_utc(local_start: str, tz: ZoneInfo | None) -> str:
-    """Hevy reads the Strong Date as UTC (diagnostic T9, 2026-12-05). Motra writes local time."""
-    dt = datetime.strptime(local_start, '%Y-%m-%d %H:%M:%S')
-    dt = dt.replace(tzinfo=tz) if tz else dt.astimezone()  # naive -> system local time zone
-    return dt.astimezone(timezone.utc).strftime('%Y-%m-%d %H:%M:%S')
-
-
 def strong_set(s: Set) -> tuple[float, float, float, float, tuple[str, str] | None]:
-    """Reshape a Motra set into one Strong can express: one exercise type per set.
-
-    Returns (weight, reps, distance_m, seconds, extra) where extra is (label, value)
-    for data moved into the exercise note. Rules come from the Hevy imports of 2026-12:
-    - reps + seconds: Hevy drops the set. Motra's set duration is dropped (it stays in the .xlsx).
-    - weight + distance (carries): Hevy drops the set. Written as weight x 1 rep, distance in the note.
-    - weight + seconds, no reps (Arm Ergometer level): Hevy drops the set. Time kept, level in the note.
-    - negative weight (Motra's machine assistance): written positive, as Hevy's assisted exercises expect.
-    """
-    weight, reps, distance, seconds = s.weight, s.reps, s.distance_m, s.seconds
-    extra = None
-    if reps > 0:
-        seconds = 0.0
-    if distance > 0 and weight != 0:
-        extra = ('distance per set', f'{distance:g} m')
-        reps, distance, seconds = (reps or 1.0), 0.0, 0.0
-    elif seconds > 0 and weight != 0 and reps == 0:
-        extra = ('weight/level per set', f'{weight:g}')
-        weight = 0.0
-    return abs(weight), reps, distance, seconds, extra
+    """Reshape a Motra set into one Strong can express (see strong_format.reshape_set)."""
+    return reshape_set(s.weight, s.reps, s.distance_m, s.seconds)
 
 
 def exercise_runs(sets: list[Set]) -> list[list[Set]]:
@@ -279,10 +244,7 @@ def build_rows(w: Workout, mapping: dict, distance_unit: str, include_workout_no
         reshaped = [strong_set(s) for s in run]
         # Hevy keeps one note per exercise block: the first set's. Motra puts its notes there too.
         extras = [e for *_, e in reshaped if e]
-        first_note = run[0].note
-        if extras:
-            label = extras[0][0]
-            first_note = '\n'.join(filter(None, [first_note, f'Motra {label}: ' + ', '.join(v for _, v in extras)]))
+        first_note = note_with_extras(run[0].note, extras, 'Motra')
         for i, (s, (weight, reps, distance, seconds, _)) in enumerate(zip(run, reshaped)):
             name = resolve_name(s.exercise, mapping)
             order[name] += 1
@@ -290,38 +252,6 @@ def build_rows(w: Workout, mapping: dict, distance_unit: str, include_workout_no
             rows.append([date, w.title, duration, name, order[name], weight, reps,
                          distance, seconds, first_note if i == 0 else s.note, notes, ''])
     return rows
-
-
-def unsupported_rows(rows: list[list]) -> int:
-    """Rows a real Strong export never contains (and Hevy drops). Should be 0."""
-    bad = 0
-    for _, _, _, _, _, weight, reps, distance, seconds, *_ in rows:
-        if (reps > 0 and seconds > 0) or (distance > 0 and weight != 0) or \
-                (seconds > 0 and weight != 0 and reps == 0) or weight < 0:
-            bad += 1
-    return bad
-
-
-def quote(value: str) -> str:
-    return '"' + value.replace('"', '""') + '"'
-
-
-def format_row(row: list) -> str:
-    """Match the quoting of a real Strong export: text quoted, date/duration/numbers bare."""
-    date, title, duration, name, order, weight, reps, distance, seconds, note, wnotes, rpe = row
-    return ','.join([
-        date, quote(title), duration, quote(name), str(order), format_number(weight),
-        format_number(reps), format_number(distance) if distance else '0', format_number(seconds),
-        quote(note), quote(wnotes), rpe,
-    ])
-
-
-def write_strong_csv(path: Path, rows: list[list]) -> None:
-    path.parent.mkdir(parents=True, exist_ok=True)
-    with path.open('w', encoding='utf-8', newline='') as f:
-        f.write(','.join(STRONG_HEADER) + '\n')
-        for row in rows:
-            f.write(format_row(row) + '\n')
 
 
 # --------------------------------------------------------------------------- reports
@@ -386,25 +316,6 @@ def validate(workouts: list[Workout], rows_written: int, mapping: dict, keep_nam
 
 
 # --------------------------------------------------------------------------- CLI
-
-def missing_file_message(path: str | Path, what: str, pattern: str = '*') -> str | None:
-    """Return a readable error if path is not an existing file, listing likely alternatives."""
-    path = Path(path)
-    if path.is_file():
-        return None
-    if path.is_dir():
-        return f'error: {what} {path} is a folder, not a file'
-    msg = f'error: {what} not found: {path}'
-    folder = path.parent
-    if not folder.is_dir():
-        return msg + f'\n  (the folder {folder}/ does not exist either)'
-    candidates = sorted(f.name for f in folder.glob(pattern) if f.is_file() and not f.name.startswith('~$'))
-    if candidates:
-        msg += f'\n  files in {folder}/:\n' + '\n'.join(f'    {c}' for c in candidates)
-    else:
-        msg += f'\n  (no {pattern} files in {folder}/)'
-    return msg
-
 
 def newest_xlsx(folder: Path) -> Path | None:
     """Most recently modified .xlsx in folder (Excel lock files ~$... skipped), or None."""

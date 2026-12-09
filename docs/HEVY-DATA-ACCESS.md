@@ -237,4 +237,4 @@ Expected workouts after each import: 12 for batch 01, 5 for batches 02 to 07, 11
 
 Editing each imported custom exercise directly (web or app) is the alternative to steps 2–4, and keeps one exercise instead of two. Claude can do this on the website, including the image.
 
-After step 3, check what **Revert import** still does before relying on it: its effect on workouts changed through the API has not been tried.
+After step 3, note that **Revert import** also removes workouts edited through the API (seen 7 December 2026: the account was reverted and the workout edited via the API, "[Test: edited via API]", was gone too).
