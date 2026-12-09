@@ -176,21 +176,26 @@ Importing into the **same** account duplicates every workout you logged in the a
 
 ### What the round trip keeps and loses
 
+Tested on 9 December 2026 with a real export (111 workouts, 1,417 sets, 119 exercises, 41 of them custom): export, convert, import into the emptied account, export again. The two export files are **byte-identical**, and `compare_roundtrip.py` reports no differences. That history has only normal sets, no supersets and no RPE; the probes below cover the rest.
+
 | In the Hevy export | After export > convert > import |
 |---|---|
 | title, description (workout note), start time, duration | kept; start is written as UTC (`--timezone`), seconds are not in the export |
 | exercise, weight, reps, distance, seconds, exercise note | kept; the note goes on the first set (Hevy keeps one note per exercise) |
-| notes with line breaks | kept; the app exports them as a literal `\n`, the converter restores them |
+| notes with line breaks | kept; the app exports them as a literal `\n`, the converter restores them (a backslash-n you typed yourself becomes a line break too). Quotes, commas, umlauts and emoji survive |
 | exercise names | kept; 45 Hevy names are written as the Strong name Hevy renames to them (`import_name` in [exerciseList.py](exerciseList.py)). `Hack Squat` would otherwise become `Hack Squat (Machine)`, and `Wrist Roller` always becomes `Zercher Squat`, so it is written as a custom exercise |
 | sets mixing weight + distance, weight + time, reps + time | reshaped like the Motra sets (see above); the value moves into the note |
-| set type (warm-up, drop, failure) | lost unless `--set-type-codes` is used (writes `W`/`D`/`F`; **untested**, see the probe) |
-| RPE | written to the RPE column; whether Hevy keeps it is **untested** |
+| set type (warm-up, drop, failure) | kept: written as `W` / `D` / `F` in Set Order, which Hevy turns back into the set type (probe, 9 Dec 2026). `--no-set-type-codes` writes normal sets |
+| RPE | kept (6, 7.5 and 10 came back) |
+| weights and distances | Hevy rounds to 0.01 kg and 0.01 km (10 m) in its export, so finer values are not in the file and do not come back |
 | superset | lost: the Strong CSV has no column |
-| two blocks of one exercise in a row | merge into one |
+| two blocks of one exercise in a row | merge into one, and the second block's note is lost (a block with another exercise between stays separate) |
 | custom exercises | recreated by name with muscle "Other", no equipment, type guessed from the values (at most 300 per import) |
 | routines, folders, photos, gym, visibility, body measurements | not in the workout export |
 
-**Probe the untested rows first.** [tools/make_roundtrip_probe.py](tools/make_roundtrip_probe.py) writes two small files: `rtprobe-01` asks one question per workout (set types, RPE, decimals, repeated exercises, notes, names, times) and `rtprobe-02` holds every Hevy library name as the converter writes it. Import one, export, save as `hevy-export/rtprobe-NN.csv`, revert, then:
+**Probe results (9 Dec 2026).** Of Hevy's 451 library names, 437 came back unchanged. `Wrist Roller` and `Seated Overhead Press (Dumbbell)` are merged into other exercises by the import (`Zercher Squat`, `Shoulder Press (Dumbbell)`), so they are written as custom exercises. 12 activities (`Walking`, `Running`, `Yoga` ...) were dropped in the probe only because it sent them with reps; they are time/distance exercises. Custom exercises keep their type when the values show it (reps, time, weight and reps, distance and time). A bodyweight exercise with a weight comes back as its weighted variant (`Pull Up` becomes `Pull Up (Weighted)`). Times are shown in the phone's local time, to the minute (seconds are cut off).
+
+**To repeat the probe:** [tools/make_roundtrip_probe.py](tools/make_roundtrip_probe.py) writes two small files: `rtprobe-01` asks one question per workout (set types, RPE, decimals, repeated exercises, notes, names, times) and `rtprobe-02` holds every Hevy library name as the converter writes it. Import one, export, save as `hevy-export/rtprobe-NN.csv`, revert, then:
 
 ```sh
 uv run --no-project python tools/make_roundtrip_probe.py make

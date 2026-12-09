@@ -31,6 +31,9 @@ from strong_format import unsupported_rows, write_strong_csv  # noqa: E402
 
 OUT_DIR = ROOT / 'output'
 NOTE = re.compile(r'^rt: (.+)$', re.M)
+# Hevy library exercises that track time or distance only; a reps set is dropped (rtprobe-02, 2026-12-09)
+ACTIVITIES = {'Aerobics', 'Climbing', 'Cycling', 'Hiking', 'Running', 'Skating', 'Skiing', 'Snowboarding',
+              'Stretching', 'Swimming', 'Walking', 'Yoga'}
 LOADED = re.compile(r'\((Barbell|Dumbbell|Kettlebell|Smith Machine|Machine|Cable|Plate|EZ Bar|Trap Bar)')
 
 # Rows: [date (UTC), title, duration, exercise, set order, weight, reps, distance km, seconds, note, workout note, RPE]
@@ -117,7 +120,8 @@ def library_rows() -> tuple[list[list], int]:
         date, title = f'2021-06-{i:02d} 12:00:00', f'RTPROBE names {i:02d}'
         for _, hevy_name, written in sets:
             equipment = 'Dumbbells' if LOADED.search(hevy_name) else ''
-            w, r, dist, s = SET_VALUES[set_kind(hevy_name, equipment)]
+            kind = 'cardio' if hevy_name in ACTIVITIES else set_kind(hevy_name, equipment)
+            w, r, dist, s = SET_VALUES[kind]
             rows.append(row(date, title, written, 1, w, r, dist, s, note=f'rt: {hevy_name}',
                             wnote='Round-trip probe, names. Revert after export.'))
     return rows, len(entries)

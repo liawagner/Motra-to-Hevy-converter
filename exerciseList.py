@@ -73,6 +73,7 @@ hevy_renames = {
     'Running (Treadmill)': 'Treadmill',
     'Russian Twist': 'Russian Twist (Bodyweight)',
     'Seated Calf Raise (Machine)': 'Seated Calf Raise',
+    'Seated Overhead Press (Dumbbell)': 'Shoulder Press (Dumbbell)',   # round-trip probe 2026-12-09
     'Seated Row (Cable)': 'Seated Cable Row - V Grip (Cable)',
     'Shoulder Press (Machine)': 'Seated Shoulder Press (Machine)',
     'Snatch (Barbell)': 'Snatch',
@@ -108,13 +109,14 @@ def import_name(hevy_name: str) -> tuple[str, str]:
     """(name to write, reason) so that Hevy's Strong import gives back the exercise named hevy_name.
 
     reason is '' when the name is written unchanged, 'alias' when the Strong name that Hevy renames
-    to it is written, 'custom-clash' when Hevy would misread the name (Wrist Roller, or a custom
-    exercise named like a Strong exercise): it then gets a " (Custom)" suffix and becomes a custom
+    to it is written, 'custom-clash' when Hevy would misread the name (Wrist Roller, Seated Overhead Press
+    (Dumbbell), or a custom exercise named like a Strong exercise): it then gets a " (Custom)" suffix and becomes a custom
     exercise, as exercise_map.csv does for Wrist Roller."""
     if hevy_name in hevy_import_aliases:
         return hevy_import_aliases[hevy_name], 'alias'
-    # A name Hevy always misreads cannot be written even for its own library exercise.
-    if hevy_name in hevy_wrong_renames or (hevy_name not in hevy_library and (
-            hevy_name in hevy_renames or hevy_name in hevy_weighted_renames)):
+    # A name Hevy always misreads cannot be written even for its own library exercise. A Hevy name that is
+    # also a Strong name Hevy renames (and has no alias above) is merged into the other exercise.
+    if hevy_name in hevy_wrong_renames or hevy_name in hevy_renames or (
+            hevy_name not in hevy_library and hevy_name in hevy_weighted_renames):
         return f'{hevy_name} (Custom)', 'custom-clash'
     return hevy_name, ''

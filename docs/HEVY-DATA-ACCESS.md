@@ -67,6 +67,12 @@ In the app: **Profile > Settings > Export & Import Data**. Hevy officially suppo
 | weight on a bodyweight exercise | exercise kept, weight lost |
 | negative weight (assistance) | write it positive and use an assisted exercise |
 | set notes | only the first set's note per exercise is kept |
+| `W` / `D` / `F` in Set Order | kept as warm-up, drop and failure set (probe 2026-12-09) |
+| RPE column | kept (6, 7.5 and 10 came back) |
+| weights, distances | exported rounded to 0.01 kg and 0.01 km, so finer values do not come back |
+| same exercise twice in a row | one block; the second block's note is lost (another exercise in between keeps them apart) |
+| times | exported in the phone's local time, to the minute; seconds are cut off |
+| names | `Hack Squat` becomes `Hack Squat (Machine)`; `Seated Overhead Press (Dumbbell)` becomes `Shoulder Press (Dumbbell)`; 437 of 451 library names come back unchanged (12 activities such as `Walking` need time or distance values, not reps) |
 | workout notes | kept as the workout description |
 | muscles, equipment, images | no columns for them |
 

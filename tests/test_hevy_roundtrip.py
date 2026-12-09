@@ -120,6 +120,12 @@ class TestImportName(unittest.TestCase):
         self.assertEqual(import_name('Wrist Roller'), ('Wrist Roller (Custom)', 'custom-clash'))
         self.assertEqual(import_name('Chest Fly'), ('Chest Fly (Custom)', 'custom-clash'))  # a custom one
 
+    def test_name_merged_by_hevy_becomes_custom(self):
+        # probe 2026-12-09: Hevy imports "Seated Overhead Press (Dumbbell)" as "Shoulder Press (Dumbbell)"
+        self.assertEqual(import_name('Seated Overhead Press (Dumbbell)'),
+                         ('Seated Overhead Press (Dumbbell) (Custom)', 'custom-clash'))
+        self.assertEqual(import_name('Shoulder Press (Dumbbell)')[1], 'alias')
+
     def test_every_alias_is_a_library_name(self):
         from exerciseList import hevy_import_aliases
         self.assertEqual(set(hevy_import_aliases) - set(hevy_library), set())
@@ -171,11 +177,16 @@ class TestConvert(unittest.TestCase):
         self.assertEqual(r.custom_exercises, {'Wrist Roller (Custom)', 'My Own Move'})
         self.assertTrue(any('LOST' in x for x in r.lines()))
 
-    def test_set_numbers_and_codes(self):
-        self.assertEqual(self.col('Set Order')[:2], [1, 2])
-        rows, _ = hevy_converter.convert(self.export, None, set_type_codes=True)
-        self.assertEqual([r[4] for r in rows[:2]], ['W', 1])
-        self.assertEqual([r[4] for r in rows if r[3] == 'Hack Squat (Barbell)'], [1, 'F', 2])
+    def test_set_type_codes_are_the_default(self):
+        self.assertEqual([r[4] for r in self.rows[:2]], ['W', 1])
+        self.assertEqual([r[4] for r in self.rows if r[3] == 'Hack Squat (Barbell)'], [1, 'F', 2])
+        self.assertIn('kept by Hevy', ' '.join(self.report.lines()))
+
+    def test_without_set_type_codes_every_set_is_numbered(self):
+        rows, report = hevy_converter.convert(self.export, None, set_type_codes=False)
+        self.assertEqual([r[4] for r in rows[:2]], [1, 2])
+        self.assertEqual([r[4] for r in rows if r[3] == 'Hack Squat (Barbell)'], [1, 2, 3])
+        self.assertIn('LOST (--no-set-type-codes)', ' '.join(report.lines()))
 
     def test_rpe(self):
         self.assertEqual(self.col('RPE')[1], '8')

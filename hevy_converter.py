@@ -25,8 +25,9 @@ from strong_format import (format_duration, missing_file_message, note_with_extr
 
 DEFAULT_OUTPUT = 'output/hevy-backup.strong.csv'
 MAX_CUSTOM = 300                       # Hevy refuses an import with more custom exercises
-# Strong writes W / D / F in Set Order for warm-up, drop and failure sets. Whether Hevy's importer
-# honours them is untested (probe it first, see tools/make_roundtrip_probe.py), so it is opt-in.
+# Strong writes W / D / F in Set Order for warm-up, drop and failure sets. Hevy's import honours them
+# (probe of 2026-12-09, tools/make_roundtrip_probe.py: W W 1 2 D F came back warmup warmup normal normal
+# dropset failure), and keeps RPE values.
 SET_TYPE_CODES = {'warmup': 'W', 'dropset': 'D', 'failure': 'F'}
 
 
@@ -58,10 +59,10 @@ class Report:
                    + ('  ** over the limit, Hevy will refuse the file **' if n > MAX_CUSTOM else ''))
         if self.set_types:
             kinds = ', '.join(f'{k} {v}' for k, v in self.set_types.most_common())
-            out.append(f'set types: {kinds} -> ' + ('written as W/D/F in Set Order (untested in Hevy)'
-                                                   if self.set_types_kept else 'LOST, imported as normal sets'))
+            out.append(f'set types: {kinds} -> ' + ('written as W/D/F in Set Order, kept by Hevy'
+                                                   if self.set_types_kept else 'LOST (--no-set-type-codes)'))
         if self.rpe_sets:
-            out.append(f'RPE: {self.rpe_sets} sets -> ' + ('written to the RPE column (check after import)'
+            out.append(f'RPE: {self.rpe_sets} sets -> ' + ('written to the RPE column, kept by Hevy'
                                                           if self.rpe_kept else 'LOST (--no-rpe)'))
         if self.superset_blocks:
             out.append(f'supersets: {self.superset_blocks} exercises were in a superset -> LOST (no column)')
@@ -71,12 +72,13 @@ class Report:
             out.append(f'{self.reshaped_sets} sets mixed value types Hevy drops; reshaped, value moved to the note')
         if self.unsupported_rows:
             out.append(f'** {self.unsupported_rows} rows have a combination Hevy drops (see strong_format.reshape_set) **')
+        out.append('Hevy rounds weights and distances to 0.01 (10 m) in its export, so finer values are not in the file')
         out.append('not in the export, so not carried: custom exercise muscles/equipment/images, routines, '
                    'photos, gym, visibility, body measurements')
         return out
 
 
-def convert(export: HevyExport, tz: ZoneInfo | None, set_type_codes: bool = False,
+def convert(export: HevyExport, tz: ZoneInfo | None, set_type_codes: bool = True,
             keep_rpe: bool = True) -> tuple[list[list], Report]:
     """Strong rows (see strong_format.STRONG_HEADER) for every workout of the export, and a Report."""
     rep = Report(workouts=len(export.workouts), set_types_kept=set_type_codes, rpe_kept=keep_rpe)
@@ -135,8 +137,8 @@ def main(argv: list[str] | None = None) -> int:
     p.add_argument('--timezone', help='time zone the phone was in when exporting, e.g. Asia/Manila '
                                       "(default: this computer's). The export has no time zone; "
                                       'Hevy reads the written dates as UTC.')
-    p.add_argument('--set-type-codes', action='store_true',
-                   help='write warm-up / drop / failure sets as W / D / F in Set Order (untested in Hevy)')
+    p.add_argument('--no-set-type-codes', action='store_true',
+                   help='write every set as a normal set (default: warm-up / drop / failure sets as W / D / F)')
     p.add_argument('--no-rpe', action='store_true', help='leave the RPE column empty')
     args = p.parse_args(argv)
 
@@ -158,7 +160,7 @@ def main(argv: list[str] | None = None) -> int:
         return 1
     tz_name = args.timezone or datetime.now().astimezone().strftime('this computer: %Z, UTC%z')
 
-    rows, report = convert(export, tz, args.set_type_codes, not args.no_rpe)
+    rows, report = convert(export, tz, not args.no_set_type_codes, not args.no_rpe)
     out = Path(args.output)
     write_strong_csv(out, rows)
     print(f'Wrote {out}')
