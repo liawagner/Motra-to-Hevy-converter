@@ -1,4 +1,4 @@
-# Motra-to-Strong.csv-converter: developer notes
+# Motra to Hevy converter: developer notes
 
 This is the developer documentation. If you only want to convert your workouts, read the [user README](../README.md).
 

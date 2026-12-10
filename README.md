@@ -43,7 +43,7 @@ This is the only command that differs between the two systems. Everything after 
 
 ### 4. Download this converter
 
-On the project's GitHub page (<https://github.com/liawagner/Motra-to-Strong.csv-converter>) click the green **Code** button, then **Download ZIP**. Unzip it. You get a folder called `Motra-to-Strong.csv-converter-main` (or similar). Move it somewhere you can find, for example your Documents folder.
+On the project's GitHub page (<https://github.com/liawagner/Motra-to-Hevy-converter>) click the green **Code** button, then **Download ZIP**. Unzip it. You get a folder called `Motra-to-Hevy-converter-main` (or similar). Move it somewhere you can find, for example your Documents folder.
 
 ### 5. Point the terminal at that folder
 
