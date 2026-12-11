@@ -16,7 +16,7 @@ For each Motra name:
                                                               (only for barbell, dumbbell, kettlebell, cable,
                                                               machine, plate, smith; props never fall back)
        no match                                            -> custom
-                                                              ("Suspension Trainer X" / "TRX X" written as "X (Suspension)")
+                                                              (named in Hevy style: "Dumbbell X" -> "X (Dumbbell)")
   3. A synonym or equipment-fallback match whose muscle groups clearly disagree (Motra vs Strong
      body part / Hevy muscle) becomes `review`. Identical names are trusted.
 
@@ -162,9 +162,18 @@ def muscles_conflict(motra_muscles: str, target: str) -> bool:
     return bool(regions) and target_region not in regions
 
 
-# Unmatched suspension exercises are written the way Hevy names its own, "Low Row (Suspension)":
-# "Suspension Trainer X" and "TRX X" -> "X (Suspension)" (user's decision, 2026-12-11).
-SUSPENSION = ('Suspension Trainer ', 'TRX ')
+# Unmatched exercises get a custom name in Hevy's style, "Exercise (Equipment)", instead of Motra's
+# "Equipment Exercise" (user's decision, 2026-12-11). Prefix -> label, longest prefix first.
+# Equipment Hevy has no category for (balls, balance trainer) keeps its name; set it to "Other" in Hevy.
+CUSTOM_LABELS = [
+    ('Suspension Trainer ', 'Suspension'), ('TRX ', 'Suspension'),
+    ('Resistance Band ', 'Band'), ('Mini Loop Band ', 'Mini Band'), ('Band ', 'Band'),
+    ('Smith Machine ', 'Smith Machine'), ('Machine ', 'Machine'), ('Cable ', 'Cable'),
+    ('Dumbbell ', 'Dumbbell'), ('Barbell ', 'Barbell'), ('Kettlebell ', 'Kettlebell'),
+    ('EZ-Bar ', 'EZ Bar'), ('EZ Bar ', 'EZ Bar'), ('Trap Bar ', 'Trap Bar'), ('Plate ', 'Plate'),
+    ('Bodyweight ', 'Bodyweight'), ('Balance Trainer ', 'Balance Trainer'),
+    ('Stability Ball ', 'Stability Ball'), ('Medicine Ball ', 'Medicine Ball'),
+]
 
 
 def hevy_spelling(name: str) -> str:
@@ -200,11 +209,15 @@ def match(name: str) -> tuple[str, str, str]:
             return STRONG_BARE[mv], 'medium', f'auto: Strong, equipment ({equip}) not in target name'
         if mv in HEVY_BARE:
             return HEVY_BARE[mv], 'hevy', f'auto: Hevy, equipment ({equip}) not in target name'
-    for prefix in SUSPENSION:
+    return custom_name(name), 'custom', 'auto: no Strong or Hevy match; custom name in Hevy style'
+
+
+def custom_name(name: str) -> str:
+    """Hevy-style name for a custom exercise: "Dumbbell Lateral Lunge" -> "Lateral Lunge (Dumbbell)"."""
+    for prefix, label in CUSTOM_LABELS:
         if name.startswith(prefix):
-            return (f'{hevy_spelling(name[len(prefix):])} (Suspension)', 'custom',
-                    'auto: no Strong or Hevy match; written as Hevy names it: "X (Suspension)"')
-    return '', 'custom', 'auto: no Strong or Hevy match'
+            return f'{hevy_spelling(name[len(prefix):])} ({label})'
+    return hevy_spelling(name)
 
 
 def load_existing(path: Path) -> dict[str, dict]:
