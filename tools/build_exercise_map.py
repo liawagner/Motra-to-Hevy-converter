@@ -16,6 +16,7 @@ For each Motra name:
                                                               (only for barbell, dumbbell, kettlebell, cable,
                                                               machine, plate, smith; props never fall back)
        no match                                            -> custom
+                                                              ("Suspension Trainer X" written as "TRX X")
   3. A synonym or equipment-fallback match whose muscle groups clearly disagree (Motra vs Strong
      body part / Hevy muscle) becomes `review`. Identical names are trusted.
 
@@ -161,6 +162,10 @@ def muscles_conflict(motra_muscles: str, target: str) -> bool:
     return bool(regions) and target_region not in regions
 
 
+# Unmatched "Suspension Trainer …" exercises are written as "TRX …" (user's naming, 2026-12-11).
+SUSPENSION = 'Suspension Trainer '
+
+
 def match(name: str) -> tuple[str, str, str]:
     """(target, confidence, note) for a Motra name, or ('', 'custom', ...) if nothing matches."""
     for k in keys(name, False):
@@ -188,6 +193,8 @@ def match(name: str) -> tuple[str, str, str]:
             return STRONG_BARE[mv], 'medium', f'auto: Strong, equipment ({equip}) not in target name'
         if mv in HEVY_BARE:
             return HEVY_BARE[mv], 'hevy', f'auto: Hevy, equipment ({equip}) not in target name'
+    if name.startswith(SUSPENSION):
+        return 'TRX ' + name[len(SUSPENSION):], 'custom', 'auto: no Strong or Hevy match; Suspension Trainer written as TRX'
     return '', 'custom', 'auto: no Strong or Hevy match'
 
 

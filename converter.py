@@ -23,7 +23,8 @@ from zoneinfo import ZoneInfo
 from exerciseList import hevy_library, strong_library
 # Shared Strong-CSV writing lives in strong_format.py; re-exported here for tools and tests.
 from strong_format import (STRONG_HEADER, format_duration, format_number, format_row,  # noqa: F401
-                           missing_file_message, note_with_extras, quote, reshape_set, to_utc, unsupported_rows,
+                           missing_file_message, note_with_extras, ESTIMATED_STEPS_PER_MIN, estimate_steps, quote,
+                           reshape_set, to_utc, unsupported_rows,
                            write_strong_csv)
 
 MAP_HEADER = ['motra_name', 'target_name', 'confidence', 'note', 'test_result']
@@ -245,8 +246,13 @@ def build_rows(w: Workout, mapping: dict, distance_unit: str, include_workout_no
         # Hevy keeps one note per exercise block: the first set's. Motra puts its notes there too.
         extras = [e for *_, e in reshaped if e]
         first_note = note_with_extras(run[0].note, extras, 'Motra')
+        run_name = resolve_name(run[0].exercise, mapping)
+        if run_name in ESTIMATED_STEPS_PER_MIN and any(r[1] == 0 and r[3] > 0 for r in reshaped):
+            spm = ESTIMATED_STEPS_PER_MIN[run_name]
+            first_note = '\n'.join(filter(None, [first_note, f'Steps estimated at {spm}/min from Motra time']))
         for i, (s, (weight, reps, distance, seconds, _)) in enumerate(zip(run, reshaped)):
             name = resolve_name(s.exercise, mapping)
+            reps = estimate_steps(name, reps, seconds)
             order[name] += 1
             distance = distance / 1000 if distance_unit == 'km' else distance
             rows.append([date, w.title, duration, name, order[name], weight, reps,

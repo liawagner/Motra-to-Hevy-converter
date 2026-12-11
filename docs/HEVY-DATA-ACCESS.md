@@ -166,6 +166,20 @@ The Hevy connector in Claude. No API key to handle.
 | Search matches names only | a word from a note returns unrelated exercises |
 | Free accounts | the tool description states a limit of 7 custom exercises |
 
+### Copying Motra routines to Hevy (2026-12-11)
+
+Four Motra templates were copied into Hevy with the Motra and Hevy connectors, in one plan (folder "S-Tier Upper/Lower (from Motra)").
+
+| Topic | What happened |
+|---|---|
+| Rest time | Motra stores rest per set, Hevy per exercise. The first Motra set's rest was used |
+| Carries | weight + distance in metres, which a routine accepts (the CSV import does not) |
+| Cardio | duration only. Motra's templates hold no distance |
+| Substituted exercises | the exercise note says `Motra: <original name>` |
+| Routine notes | Motra template descriptions ("MONDAY usually") were saved as routine notes, although `get_user_routines` does not return them |
+| Duplicate save | the plan was saved twice. The second folder had empty sets and was deleted in the app |
+| Motra connector | can create and update templates but cannot log a workout. Hevy workouts can go back to Motra only as templates |
+
 ## 4. Web app with Claude in Chrome
 
 Claude operates [hevy.com](https://hevy.com) in your own Chrome, using your signed-in session. It needs the Claude in Chrome extension, connected to the Claude Desktop app or to Claude Code.
@@ -237,7 +251,7 @@ Expected workouts after each import: 12 for batch 01, 5 for batches 02 to 07, 11
 |---|---|---|
 | 1. Convert and import the history | converter + CSV import | tested |
 | 2. Create each custom exercise with muscles and equipment | API or connector | creating is tested |
-| 3. Point the workouts at those exercises | API | swapping in one workout is tested; a bulk script is not written |
+| 3. Point the workouts at those exercises | API: [tools/repoint_custom.py](../tools/repoint_custom.py) | swapping in one workout is tested; the script's dry run is tested, a bulk run is not |
 | 4. Delete the blank duplicates left by the import | app, or web with Claude | deleting is tested |
 | 5. Add images | app by hand, or web with Claude | tested |
 

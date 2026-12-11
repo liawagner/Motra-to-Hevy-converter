@@ -49,6 +49,10 @@ uv run --no-project python tools/build_exercise_map.py
 
 Hand-edited rows (any row whose note does not start with `auto:`) are kept.
 
+The automatic match goes by name only. It misses cases where different words describe the same movement, for example "Push Up on Knees" and Hevy's "Kneeling Push Up". So the `custom` rows for exercises that were actually logged (`--list-exercises`, those marked `(kept)`) were reviewed by hand against Hevy's library. Each candidate was checked for movement, equipment and tracking type: Hevy drops weight logged on a bodyweight exercise. A row went into the map only when the user approved it. Those rows have the note `semantic match, approved …`, and the user's own picks have `user decision …`. Exercises never logged are still matched by name only.
+
+Suspension-trainer exercises with no Hevy library match are written as `TRX …` instead of `Suspension Trainer …` (for example `TRX Push-Up`). This matches the user's naming and Motra's own `TRX …` names. The rule is in the fallback of [tools/build_exercise_map.py](../tools/build_exercise_map.py). Library matches such as `Squat (Suspension)` are not affected.
+
 ## Column mapping
 
 | Strong column | from Motra |
@@ -92,6 +96,7 @@ A real Strong export gives each set one type: weight and reps, time, or distance
 | carry: weight + distance (Farmer's Walk, Suitcase Carry) | weight × 1 rep, `Motra distance per set: 50 m` in the note | Hevy drops weight + distance, even for its own carry exercises |
 | weight + time, no reps (Arm Ergometer level `1`) | time only, `Motra weight/level per set: 1` in the note | Hevy drops weight + seconds |
 | negative weight (Machine Assisted Dip `-25`) | `Triceps Dip (Assisted)`, weight `25` | Hevy's assisted exercises take a positive assist weight |
+| time only, written as a steps exercise (Stair Climber → `Stair Machine (Steps)`) | steps in Reps, estimated at 60 per minute, plus the time; note `Steps estimated at 60/min from Motra time` | Hevy's `Stair Machine (Steps)` tracks steps + duration. Set in `ESTIMATED_STEPS_PER_MIN` in [strong_format.py](../strong_format.py). Not yet confirmed by an import |
 
 The converter warns if any row of a kind Hevy drops remains. Normally there are none.
 

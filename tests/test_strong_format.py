@@ -105,6 +105,16 @@ class TestSetReshaping(unittest.TestCase):
     def test_cardio_unchanged(self):
         self.assertEqual(converter.strong_set(self.make(0, 0, 600, 1200))[:4], (0, 0, 1200, 600))
 
+    def test_stair_steps_estimated_from_time(self):
+        s = converter.Set(row=1, exercise='Stair Climber', weight=0.0, reps=0.0, seconds=300.0,
+                          distance_m=0.0, rest=0.0, note='')
+        w = converter.Workout(index=1, first_row=1, title='T', start='2026-12-01 10:00:00', sets=[s])
+        mapping = {'Stair Climber': ('Stair Machine (Steps)', 'hevy')}
+        [row] = converter.build_rows(w, mapping, 'km', False, None)
+        self.assertEqual((row[3], row[6], row[8]), ('Stair Machine (Steps)', 300.0, 300.0))
+        self.assertIn('Steps estimated at 60/min', row[9])
+        self.assertEqual(converter.unsupported_rows([row]), 0)
+
 
 class TestExerciseMap(unittest.TestCase):
 

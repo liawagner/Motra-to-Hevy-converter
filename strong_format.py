@@ -61,6 +61,18 @@ def write_strong_csv(path: Path, rows: list[list]) -> None:
 
 # --------------------------------------------------------------------------- sets Hevy drops
 
+# Hevy exercises that track steps + time where the source logs time only. The step
+# count is estimated from the time (steps per minute) and written to the Reps column.
+ESTIMATED_STEPS_PER_MIN = {'Stair Machine (Steps)': 60}
+
+
+def estimate_steps(name: str, reps: float, seconds: float) -> float:
+    """Steps for a time-only set of a steps exercise (see ESTIMATED_STEPS_PER_MIN), else reps unchanged."""
+    spm = ESTIMATED_STEPS_PER_MIN.get(name)
+    if spm and reps == 0 and seconds > 0:
+        return float(round(seconds / 60 * spm))
+    return reps
+
 def reshape_set(weight: float, reps: float, distance_m: float, seconds: float
                 ) -> tuple[float, float, float, float, tuple[str, str] | None]:
     """Reshape a set into one Strong can express: one exercise type per set.
@@ -97,8 +109,8 @@ def note_with_extras(first_note: str, extras: list[tuple[str, str]], source: str
 def unsupported_rows(rows: list[list]) -> int:
     """Rows a real Strong export never contains (and Hevy drops). Should be 0."""
     bad = 0
-    for _, _, _, _, _, weight, reps, distance, seconds, *_ in rows:
-        if (reps > 0 and seconds > 0) or (distance > 0 and weight != 0) or \
+    for _, _, _, name, _, weight, reps, distance, seconds, *_ in rows:
+        if (reps > 0 and seconds > 0 and name not in ESTIMATED_STEPS_PER_MIN) or (distance > 0 and weight != 0) or \
                 (seconds > 0 and weight != 0 and reps == 0) or weight < 0:
             bad += 1
     return bad
