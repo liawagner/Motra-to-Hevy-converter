@@ -9,7 +9,7 @@ All Fours Quadricep Stretch,,custom,auto: no Strong or Hevy match,custom
 Ankle Circles,,custom,auto: no Strong or Hevy match,custom
 Archer Push-Up,,custom,auto: no Strong or Hevy match,custom
 Arm Circles,,custom,auto: no Strong or Hevy match,custom
-Arm Ergometer Cycle,,custom,no Strong equivalent,custom
+Arm Ergometer Cycle,Arm Ergometer,custom,"user decision 2026-12-11: custom name in Hevy style ""Exercise (Equipment)"" (was (Motra name))",
 Assault Bike,,custom,auto: no Strong or Hevy match,custom
 Back Extension (Hyperextension),Back Extension,high,,renamed:Back Extension (Hyperextension)
 Balance Trainer Alternating Lunge,,custom,auto: no Strong or Hevy match,custom
@@ -62,7 +62,7 @@ Balance Trainer Split Squat,,custom,auto: no Strong or Hevy match,custom
 Balance Trainer Squat,,custom,auto: no Strong or Hevy match,custom
 Balance Trainer Stability Ball Knee Tucks,,custom,auto: no Strong or Hevy match,custom
 Balance Trainer Stability Ball Overhead Squats,,custom,auto: no Strong or Hevy match,custom
-Balance Trainer Step-Up,,custom,no Strong equivalent,custom
+Balance Trainer Step-Up,Step Up (Balance Trainer),custom,"user decision 2026-12-11: custom name in Hevy style ""Exercise (Equipment)""; equipment ""Other"" in Hevy (was (Motra name))",
 Balance Trainer Sumo Squat Jumps,,custom,auto: no Strong or Hevy match,custom
 Balance Trainer Toe Taps,,custom,auto: no Strong or Hevy match,custom
 Balance Trainer Toe Touch,,custom,auto: no Strong or Hevy match,custom
@@ -313,7 +313,7 @@ Cable Chop (Low to High),,custom,auto: no Strong or Hevy match,custom
 Cable Clamshells,,custom,"maptest 2026-12-06: Hevy dropped the weight on the bodyweight exercise ""Clamshell"" (no weighted variant in Hevy); custom keeps the weight (was hevy 'Clamshell')",custom
 Cable Cross-Body Tricep Extension,,custom,auto: no Strong or Hevy match,custom
 Cable Crunch,Cable Crunch,medium,,library
-Cable External Shoulder Rotation,,custom,no Strong equivalent,custom
+Cable External Shoulder Rotation,External Shoulder Rotation (Cable),custom,"user decision 2026-12-11: custom name in Hevy style ""Exercise (Equipment)"" (was (Motra name))",
 Cable Face Pull,Face Pull (Cable),high,,renamed:Face Pull
 Cable Fly High,,custom,auto: no Strong or Hevy match,custom
 Cable Fly Low,,custom,auto: no Strong or Hevy match,custom
@@ -324,7 +324,7 @@ Cable Glute Kickback,,custom,auto: no Strong or Hevy match,custom
 Cable Hammer-Grip Wide Seated Row,Seated Row (Cable),medium,grip variant merged into Seated Row (Cable),renamed:Seated Cable Row - V Grip (Cable)
 Cable Hip Abduction,Hip Abduction (Cable),hevy,"auto: Hevy, same name",library
 Cable Hip Adduction,Hip Adduction (Cable),hevy,"auto: Hevy, same name",library
-Cable Internal Shoulder Rotation,,custom,no Strong equivalent,custom
+Cable Internal Shoulder Rotation,Internal Shoulder Rotation (Cable),custom,"user decision 2026-12-11: custom name in Hevy style ""Exercise (Equipment)"" (was (Motra name))",
 Cable Internal Shoulder Rotation at 90 Degrees,,custom,auto: no Strong or Hevy match,custom
 Cable Kneeling Hip Extension,,custom,auto: no Strong or Hevy match,custom
 Cable Lat Prayer Pull Down,,custom,auto: no Strong or Hevy match,custom
@@ -369,7 +369,7 @@ Cable Single-Leg Calf Raise,,custom,auto: no Strong or Hevy match,custom
 Cable Standing Calf Raise,Standing Calf Raise (Machine),hevy,"maptest 2026-12-06: Hevy dropped the weight on the bodyweight exercise ""Standing Calf Raise""; weighted variant (cable logged as machine) (was hevy 'Standing Calf Raise')",library
 Cable Standing Chest Press,,custom,auto: no Strong or Hevy match,custom
 Cable Standing Hip Flexor Raise,,custom,auto: no Strong or Hevy match,custom
-Cable Standing Russian Twist,,custom,Weighted Russian Twist is a seated plate exercise,custom
+Cable Standing Russian Twist,Standing Russian Twist (Cable),custom,"user decision 2026-12-11: custom name in Hevy style ""Exercise (Equipment)"" (was (Motra name))",
 Cable Superman Bicep Curl,,custom,auto: no Strong or Hevy match,custom
 Cable Upright Rear Delt Fly,,custom,auto: no Strong or Hevy match,custom
 Cable Upright Row,Upright Row (Cable),high,"auto: Strong, same name",library
@@ -672,7 +672,7 @@ Dumbbell Side Bend,Side Bend (Dumbbell),high,"auto: Strong, same name",library
 Dumbbell Side Lying External Shoulder Rotation,,custom,auto: no Strong or Hevy match,
 Dumbbell Side Lying Hip Abduction,,custom,auto: no Strong or Hevy match,
 Dumbbell Side Plank,Side Plank,medium,"auto: Strong, equipment (dumbbell) not in target name",library
-Dumbbell Side Raise to Front Raise,,custom,combination exercise,
+Dumbbell Side Raise to Front Raise,Side Raise to Front Raise (Dumbbell),custom,"user decision 2026-12-11: custom name in Hevy style ""Exercise (Equipment)"" (was (Motra name))",
 Dumbbell Side-Lying Rear Delt Raise,,custom,auto: no Strong or Hevy match,
 Dumbbell Side-Lying Shoulder Internal Rotation,,custom,auto: no Strong or Hevy match,
 Dumbbell Side-Lying Supination,,custom,auto: no Strong or Hevy match,
@@ -1094,8 +1094,8 @@ Machine Seated Chest Press,Chest Press (Machine),high,,library
 Machine Seated Single-Leg Calf Raise,,custom,auto: no Strong or Hevy match,
 Machine Shoulder Press,Shoulder Press (Machine),high,,renamed:Seated Shoulder Press (Machine)
 Machine Shrug,Shrug (Machine),high,"auto: Strong, same name",library
-Machine Single-Leg Leg / Hamstring Curl,Seated Single-Leg Curl (Machine),custom,user decision 2026-12-11 (handoff) (was (Motra name)),
-Machine Single-Leg Leg Extension,,custom,single-leg variant; would distort Leg Extension (Machine),
+Machine Single-Leg Leg / Hamstring Curl,Seated Single Leg Curl (Machine),custom,"user decision 2026-12-11: custom name in Hevy style ""Exercise (Equipment)"" (was Seated Single-Leg Curl (Machine))",
+Machine Single-Leg Leg Extension,Single Leg Extension (Machine),custom,"user decision 2026-12-11: custom name in Hevy style ""Exercise (Equipment)"" (was (Motra name))",
 Machine Single-Leg Leg Press,,custom,auto: no Strong or Hevy match,
 Machine Standing Calf Raise,Standing Calf Raise (Machine),high,"auto: Strong, same name",library
 Machine Standing Single-Leg Calf Raise,,custom,auto: no Strong or Hevy match,
@@ -1298,7 +1298,7 @@ Resistance Band High Curl,,custom,auto: no Strong or Hevy match,
 Resistance Band High Hammer Curl,,custom,auto: no Strong or Hevy match,
 Resistance Band High Reverse Curl,,custom,auto: no Strong or Hevy match,
 Resistance Band High-to-Low Wood Chop,,custom,auto: no Strong or Hevy match,
-Resistance Band Hip Adduction,,custom,no Strong equivalent,
+Resistance Band Hip Adduction,Hip Adduction (Band),custom,"user decision 2026-12-11: custom name in Hevy style ""Exercise (Equipment)"" (was (Motra name))",
 Resistance Band Hip Hinge Abduction,,custom,auto: no Strong or Hevy match,
 Resistance Band Horizontal Shrug,,custom,auto: no Strong or Hevy match,
 Resistance Band Incline Chest Press,,custom,auto: no Strong or Hevy match,
@@ -1617,90 +1617,90 @@ Superman Hold,,custom,auto: no Strong or Hevy match,custom
 Supine Lat Stretch,,custom,auto: no Strong or Hevy match,custom
 Supine Lumbar Rotation Stretch,,custom,auto: no Strong or Hevy match,custom
 Supine Spinal Twist Pose,,custom,auto: no Strong or Hevy match,custom
-Suspension Trainer Alternating Hamstring Pull-In,TRX Alternating Hamstring Pull-In,custom,auto: no Strong or Hevy match; Suspension Trainer written as TRX,
-Suspension Trainer Atomic Push-Up,TRX Atomic Push-Up,custom,auto: no Strong or Hevy match; Suspension Trainer written as TRX,
-Suspension Trainer Atomic Push-Up With Crunch,TRX Atomic Push-Up With Crunch,custom,auto: no Strong or Hevy match; Suspension Trainer written as TRX,
+Suspension Trainer Alternating Hamstring Pull-In,Alternating Hamstring Pull In (Suspension),custom,"auto: no Strong or Hevy match; written as Hevy names it: ""X (Suspension)""",
+Suspension Trainer Atomic Push-Up,Atomic Push Up (Suspension),custom,"auto: no Strong or Hevy match; written as Hevy names it: ""X (Suspension)""",
+Suspension Trainer Atomic Push-Up With Crunch,Atomic Push Up With Crunch (Suspension),custom,"auto: no Strong or Hevy match; written as Hevy names it: ""X (Suspension)""",
 Suspension Trainer Back Row,Low Row (Suspension),hevy,Hevy library name; TRX back row = standard row (not High Row),library
 Suspension Trainer Bicep Curl,Bicep Curl (Suspension),hevy,Hevy library name,library
-Suspension Trainer Bodysaw,TRX Bodysaw,custom,auto: no Strong or Hevy match; Suspension Trainer written as TRX,
-Suspension Trainer Calf Raise,TRX Calf Raise,custom,auto: no Strong or Hevy match; Suspension Trainer written as TRX,
+Suspension Trainer Bodysaw,Bodysaw (Suspension),custom,"auto: no Strong or Hevy match; written as Hevy names it: ""X (Suspension)""",
+Suspension Trainer Calf Raise,Calf Raise (Suspension),custom,"auto: no Strong or Hevy match; written as Hevy names it: ""X (Suspension)""",
 Suspension Trainer Chest Fly,Chest Fly (Suspension),hevy,Hevy library name,library
-Suspension Trainer Chest Press,TRX Chest Press,custom,user decision 2026-12-11: Suspension Trainer written as TRX (was (Motra name)),
-Suspension Trainer Chest Stretch,TRX Chest Stretch,custom,auto: no Strong or Hevy match; Suspension Trainer written as TRX,
-Suspension Trainer Chin-Up,TRX Chin-Up,custom,auto: no Strong or Hevy match; Suspension Trainer written as TRX,
-Suspension Trainer Clock Press,TRX Clock Press,custom,auto: no Strong or Hevy match; Suspension Trainer written as TRX,
-Suspension Trainer Clock Pull,TRX Clock Pull,custom,auto: no Strong or Hevy match; Suspension Trainer written as TRX,
-Suspension Trainer Cossack Squat,TRX Cossack Squat,custom,auto: no Strong or Hevy match; Suspension Trainer written as TRX,
-Suspension Trainer Crunch and Curl,TRX Crunch and Curl,custom,auto: no Strong or Hevy match; Suspension Trainer written as TRX,
-Suspension Trainer Curtsy Lunge,TRX Curtsy Lunge,custom,auto: no Strong or Hevy match; Suspension Trainer written as TRX,
-Suspension Trainer Curtsy Lunge to Lateral Lunge,TRX Curtsy Lunge to Lateral Lunge,custom,auto: no Strong or Hevy match; Suspension Trainer written as TRX,
-Suspension Trainer External Shoulder Rotation,TRX External Shoulder Rotation,custom,auto: no Strong or Hevy match; Suspension Trainer written as TRX,
-Suspension Trainer Face Pull,TRX Face Pull,custom,auto: no Strong or Hevy match; Suspension Trainer written as TRX,
-Suspension Trainer Forearm Plank,TRX Forearm Plank,custom,auto: no Strong or Hevy match; Suspension Trainer written as TRX,
-Suspension Trainer Forward Lunge with Chest Stretch,TRX Forward Lunge with Chest Stretch,custom,auto: no Strong or Hevy match; Suspension Trainer written as TRX,
-Suspension Trainer Hammer Curl,TRX Hammer Curl,custom,auto: no Strong or Hevy match; Suspension Trainer written as TRX,
-Suspension Trainer Hamstring Curl,TRX Hamstring Curl,custom,user decision 2026-12-11: Suspension Trainer written as TRX (was (Motra name)),
-Suspension Trainer Hamstring Runner,TRX Hamstring Runner,custom,user decision 2026-12-11: Suspension Trainer written as TRX (was (Motra name)),
-Suspension Trainer High Row,TRX High Row,custom,user decision 2026-12-11: Suspension Trainer written as TRX (was (Motra name)),
-Suspension Trainer Hip Throw,TRX Hip Throw,custom,auto: no Strong or Hevy match; Suspension Trainer written as TRX,
-Suspension Trainer Hip Thrust,TRX Hip Thrust,custom,user decision 2026-12-11: Suspension Trainer written as TRX (was (Motra name)),
-Suspension Trainer Jump Squat,TRX Jump Squat,custom,auto: no Strong or Hevy match; Suspension Trainer written as TRX,
+Suspension Trainer Chest Press,Chest Press (Suspension),custom,"user decision 2026-12-11: written as Hevy names it, ""X (Suspension)"" (was TRX Chest Press)",
+Suspension Trainer Chest Stretch,Chest Stretch (Suspension),custom,"auto: no Strong or Hevy match; written as Hevy names it: ""X (Suspension)""",
+Suspension Trainer Chin-Up,Chin Up (Suspension),custom,"auto: no Strong or Hevy match; written as Hevy names it: ""X (Suspension)""",
+Suspension Trainer Clock Press,Clock Press (Suspension),custom,"auto: no Strong or Hevy match; written as Hevy names it: ""X (Suspension)""",
+Suspension Trainer Clock Pull,Clock Pull (Suspension),custom,"auto: no Strong or Hevy match; written as Hevy names it: ""X (Suspension)""",
+Suspension Trainer Cossack Squat,Cossack Squat (Suspension),custom,"auto: no Strong or Hevy match; written as Hevy names it: ""X (Suspension)""",
+Suspension Trainer Crunch and Curl,Crunch and Curl (Suspension),custom,"auto: no Strong or Hevy match; written as Hevy names it: ""X (Suspension)""",
+Suspension Trainer Curtsy Lunge,Curtsy Lunge (Suspension),custom,"auto: no Strong or Hevy match; written as Hevy names it: ""X (Suspension)""",
+Suspension Trainer Curtsy Lunge to Lateral Lunge,Curtsy Lunge to Lateral Lunge (Suspension),custom,"auto: no Strong or Hevy match; written as Hevy names it: ""X (Suspension)""",
+Suspension Trainer External Shoulder Rotation,External Shoulder Rotation (Suspension),custom,"auto: no Strong or Hevy match; written as Hevy names it: ""X (Suspension)""",
+Suspension Trainer Face Pull,Face Pull (Suspension),custom,"auto: no Strong or Hevy match; written as Hevy names it: ""X (Suspension)""",
+Suspension Trainer Forearm Plank,Forearm Plank (Suspension),custom,"auto: no Strong or Hevy match; written as Hevy names it: ""X (Suspension)""",
+Suspension Trainer Forward Lunge with Chest Stretch,Forward Lunge with Chest Stretch (Suspension),custom,"auto: no Strong or Hevy match; written as Hevy names it: ""X (Suspension)""",
+Suspension Trainer Hammer Curl,Hammer Curl (Suspension),custom,"auto: no Strong or Hevy match; written as Hevy names it: ""X (Suspension)""",
+Suspension Trainer Hamstring Curl,Hamstring Curl (Suspension),custom,"user decision 2026-12-11: written as Hevy names it, ""X (Suspension)"" (was TRX Hamstring Curl)",
+Suspension Trainer Hamstring Runner,Hamstring Runner (Suspension),custom,"user decision 2026-12-11: written as Hevy names it, ""X (Suspension)"" (was TRX Hamstring Runner)",
+Suspension Trainer High Row,High Row (Suspension),custom,"user decision 2026-12-11: written as Hevy names it, ""X (Suspension)"" (was TRX High Row)",
+Suspension Trainer Hip Throw,Hip Throw (Suspension),custom,"auto: no Strong or Hevy match; written as Hevy names it: ""X (Suspension)""",
+Suspension Trainer Hip Thrust,Hip Thrust (Suspension),custom,"user decision 2026-12-11: written as Hevy names it, ""X (Suspension)"" (was TRX Hip Thrust)",
+Suspension Trainer Jump Squat,Jump Squat (Suspension),custom,"auto: no Strong or Hevy match; written as Hevy names it: ""X (Suspension)""",
 Suspension Trainer Knee Tuck,Jack Knife (Suspension),hevy,Hevy library name; knee tuck from plank,library
-Suspension Trainer Kneeling Ab Rollout,TRX Kneeling Ab Rollout,custom,auto: no Strong or Hevy match; Suspension Trainer written as TRX,
-Suspension Trainer Kneeling Oblique Rollout,TRX Kneeling Oblique Rollout,custom,auto: no Strong or Hevy match; Suspension Trainer written as TRX,
-Suspension Trainer Kneeling Tricep Extension,TRX Kneeling Tricep Extension,custom,auto: no Strong or Hevy match; Suspension Trainer written as TRX,
-Suspension Trainer L-Sit,TRX L-Sit,custom,auto: no Strong or Hevy match; Suspension Trainer written as TRX,
-Suspension Trainer Lateral Lunge,TRX Lateral Lunge,custom,auto: no Strong or Hevy match; Suspension Trainer written as TRX,
-Suspension Trainer Leg Raise,TRX Leg Raise,custom,auto: no Strong or Hevy match; Suspension Trainer written as TRX,
-Suspension Trainer Lower Back Stretch,TRX Lower Back Stretch,custom,auto: no Strong or Hevy match; Suspension Trainer written as TRX,
-Suspension Trainer Mountain Climber,TRX Mountain Climber,custom,user decision 2026-12-11: Suspension Trainer written as TRX (was (Motra name)),
-Suspension Trainer Oblique Crunch,TRX Oblique Crunch,custom,auto: no Strong or Hevy match; Suspension Trainer written as TRX,
-Suspension Trainer Overhead Squat,TRX Overhead Squat,custom,auto: no Strong or Hevy match; Suspension Trainer written as TRX,
-Suspension Trainer Pendulum Swings,TRX Pendulum Swings,custom,auto: no Strong or Hevy match; Suspension Trainer written as TRX,
-Suspension Trainer Pike,TRX Pike,custom,auto: no Strong or Hevy match; Suspension Trainer written as TRX,
-Suspension Trainer Pike Push-Up,TRX Pike Push-Up,custom,auto: no Strong or Hevy match; Suspension Trainer written as TRX,
-Suspension Trainer Plank,TRX Plank,custom,auto: no Strong or Hevy match; Suspension Trainer written as TRX,
-Suspension Trainer Plank Abduction,TRX Plank Abduction,custom,auto: no Strong or Hevy match; Suspension Trainer written as TRX,
-Suspension Trainer Power Pull,TRX Power Pull,custom,auto: no Strong or Hevy match; Suspension Trainer written as TRX,
-Suspension Trainer Pull-Up,TRX Pull-Up,custom,auto: no Strong or Hevy match; Suspension Trainer written as TRX,
-Suspension Trainer Pulse Lunge,TRX Pulse Lunge,custom,auto: no Strong or Hevy match; Suspension Trainer written as TRX,
-Suspension Trainer Push-Up,TRX Push-Up,custom,user decision 2026-12-11: Suspension Trainer written as TRX (was Ring Push Up),
-Suspension Trainer Rear Delt Row,TRX Rear Delt Row,custom,auto: no Strong or Hevy match; Suspension Trainer written as TRX,
-Suspension Trainer Reverse Curl,TRX Reverse Curl,custom,auto: no Strong or Hevy match; Suspension Trainer written as TRX,
-Suspension Trainer Reverse Lunge,TRX Reverse Lunge,custom,auto: no Strong or Hevy match; Suspension Trainer written as TRX,
-Suspension Trainer Reverse Lunge to Jump,TRX Reverse Lunge to Jump,custom,auto: no Strong or Hevy match; Suspension Trainer written as TRX,
-Suspension Trainer Reverse Lunge to Knee Drive,TRX Reverse Lunge to Knee Drive,custom,auto: no Strong or Hevy match; Suspension Trainer written as TRX,
-Suspension Trainer Reverse Mountain Climber,TRX Reverse Mountain Climber,custom,auto: no Strong or Hevy match; Suspension Trainer written as TRX,
-Suspension Trainer Reverse Plank,TRX Reverse Plank,custom,user decision 2026-12-11: Suspension Trainer written as TRX (was (Motra name)),
-Suspension Trainer Rocket Launcher,TRX Rocket Launcher,custom,auto: no Strong or Hevy match; Suspension Trainer written as TRX,
-Suspension Trainer Rotating Row,TRX Rotating Row,custom,auto: no Strong or Hevy match; Suspension Trainer written as TRX,
-Suspension Trainer Scapular Push-Up,TRX Scapular Push-Up,custom,auto: no Strong or Hevy match; Suspension Trainer written as TRX,
-Suspension Trainer Side Plank,TRX Side Plank,custom,auto: no Strong or Hevy match; Suspension Trainer written as TRX,
-Suspension Trainer Side-Straddle Golf Swings,TRX Side-Straddle Golf Swings,custom,auto: no Strong or Hevy match; Suspension Trainer written as TRX,
-Suspension Trainer Single-Arm Row,TRX Single-Arm Row,custom,auto: no Strong or Hevy match; Suspension Trainer written as TRX,
-Suspension Trainer Single-Leg Burpee,TRX Single-Leg Burpee,custom,auto: no Strong or Hevy match; Suspension Trainer written as TRX,
-Suspension Trainer Single-Leg Calf Raise,TRX Single-Leg Calf Raise,custom,auto: no Strong or Hevy match; Suspension Trainer written as TRX,
-Suspension Trainer Single-Leg Hamstring Curl,TRX Single-Leg Hamstring Curl,custom,auto: no Strong or Hevy match; Suspension Trainer written as TRX,
-Suspension Trainer Single-Leg Romanian Deadlift,TRX Single-Leg Romanian Deadlift,custom,auto: no Strong or Hevy match; Suspension Trainer written as TRX,
-Suspension Trainer Single-Leg Squat,TRX Single-Leg Squat,custom,auto: no Strong or Hevy match; Suspension Trainer written as TRX,
-Suspension Trainer Skater,TRX Skater,custom,auto: no Strong or Hevy match; Suspension Trainer written as TRX,
-Suspension Trainer Spiderman Push-Up,TRX Spiderman Push-Up,custom,auto: no Strong or Hevy match; Suspension Trainer written as TRX,
-Suspension Trainer Split Squat,TRX Split Squat,custom,auto: no Strong or Hevy match; Suspension Trainer written as TRX,
-Suspension Trainer Sprinter Start,TRX Sprinter Start,custom,user decision 2026-12-11: Suspension Trainer written as TRX (was (Motra name)),
+Suspension Trainer Kneeling Ab Rollout,Kneeling Ab Rollout (Suspension),custom,"auto: no Strong or Hevy match; written as Hevy names it: ""X (Suspension)""",
+Suspension Trainer Kneeling Oblique Rollout,Kneeling Oblique Rollout (Suspension),custom,"auto: no Strong or Hevy match; written as Hevy names it: ""X (Suspension)""",
+Suspension Trainer Kneeling Tricep Extension,Kneeling Tricep Extension (Suspension),custom,"auto: no Strong or Hevy match; written as Hevy names it: ""X (Suspension)""",
+Suspension Trainer L-Sit,L-Sit (Suspension),custom,"auto: no Strong or Hevy match; written as Hevy names it: ""X (Suspension)""",
+Suspension Trainer Lateral Lunge,Lateral Lunge (Suspension),custom,"auto: no Strong or Hevy match; written as Hevy names it: ""X (Suspension)""",
+Suspension Trainer Leg Raise,Leg Raise (Suspension),custom,"auto: no Strong or Hevy match; written as Hevy names it: ""X (Suspension)""",
+Suspension Trainer Lower Back Stretch,Lower Back Stretch (Suspension),custom,"auto: no Strong or Hevy match; written as Hevy names it: ""X (Suspension)""",
+Suspension Trainer Mountain Climber,Mountain Climber (Suspension),custom,"user decision 2026-12-11: written as Hevy names it, ""X (Suspension)"" (was TRX Mountain Climber)",
+Suspension Trainer Oblique Crunch,Oblique Crunch (Suspension),custom,"auto: no Strong or Hevy match; written as Hevy names it: ""X (Suspension)""",
+Suspension Trainer Overhead Squat,Overhead Squat (Suspension),custom,"auto: no Strong or Hevy match; written as Hevy names it: ""X (Suspension)""",
+Suspension Trainer Pendulum Swings,Pendulum Swings (Suspension),custom,"auto: no Strong or Hevy match; written as Hevy names it: ""X (Suspension)""",
+Suspension Trainer Pike,Pike (Suspension),custom,"auto: no Strong or Hevy match; written as Hevy names it: ""X (Suspension)""",
+Suspension Trainer Pike Push-Up,Pike Push Up (Suspension),custom,"auto: no Strong or Hevy match; written as Hevy names it: ""X (Suspension)""",
+Suspension Trainer Plank,Plank (Suspension),custom,"auto: no Strong or Hevy match; written as Hevy names it: ""X (Suspension)""",
+Suspension Trainer Plank Abduction,Plank Abduction (Suspension),custom,"auto: no Strong or Hevy match; written as Hevy names it: ""X (Suspension)""",
+Suspension Trainer Power Pull,Power Pull (Suspension),custom,"auto: no Strong or Hevy match; written as Hevy names it: ""X (Suspension)""",
+Suspension Trainer Pull-Up,Pull Up (Suspension),custom,"auto: no Strong or Hevy match; written as Hevy names it: ""X (Suspension)""",
+Suspension Trainer Pulse Lunge,Pulse Lunge (Suspension),custom,"auto: no Strong or Hevy match; written as Hevy names it: ""X (Suspension)""",
+Suspension Trainer Push-Up,Push Up (Suspension),custom,"user decision 2026-12-11: written as Hevy names it, ""X (Suspension)"" ; Hevy spelling (was TRX Push-Up)",
+Suspension Trainer Rear Delt Row,Rear Delt Row (Suspension),custom,"auto: no Strong or Hevy match; written as Hevy names it: ""X (Suspension)""",
+Suspension Trainer Reverse Curl,Reverse Curl (Suspension),custom,"auto: no Strong or Hevy match; written as Hevy names it: ""X (Suspension)""",
+Suspension Trainer Reverse Lunge,Reverse Lunge (Suspension),custom,"auto: no Strong or Hevy match; written as Hevy names it: ""X (Suspension)""",
+Suspension Trainer Reverse Lunge to Jump,Reverse Lunge to Jump (Suspension),custom,"auto: no Strong or Hevy match; written as Hevy names it: ""X (Suspension)""",
+Suspension Trainer Reverse Lunge to Knee Drive,Reverse Lunge to Knee Drive (Suspension),custom,"auto: no Strong or Hevy match; written as Hevy names it: ""X (Suspension)""",
+Suspension Trainer Reverse Mountain Climber,Reverse Mountain Climber (Suspension),custom,"auto: no Strong or Hevy match; written as Hevy names it: ""X (Suspension)""",
+Suspension Trainer Reverse Plank,Reverse Plank (Suspension),custom,"user decision 2026-12-11: written as Hevy names it, ""X (Suspension)"" (was TRX Reverse Plank)",
+Suspension Trainer Rocket Launcher,Rocket Launcher (Suspension),custom,"auto: no Strong or Hevy match; written as Hevy names it: ""X (Suspension)""",
+Suspension Trainer Rotating Row,Rotating Row (Suspension),custom,"auto: no Strong or Hevy match; written as Hevy names it: ""X (Suspension)""",
+Suspension Trainer Scapular Push-Up,Scapular Push Up (Suspension),custom,"auto: no Strong or Hevy match; written as Hevy names it: ""X (Suspension)""",
+Suspension Trainer Side Plank,Side Plank (Suspension),custom,"auto: no Strong or Hevy match; written as Hevy names it: ""X (Suspension)""",
+Suspension Trainer Side-Straddle Golf Swings,Side-Straddle Golf Swings (Suspension),custom,"auto: no Strong or Hevy match; written as Hevy names it: ""X (Suspension)""",
+Suspension Trainer Single-Arm Row,Single Arm Row (Suspension),custom,"auto: no Strong or Hevy match; written as Hevy names it: ""X (Suspension)""",
+Suspension Trainer Single-Leg Burpee,Single Leg Burpee (Suspension),custom,"auto: no Strong or Hevy match; written as Hevy names it: ""X (Suspension)""",
+Suspension Trainer Single-Leg Calf Raise,Single Leg Calf Raise (Suspension),custom,"auto: no Strong or Hevy match; written as Hevy names it: ""X (Suspension)""",
+Suspension Trainer Single-Leg Hamstring Curl,Single Leg Hamstring Curl (Suspension),custom,"auto: no Strong or Hevy match; written as Hevy names it: ""X (Suspension)""",
+Suspension Trainer Single-Leg Romanian Deadlift,Single Leg Romanian Deadlift (Suspension),custom,"auto: no Strong or Hevy match; written as Hevy names it: ""X (Suspension)""",
+Suspension Trainer Single-Leg Squat,Single Leg Squat (Suspension),custom,"auto: no Strong or Hevy match; written as Hevy names it: ""X (Suspension)""",
+Suspension Trainer Skater,Skater (Suspension),custom,"auto: no Strong or Hevy match; written as Hevy names it: ""X (Suspension)""",
+Suspension Trainer Spiderman Push-Up,Spiderman Push Up (Suspension),custom,"auto: no Strong or Hevy match; written as Hevy names it: ""X (Suspension)""",
+Suspension Trainer Split Squat,Split Squat (Suspension),custom,"auto: no Strong or Hevy match; written as Hevy names it: ""X (Suspension)""",
+Suspension Trainer Sprinter Start,Sprinter Start (Suspension),custom,"user decision 2026-12-11: written as Hevy names it, ""X (Suspension)"" (was TRX Sprinter Start)",
 Suspension Trainer Squat,Squat (Suspension),hevy,Hevy library name,library
-Suspension Trainer Squat and Row,TRX Squat and Row,custom,auto: no Strong or Hevy match; Suspension Trainer written as TRX,
-Suspension Trainer Squat to Y Fly,TRX Squat to Y Fly,custom,auto: no Strong or Hevy match; Suspension Trainer written as TRX,
-Suspension Trainer Standing Fallout,TRX Standing Fallout,custom,auto: no Strong or Hevy match; Suspension Trainer written as TRX,
-Suspension Trainer Swimmer Pull,TRX Swimmer Pull,custom,auto: no Strong or Hevy match; Suspension Trainer written as TRX,
-Suspension Trainer T-Deltoid Fly,TRX T-Deltoid Fly,custom,user decision 2026-12-11: Suspension Trainer written as TRX (was (Motra name)),
-Suspension Trainer Three-Way Row,TRX Three-Way Row,custom,auto: no Strong or Hevy match; Suspension Trainer written as TRX,
-Suspension Trainer Torso Rotation,TRX Torso Rotation,custom,auto: no Strong or Hevy match; Suspension Trainer written as TRX,
-Suspension Trainer Tricep Dip,TRX Tricep Dip,custom,auto: no Strong or Hevy match; Suspension Trainer written as TRX,
+Suspension Trainer Squat and Row,Squat and Row (Suspension),custom,"auto: no Strong or Hevy match; written as Hevy names it: ""X (Suspension)""",
+Suspension Trainer Squat to Y Fly,Squat to Y Fly (Suspension),custom,"auto: no Strong or Hevy match; written as Hevy names it: ""X (Suspension)""",
+Suspension Trainer Standing Fallout,Standing Fallout (Suspension),custom,"auto: no Strong or Hevy match; written as Hevy names it: ""X (Suspension)""",
+Suspension Trainer Swimmer Pull,Swimmer Pull (Suspension),custom,"auto: no Strong or Hevy match; written as Hevy names it: ""X (Suspension)""",
+Suspension Trainer T-Deltoid Fly,T-Deltoid Fly (Suspension),custom,"user decision 2026-12-11: written as Hevy names it, ""X (Suspension)"" (was TRX T-Deltoid Fly)",
+Suspension Trainer Three-Way Row,Three-Way Row (Suspension),custom,"auto: no Strong or Hevy match; written as Hevy names it: ""X (Suspension)""",
+Suspension Trainer Torso Rotation,Torso Rotation (Suspension),custom,"auto: no Strong or Hevy match; written as Hevy names it: ""X (Suspension)""",
+Suspension Trainer Tricep Dip,Tricep Dip (Suspension),custom,"auto: no Strong or Hevy match; written as Hevy names it: ""X (Suspension)""",
 Suspension Trainer Tricep Extension,Triceps Extension (Suspension),hevy,Hevy library name,library
-Suspension Trainer Tricep Kickback,TRX Tricep Kickback,custom,auto: no Strong or Hevy match; Suspension Trainer written as TRX,
-Suspension Trainer W-Deltoid Fly,TRX W-Deltoid Fly,custom,auto: no Strong or Hevy match; Suspension Trainer written as TRX,
-Suspension Trainer Y-Deltoid Fly,TRX Y-Deltoid Fly,custom,user decision 2026-12-11: Suspension Trainer written as TRX (was (Motra name)),
-Suspension Trainer YTW,TRX YTW,custom,auto: no Strong or Hevy match; Suspension Trainer written as TRX,
+Suspension Trainer Tricep Kickback,Tricep Kickback (Suspension),custom,"auto: no Strong or Hevy match; written as Hevy names it: ""X (Suspension)""",
+Suspension Trainer W-Deltoid Fly,W-Deltoid Fly (Suspension),custom,"auto: no Strong or Hevy match; written as Hevy names it: ""X (Suspension)""",
+Suspension Trainer Y-Deltoid Fly,Y-Deltoid Fly (Suspension),custom,"user decision 2026-12-11: written as Hevy names it, ""X (Suspension)"" (was TRX Y-Deltoid Fly)",
+Suspension Trainer YTW,YTW (Suspension),custom,"auto: no Strong or Hevy match; written as Hevy names it: ""X (Suspension)""",
 Svend Press (Plate Push),,custom,auto: no Strong or Hevy match,custom
 Table Top Forearm Stretch,,custom,auto: no Strong or Hevy match,custom
 Tall Kneeling Battle Rope,,custom,auto: no Strong or Hevy match,custom
@@ -1721,9 +1721,9 @@ Tree Pose,,custom,auto: no Strong or Hevy match,custom
 Triangle Pose,,custom,auto: no Strong or Hevy match,custom
 Tricep Stretch,,custom,auto: no Strong or Hevy match,custom
 Trunk Rotation,,custom,auto: no Strong or Hevy match,custom
-TRX Half Kneeling Roll Out,,custom,TRX: keep Motra name,custom
-TRX Kneeling Push Up,,custom,TRX: keep Motra name,custom
-TRX Roll Up,,custom,TRX: keep Motra name,custom
+TRX Half Kneeling Roll Out,Half Kneeling Roll Out (Suspension),custom,"user decision 2026-12-11: written as Hevy names it, ""X (Suspension)"" (was (Motra name))",
+TRX Kneeling Push Up,Kneeling Push Up (Suspension),custom,"user decision 2026-12-11: written as Hevy names it, ""X (Suspension)"" (was (Motra name))",
+TRX Roll Up,Roll Up (Suspension),custom,"user decision 2026-12-11: written as Hevy names it, ""X (Suspension)"" (was (Motra name))",
 Tuck Jump,,custom,auto: no Strong or Hevy match,custom
 Twisted Lizard Pose,,custom,auto: no Strong or Hevy match,custom
 Up Downs,,custom,auto: no Strong or Hevy match,custom

@@ -16,7 +16,7 @@ For each Motra name:
                                                               (only for barbell, dumbbell, kettlebell, cable,
                                                               machine, plate, smith; props never fall back)
        no match                                            -> custom
-                                                              ("Suspension Trainer X" written as "TRX X")
+                                                              ("Suspension Trainer X" / "TRX X" written as "X (Suspension)")
   3. A synonym or equipment-fallback match whose muscle groups clearly disagree (Motra vs Strong
      body part / Hevy muscle) becomes `review`. Identical names are trusted.
 
@@ -162,8 +162,15 @@ def muscles_conflict(motra_muscles: str, target: str) -> bool:
     return bool(regions) and target_region not in regions
 
 
-# Unmatched "Suspension Trainer …" exercises are written as "TRX …" (user's naming, 2026-12-11).
-SUSPENSION = 'Suspension Trainer '
+# Unmatched suspension exercises are written the way Hevy names its own, "Low Row (Suspension)":
+# "Suspension Trainer X" and "TRX X" -> "X (Suspension)" (user's decision, 2026-12-11).
+SUSPENSION = ('Suspension Trainer ', 'TRX ')
+
+
+def hevy_spelling(name: str) -> str:
+    """Hevy writes "Push Up" and "Single Leg" without a hyphen (it keeps "L-Sit", "Iso-Lateral")."""
+    name = re.sub(r'\b(Push|Pull|Chin|Sit|Step)-(Ups?|In)\b', r'\1 \2', name)
+    return re.sub(r'\b(Single|Double)-(Leg|Arm)\b', r'\1 \2', name)
 
 
 def match(name: str) -> tuple[str, str, str]:
@@ -193,8 +200,10 @@ def match(name: str) -> tuple[str, str, str]:
             return STRONG_BARE[mv], 'medium', f'auto: Strong, equipment ({equip}) not in target name'
         if mv in HEVY_BARE:
             return HEVY_BARE[mv], 'hevy', f'auto: Hevy, equipment ({equip}) not in target name'
-    if name.startswith(SUSPENSION):
-        return 'TRX ' + name[len(SUSPENSION):], 'custom', 'auto: no Strong or Hevy match; Suspension Trainer written as TRX'
+    for prefix in SUSPENSION:
+        if name.startswith(prefix):
+            return (f'{hevy_spelling(name[len(prefix):])} (Suspension)', 'custom',
+                    'auto: no Strong or Hevy match; written as Hevy names it: "X (Suspension)"')
     return '', 'custom', 'auto: no Strong or Hevy match'
 
 

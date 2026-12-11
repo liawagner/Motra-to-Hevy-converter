@@ -24,12 +24,14 @@ import sys
 from hevy_api import must, pages, workout_body
 
 # Name written by the converter (exercise_map.csv) -> id of the custom exercise made by hand.
+# Rename the hand-made exercises in Hevy to these names too. Matching is by title; the id tells
+# the blank import copy from the one made by hand.
 TARGETS = {
-    'Cable Internal Shoulder Rotation': '2452ebf9-5d08-426b-87f8-808c50c92d26',
-    'Cable External Shoulder Rotation': 'b78e8d1e-34ef-4add-a553-10b921a026ba',
-    'Seated Single-Leg Curl (Machine)': '19f34b36-88b2-41e8-9a98-3f648802b58b',
-    'Cable Standing Russian Twist': '7772214e-797b-4f96-96d4-cac2e42ea901',
-    'Machine Single-Leg Leg Extension': 'e5a67077-e104-42d4-91ae-f91847dba41b',
+    'Internal Shoulder Rotation (Cable)': '2452ebf9-5d08-426b-87f8-808c50c92d26',
+    'External Shoulder Rotation (Cable)': 'b78e8d1e-34ef-4add-a553-10b921a026ba',
+    'Seated Single Leg Curl (Machine)': '19f34b36-88b2-41e8-9a98-3f648802b58b',
+    'Standing Russian Twist (Cable)': '7772214e-797b-4f96-96d4-cac2e42ea901',
+    'Single Leg Extension (Machine)': 'e5a67077-e104-42d4-91ae-f91847dba41b',
 }
 
 
